@@ -23,6 +23,8 @@ export interface SubnavItem { label: string; fragment: string }
   `,
   styles: `
     :host { display: block; position: sticky; top: 0; z-index: 900; }
+    /* На телефонах полоса не липнет: iOS Safari красит свои верхнюю и нижнюю панели в цвет липкого элемента (получался чужой зелёный) */
+    @media (max-width: 767px) { :host { position: static; } }
     .subnav { background: var(--ds-primary); color: var(--ds-white); border-bottom: 1px solid rgb(255 255 255 / 14%); }
     .subnav__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--ds-space-5); min-height: 3.25rem; }
     .subnav__title { font: 600 var(--ds-fs-caption) / 1.2 var(--ds-font-body); letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }

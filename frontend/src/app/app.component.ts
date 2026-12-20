@@ -34,7 +34,8 @@ export class AppComponent {
     // Якорные переходы Angular считает сам и не учитывает scroll-margin: добавляем высоту липкой подполосы страницы направления
     inject(ViewportScroller).setOffset(() => {
       const bar = typeof document === 'undefined' ? null : document.querySelector('tb-page-subnav');
-      return [0, bar ? Math.round(bar.getBoundingClientRect().height) + 8 : 0];
+      const sticky = bar && getComputedStyle(bar).position === 'sticky';
+      return [0, sticky ? Math.round(bar.getBoundingClientRect().height) + 8 : 0];
     });
   }
 }
