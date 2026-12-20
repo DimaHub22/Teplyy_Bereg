@@ -1,0 +1,55 @@
+// Водная тема (.ds-theme-water). Цвета — токены дизайн-системы.
+:host { display: block; background: var(--ds-white); color: var(--ds-text); --footer-bg: var(--ds-river-900); --header-bg: var(--ds-river-900); }
+
+.hero { position: relative; display: flex; align-items: flex-end; min-height: clamp(30rem, 82svh, 46rem); padding-block: 8rem var(--ds-space-8); overflow: hidden; color: var(--ds-white); background: var(--ds-river-900);
+  &__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  &__scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgb(29 51 64 / 90%) 0, rgb(29 51 64 / 50%) 55%, rgb(29 51 64 / 18%) 100%); }
+  &__inner { position: relative; display: grid; justify-items: start; gap: var(--ds-space-5); }
+  &__eyebrow { margin: 0; color: #bfe0f3; }
+  &__title { color: var(--ds-white); }
+  &__lead { margin: 0; max-width: 40rem; font-size: var(--ds-fs-lead); line-height: 1.55; }
+  &__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ds-space-4) var(--ds-space-6); }
+  &__phone { padding-block: 0.75rem; color: var(--ds-white); font: 600 var(--ds-fs-lead) / 1 var(--ds-font-body); text-decoration: none; &:hover { text-decoration: underline; text-underline-offset: 0.2em; } }
+}
+
+.about__inner, .svc__inner, .safe__inner { display: grid; gap: var(--ds-space-8); align-items: center; }
+.about__inner { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+.about__body, .safe__body { display: grid; gap: var(--ds-space-4); justify-items: start; p { margin: 0; } }
+.about__photo { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 65%; border-radius: var(--ds-radius-xl); box-shadow: var(--ds-shadow-md); }
+
+.ben { &__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--ds-gap); margin: 0; padding: 0; list-style: none; }
+  &__item { display: grid; justify-items: center; gap: var(--ds-space-4); padding: var(--ds-space-6) var(--ds-space-4); border-radius: var(--ds-radius-lg); background: var(--ds-white); box-shadow: var(--ds-shadow-sm); text-align: center;
+    img { width: 4.5rem; height: 4.5rem; } p { margin: 0; font-weight: 600; line-height: 1.35; max-width: 14rem; } }
+  &__cta { margin: var(--ds-space-7) 0 0; text-align: center; }
+}
+
+.svc__inner { grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); }
+.svc__photo { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--ds-radius-xl); box-shadow: var(--ds-shadow-md); }
+.svc__body { display: grid; gap: var(--ds-space-6); }
+.svc__list { display: grid; grid-template-columns: 1fr 1fr; gap: var(--ds-space-6) var(--ds-gap); margin: 0; padding: 0; list-style: none; > li { padding-top: var(--ds-space-4); border-top: 2px solid var(--ds-river-300); } }
+.svc__title { margin: 0 0 var(--ds-space-3); font: 400 var(--ds-fs-h4) / 1.25 var(--ds-font-display); text-transform: uppercase; letter-spacing: 0.03em; }
+.svc__sub { display: grid; gap: var(--ds-space-2); margin: 0; padding: 0; list-style: none; color: var(--ds-text-muted); li { padding-left: 1.25rem; position: relative; &::before { content: ''; position: absolute; left: 0; top: 0.65em; width: 0.5rem; height: 2px; background: var(--ds-river-500); } } }
+
+.safe__inner { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+.safe__photo { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--ds-radius-xl); box-shadow: var(--ds-shadow-md); }
+
+.price__inner { display: grid; justify-items: start; gap: var(--ds-space-5); max-width: 56rem; }
+.price__text { margin: 0; font-size: var(--ds-fs-lead); line-height: 1.55; color: var(--ds-sand-2); }
+
+.cont { display: grid; grid-template-columns: 1fr 1fr; min-height: 30rem; background: var(--ds-white);
+  &__info { display: grid; gap: var(--ds-space-5); align-content: center; justify-items: start; padding: var(--ds-space-8) clamp(1.5rem, 6vw, 5rem); }
+  &__addr { font-style: normal; display: grid; gap: var(--ds-space-2); p { margin: 0; } a { color: var(--ds-river-500); font-weight: 600; } }
+  &__actions { display: flex; flex-wrap: wrap; gap: var(--ds-space-3); margin: 0; }
+  &__map { --ym-h: auto; min-height: 24rem; }
+}
+
+@media (max-width: 1023px) {
+  .about__inner, .svc__inner, .safe__inner { grid-template-columns: 1fr; gap: var(--ds-space-6); }
+  .about__photo { order: -1; } .svc__photo { aspect-ratio: 16 / 10; }
+  .ben__grid { grid-template-columns: 1fr 1fr; } .cont { grid-template-columns: 1fr; } .cont__map { --ym-h: 24rem; }
+}
+@media (max-width: 599px) {
+  .svc__list { grid-template-columns: 1fr; } .ben__grid { gap: var(--ds-space-3); } .ben__item { padding: var(--ds-space-5) var(--ds-space-3); }
+  .hero { padding-block: 6rem var(--ds-space-6); &__actions { width: 100%; flex-direction: column; align-items: stretch; .ds-btn { width: 100%; } } &__phone { text-align: center; } }
+  .cont__actions { width: 100%; flex-direction: column; .ds-btn { width: 100%; } }
+}

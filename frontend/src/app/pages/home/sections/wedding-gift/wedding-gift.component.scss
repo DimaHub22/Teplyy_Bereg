@@ -1,0 +1,22 @@
+:host { display: block; background: var(--ds-bg); }
+.wg { padding-block: var(--ds-space-9) var(--ds-space-8);
+  &__intro { display: grid; justify-items: center; gap: var(--ds-space-4); max-width: 46rem; margin: 0 auto var(--ds-space-8); text-align: center; }
+  &__title { margin: 0; }
+  &__text { margin: 0; font-size: var(--ds-fs-lead); line-height: 1.5; color: var(--ds-text-muted); strong { color: var(--ds-ink); } }
+  &__btn { margin-top: var(--ds-space-3); }
+  &__photos { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--ds-gap); align-items: start; margin: 0; padding: 0; list-style: none; }
+  &__photo { overflow: hidden; border-radius: var(--ds-radius-lg);
+    img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; } }
+  // лёгкая «лесенка» без наложений
+  &__photo_2 { margin-top: var(--ds-space-7); }
+  &__photo_3 { margin-top: var(--ds-space-4); }
+  &__photo_4 { margin-top: var(--ds-space-8); }
+}
+@media (max-width: 959px) {
+  .wg { padding-block: var(--ds-space-8) var(--ds-space-7);
+    &__intro { margin-bottom: var(--ds-space-6); }
+    &__photos { grid-template-columns: repeat(2, 1fr); }
+    &__photo_2, &__photo_3, &__photo_4 { margin-top: 0; }
+    &__photo_2, &__photo_4 { margin-top: var(--ds-space-6); } }
+}
+@media (max-width: 599px) { .wg { padding-block: var(--ds-space-7) var(--ds-space-6); &__btn { width: 100%; } &__photo_2, &__photo_4 { margin-top: var(--ds-space-4); } } }

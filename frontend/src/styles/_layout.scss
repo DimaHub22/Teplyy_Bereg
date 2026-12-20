@@ -1,0 +1,18 @@
+// Раскладка: контейнеры, секции, сетка. Размеры — из _variables.scss.
+.ds-container { width: 100%; max-width: var(--ds-container); margin-inline: auto; padding-inline: var(--ds-gutter); }
+.ds-container--wide { max-width: var(--ds-container-wide); }
+.ds-container--narrow { max-width: var(--ds-container-narrow); }
+.ds-section { padding-block: var(--ds-section-y); }
+.ds-section--alt { background: var(--ds-bg-alt); }
+.ds-section--water { background: var(--ds-surface-water); }
+.ds-section--dark { background: var(--ds-primary); color: var(--ds-text-on-dark); }
+.ds-stack > * + * { margin-top: var(--ds-stack, var(--ds-space-4)); }
+.ds-grid { display: grid; gap: var(--ds-gap); grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--ds-col, 18rem)), 1fr)); }
+
+// Шапка секции: подзаголовок, заголовок и вводный абзац. Ширина текста ограничена, чтобы строки не растягивались.
+.ds-section-head { display: grid; gap: var(--ds-space-3); max-width: var(--ds-container-narrow); margin-bottom: var(--ds-space-7);
+  &--center { margin-inline: auto; text-align: center; justify-items: center; }
+  .ds-lead { margin: 0; } }
+
+/* Якорные переходы: раздел не прячется под липкой подполосой (≈3.25rem) */
+main section[id], main [id].ds-section { scroll-margin-top: 3.75rem; }

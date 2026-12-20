@@ -1,0 +1,72 @@
+<tb-site-header [solid]="true" />
+<main id="main">
+  <section class="hero" aria-labelledby="cafe-title">
+    <div class="ds-container hero__inner">
+      <div class="hero__text">
+        <p class="ds-eyebrow hero__eyebrow"><img class="hero__clock" [src]="img + 'cafe-hero-2.webp'" alt="" width="28" height="28" />Работаем круглосуточно</p>
+        <h1 id="cafe-title" class="ds-h1 ds-upper">Вкусно как дома</h1>
+        <p class="hero__lead">Семейное кафе с домашней кухней на 502 км М4 «Дон», Воронеж</p>
+        <div class="hero__actions">
+          <a class="ds-btn ds-btn--accent ds-btn--lg" [href]="'tel:' + phone.tel">Позвонить в кафе</a>
+          <a class="ds-btn ds-btn--outline ds-btn--lg" [href]="tour" target="_blank" rel="noopener">3D-тур</a>
+        </div>
+        <p class="hero__phone"><a [href]="'tel:' + phone.tel">{{ phone.display }}</a></p>
+        <iframe class="hero__badge" src="https://yandex.ru/sprav/widget/rating-badge/30200246049?type=award" width="150" height="50" title="Рейтинг на Яндекс Картах" loading="lazy"></iframe>
+      </div>
+      <img class="hero__photo" [src]="img + 'cafe-hero-1.webp'" alt="Талисман кафе с чашкой кофе у входа в семейное кафе" width="947" height="455" fetchpriority="high" decoding="async" />
+    </div>
+  </section>
+
+  <tb-page-subnav title="Вкусно как дома" [items]="subnav" />
+
+  <section id="about" class="about ds-section" aria-labelledby="about-title">
+    <div class="ds-container about__inner">
+      <img class="about__photo" [src]="img + 'cafe-about-1.webp'" alt="Семья обедает в кафе" width="704" height="944" loading="lazy" decoding="async" />
+      <div class="about__body">
+        <p class="ds-eyebrow">О кафе</p>
+        <h2 id="about-title" class="ds-h2 ds-upper">Вкус дома в дороге</h2>
+        <p class="ds-lead">Вдали от дома особенно хочется родного.</p>
+        <p>Семейное кафе <span class="q">«</span>Вкусно как дома<span class="q">»</span> — это уют, тёплое гостеприимство и вкус настоящей домашней еды. Знакомые вкусы, ощущение дома, которое подарит силы, чтобы продолжить путь.</p>
+        <p><a class="ds-btn ds-btn--outline" [href]="shortMap" target="_blank" rel="noopener">Мы на Яндекс Картах</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="feat ds-section ds-section--alt" aria-label="Преимущества кафе">
+    <div class="ds-container">
+      <ul class="feat__grid" role="list">
+        @for (f of features; track f.title) {
+          <li class="ds-card">
+            <div class="ds-card__media"><img [src]="f.img" [alt]="f.alt" [attr.width]="f.w" [attr.height]="f.h" loading="lazy" decoding="async" /></div>
+            <div class="ds-card__body">
+              <h3 class="ds-card__title">{{ f.title }}</h3>
+              <p class="ds-card__text">{{ f.text }}</p>
+            </div>
+          </li>
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section id="gallery" class="gal ds-section" aria-labelledby="gal-title">
+    <div class="ds-container"><div class="ds-section-head ds-section-head--center"><h2 id="gal-title" class="ds-h2 ds-upper">Галерея</h2></div></div>
+    <tb-drag-gallery [images]="g.GALLERY1" background="transparent" label="Семейное кафе «Вкусно как дома»" />
+  </section>
+
+  <section id="contacts" class="cont" aria-labelledby="cont-title">
+    <div class="cont__info">
+      <h2 id="cont-title" class="ds-h2 ds-upper">Контакты и адрес</h2>
+      <p class="cont__phone"><a [href]="'tel:' + phone.tel">{{ phone.display }}</a></p>
+      <address class="cont__addr">
+        <a [href]="orgUrl" target="_blank" rel="noopener">Воронеж, ул. Изыскателей, 221Ж</a><br />
+        Мы находимся на 502 км трассы М4-Дон
+      </address>
+      <p class="cont__links">
+        <a class="ds-btn ds-btn--accent" [href]="'tel:' + phone.tel">Позвонить</a>
+        <a class="ds-btn ds-btn--outline ds-on-dark" [href]="reviews" target="_blank" rel="noopener">Отзывы на Яндекс Картах</a>
+      </p>
+    </div>
+    <tb-yandex-map class="cont__map" [lat]="geo.latitude" [lng]="geo.longitude" [zoom]="13" [link]="orgUrl" title="Семейное кафе «Вкусно как дома» на карте" />
+  </section>
+</main>
+<tb-site-footer />

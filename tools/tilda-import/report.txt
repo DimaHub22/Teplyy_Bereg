@@ -1,0 +1,5 @@
+[index/hero] кнопка без ссылки: «ЗАКАЗАТЬ БАНКЕТ»
+[index/hero] Bnovo-виджет: {type:"horizontal",uid:"2f6384d2-0b59-458d-a6a9-e3fc43d93d10",lang:"ru",width:"100%",background:"#ffffff",bg_alpha:"0",p
+[index/stay-tabs] кнопка без ссылки: «НОМЕРА»
+[domikivroshe/hero] Bnovo-виджет: {type:"horizontal",uid:"2f6384d2-0b59-458d-a6a9-e3fc43d93d10",lang:"ru",width:"100%",background:"#fcf6e6",bg_alpha:"0",p
+[domikivroshe/booking] video-элемент 1778327597606000001: подключить вручную

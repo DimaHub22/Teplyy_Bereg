@@ -1,0 +1,12 @@
+<section class="lead ds-section" aria-labelledby="lead-title">
+  <div class="ds-container lead__inner">
+    <div class="lead__text">
+      <h2 id="lead-title" class="ds-h2 ds-upper">Оставьте заявку</h2>
+      <p class="ds-lead">Мы свяжемся с вами в ближайшее время, подробно ответим на все вопросы и при необходимости поможем связаться с нужной локацией</p>
+      <p class="lead__phone">Или позвоните: <a [href]="'tel:' + phone.tel">{{ phone.display }}</a></p>
+    </div>
+    <div class="lead__card">
+      <tb-lead-form [config]="form" source="index/lead" variant="box" />
+    </div>
+  </div>
+</section>

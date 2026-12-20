@@ -1,0 +1,25 @@
+<section class="hero" aria-labelledby="hero-title">
+  <tb-background-video class="hero__media" [sources]="videoSources" poster="/assets/images/home/home-hero-poster-1920.webp"
+    posterSrcset="/assets/images/home/home-hero-poster-960.webp 960w, /assets/images/home/home-hero-poster-1920.webp 1920w"
+    alt="Комплекс отдыха «Тёплый берег» на берегу реки Воронеж" />
+  <div class="hero__scrim" aria-hidden="true"></div>
+
+  <div class="ds-container hero__inner">
+    <h1 id="hero-title" class="hero__title ds-h1 ds-upper">Комплекс отдыха<br> в Воронеже</h1>
+    <p class="hero__lead">Отдых на первой линии реки Воронеж: уютные номера и домики у воды, панорамный ресторан, баня, бассейн, пляж, сцена, семейное кафе и яхт-клуб — всё в одном месте</p>
+    <a class="hero__address" [href]="mapLink" target="_blank" rel="noopener">
+      <img class="hero__pin" src="/assets/images/home/home-hero-1.webp" alt="" width="192" height="227" />
+      г. Воронеж, ул. Изыскателей, 221И
+    </a>
+
+    <div class="hero__actions">
+      <a class="ds-btn ds-btn--accent ds-btn--lg" routerLink="/booking">Забронировать отдых</a>
+      <button type="button" class="ds-btn ds-btn--outline ds-btn--lg" (click)="ui.openModal('callback', 'home/hero/banquet')">Заказать банкет</button>
+    </div>
+
+    <div class="hero__booking">
+      <p class="hero__booking-label">Проверить свободные даты</p>
+      <tb-bnovo-search variant="index" />
+    </div>
+  </div>
+</section>

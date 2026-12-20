@@ -1,0 +1,9 @@
+// Юридический текст: узкая колонка, дизайн-токены, без «Zero»-отступов
+:host { display: block; --header-bg: var(--ds-forest-900); }
+.doc { padding: var(--ds-space-8) var(--ds-gutter) var(--ds-space-9); background: var(--ds-bg); color: var(--ds-text); }
+.doc__body { max-width: 52rem; margin: 0 auto; font: 400 var(--ds-fs-body) / 1.65 var(--ds-font-body); }
+h1 { margin: 0 0 var(--ds-space-6); }
+h2 { margin: var(--ds-space-7) 0 var(--ds-space-3); font: 400 var(--ds-fs-h4) / 1.3 var(--ds-font-display); text-transform: uppercase; letter-spacing: 0.03em; }
+p, ul { margin: 0 0 var(--ds-space-3); }
+a { color: var(--ds-clay-700); }
+.doc__back { margin-top: var(--ds-space-7); }

@@ -1,0 +1,62 @@
+:host, :host *, :host *::before, :host *::after { box-sizing: border-box; }
+:host {
+  display: block; width: 100%;
+  --lf-input-color: #3f0506; --lf-border: #3f0506; --lf-border-w: 1px; --lf-input-bg: transparent;
+  --lf-title-color: #000; --lf-label-color: #000; --lf-els-color: var(--lf-label-color);
+  --lf-btn-color: #ece9e3; --lf-btn-bg: #3f0506; --lf-btn-bg-hover: #7d0f11;
+  --lf-input-size: 14px; --lf-input-h: 30px; --lf-title-size: 16px; --lf-els-size: 14px;
+  --lf-btn-radius: 0; --lf-btn-h: 38px; --lf-btn-w: auto; --lf-btn-size: 14px; --lf-input-radius: 0;
+  --lf-gap: 20px; --lf-input-weight: 400; --lf-btn-weight: 500;
+  font-family: var(--t-text-font);
+}
+.lf { display: flex; flex-direction: column; gap: var(--lf-gap); }
+.lf__group { display: flex; flex-direction: column; gap: 6px; border: 0; margin: 0; padding: 0; min-width: 0; }
+.lf__title { font-size: var(--lf-title-size); color: var(--lf-title-color); margin-bottom: 4px; padding: 0; }
+.lf__input {
+  width: 100%; min-height: max(var(--lf-input-h), 44px); padding: 0 12px;
+  font: var(--lf-input-weight) var(--lf-input-size)/1.33 var(--t-text-font); color: var(--lf-input-color);
+  background: var(--lf-input-bg); border: 0; border-bottom: var(--lf-border-w) solid var(--lf-border);
+  border-radius: var(--lf-input-radius); outline: none; -webkit-appearance: none; appearance: none;
+}
+.lf__input::placeholder { color: var(--lf-input-color); opacity: .5; }
+.lf__input:focus-visible { box-shadow: 0 2px 0 0 var(--lf-border); }
+.lf__textarea { min-height: 96px; padding-top: 10px; resize: vertical; }
+.lf__select { cursor: pointer; background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%; background-size: 5px 5px; background-repeat: no-repeat; }
+.lf__choice { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; font-size: var(--lf-els-size); color: var(--lf-els-color); line-height: 1.4; padding: 3px 0; }
+.lf__choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.lf__radio, .lf__check { flex: 0 0 auto; width: 18px; height: 18px; border: 1px solid var(--lf-els-color); margin-top: 0; }
+.lf__radio { border-radius: 50%; }
+.lf__choice input:checked + .lf__radio { box-shadow: inset 0 0 0 4px var(--lf-input-bg, #fff), inset 0 0 0 10px var(--lf-els-color); }
+.lf__choice input:checked + .lf__check { background: center / 12px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 10'%3E%3Cpath d='M1 5l3.5 3.5L11 1.5' fill='none' stroke='%23000' stroke-width='1.6'/%3E%3C/svg%3E"); }
+.lf__choice input:focus-visible + span { outline: 2px solid var(--tb-accent); outline-offset: 2px; }
+.lf__consent { font-size: 12px; }
+.lf__consent a { color: #d46837; }
+.lf__error { font-size: 13px; color: #c0392b; }
+.lf__group_invalid .lf__input { border-bottom-color: #c0392b; }
+.lf__submit {
+  align-self: flex-start; min-height: max(var(--lf-btn-h), 44px); width: var(--lf-btn-w); max-width: 100%; padding: 0 24px;
+  font: var(--lf-btn-weight) var(--lf-btn-size)/1 var(--t-text-font); color: var(--lf-btn-color);
+  background: var(--lf-btn-bg); border: 0; border-radius: var(--lf-btn-radius); cursor: pointer;
+  text-transform: uppercase; transition: background-color .2s ease;
+}
+.lf__submit:hover:not(:disabled) { background: var(--lf-btn-bg-hover); }
+.lf__submit:disabled { opacity: .7; cursor: progress; }
+.lf__fail { font-size: 14px; color: #c0392b; }
+.lf__fail a { color: inherit; }
+.lf__hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.lf__success { padding: 24px 0; color: var(--lf-title-color); }
+.lf__success-title { font-size: 24px; font-weight: 600; margin-bottom: 8px; }
+.lf__success-text { font-size: 16px; margin-bottom: 16px; }
+.lf__link { background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font-size: 14px; }
+
+// Вариант «box»: поля в рамке, крупные области нажатия, кнопка во всю ширину на телефонах (дизайн-система).
+:host(.lf-box) {
+  .lf__input { padding-inline: 16px; border: var(--lf-border-w) solid var(--lf-border); border-radius: var(--lf-input-radius); }
+  .lf__input:focus-visible { border-color: var(--ds-focus, #2b6f96); box-shadow: 0 0 0 3px rgb(43 111 150 / 25%); }
+  .lf__title { font-weight: 600; margin-bottom: 0; }
+  .lf__radio, .lf__check { border-color: var(--lf-border); background: var(--lf-input-bg); }
+  .lf__submit { padding-inline: 32px; text-transform: none; letter-spacing: 0; }
+  .lf__consent a { color: var(--ds-accent, #b8461f); }
+}
+@media (max-width: 599px) { :host(.lf-box) .lf__submit { align-self: stretch; width: 100%; } }

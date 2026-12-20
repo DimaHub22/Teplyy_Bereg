@@ -1,0 +1,83 @@
+[
+  {
+    "rec": "4364665601",
+    "type": "360"
+  },
+  {
+    "rec": "4364668001",
+    "type": "450"
+  },
+  {
+    "rec": "4364665701",
+    "type": "396",
+    "cname": "PoolMenuBarComponent",
+    "file": "./sections/menu-bar/menu-bar.component",
+    "selector": "tb-pool-menu-bar"
+  },
+  {
+    "rec": "4364665801",
+    "type": "396",
+    "cname": "PoolHeroComponent",
+    "file": "./sections/hero/hero.component",
+    "selector": "tb-pool-hero"
+  },
+  {
+    "rec": "4365485701",
+    "type": "215"
+  },
+  {
+    "rec": "4365356901",
+    "type": "1034"
+  },
+  {
+    "rec": "4365495001",
+    "type": "2911"
+  },
+  {
+    "rec": "4364666001",
+    "type": "396",
+    "cname": "PoolPricesComponent",
+    "file": "./sections/prices/prices.component",
+    "selector": "tb-pool-prices"
+  },
+  {
+    "rec": "4366261601",
+    "type": "396",
+    "cname": "PoolCabanasComponent",
+    "file": "./sections/cabanas/cabanas.component",
+    "selector": "tb-pool-cabanas"
+  },
+  {
+    "rec": "4366679501",
+    "type": "215"
+  },
+  {
+    "rec": "4366725501",
+    "type": "396",
+    "cname": "PoolBeachComponent",
+    "file": "./sections/beach/beach.component",
+    "selector": "tb-pool-beach"
+  },
+  {
+    "rec": "4368533301",
+    "type": "215"
+  },
+  {
+    "rec": "4367593601",
+    "type": "4201"
+  },
+  {
+    "rec": "4367330101",
+    "type": "396",
+    "cname": "PoolPricesNoteComponent",
+    "file": "./sections/prices-note/prices-note.component",
+    "selector": "tb-pool-prices-note"
+  },
+  {
+    "rec": "4368713001",
+    "type": "396",
+    "cname": "PoolFooterComponent",
+    "file": "./sections/footer/footer.component",
+    "selector": "tb-pool-footer"
+  }
+]

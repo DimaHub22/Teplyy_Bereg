@@ -1,0 +1,12 @@
+// Глобальные стили. Порядок важен: переменные → база → движок раскладки → компоненты дизайн-системы.
+// Стили секций и компонентов лежат рядом с ними (*.component.scss).
+@use 'styles/fonts';
+@use 'styles/variables';
+@use 'styles/reset';
+@use 'styles/canvas';
+@use 'styles/layout';
+@use 'styles/typography';
+@use 'styles/buttons';
+@use 'styles/forms';
+@use 'styles/cards';
+@use 'styles/utilities';

@@ -1,0 +1,14 @@
+// Миксины: повторяющиеся приёмы, чтобы не копировать их по компонентам.
+// Единое кольцо фокуса (цвет и размер из переменных дизайн-системы).
+@mixin focus-ring($offset: 3px) {
+  outline: 3px solid var(--ds-focus);
+  outline-offset: $offset;
+  border-radius: var(--ds-radius-sm);
+}
+// Скрыть визуально, оставить для экранных дикторов.
+@mixin visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+// Эффекты наведения только там, где есть мышь.
+@mixin hover-capable { @media (hover: hover) { @content; } }

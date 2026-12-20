@@ -1,0 +1,135 @@
+// ПЕРЕМЕННЫЕ САЙТА (CSS custom properties) — единственное место с цветами, шрифтами, размерами и отступами.
+//   --ds-*  дизайн-система (docs/refactor/DESIGN_SYSTEM.md): использовать в новом коде;
+//   --tb-*  палитра оригинала для шапки и старых секций, значения не менялись, заменяем постепенно на --ds-*;
+//   --t-*   шрифты секций, перенесённых из Tilda.
+// ──────────────────────────────────────────────────────────────────────────────
+// Наследие оригинала
+:root {
+  --t-text-font: 'TildaSans', Arial, sans-serif;
+  --t-headline-font: 'TildaSans', Arial, sans-serif;
+  --tb-cream: #faf2e8;
+  --tb-cream-2: #f6f1e8;
+  --tb-brown: #3c291b;
+  --tb-brown-dark: #2a1a10;
+  --tb-chocolate: #1b0a0a;
+  --tb-wine: #3f0506;
+  --tb-caramel: #cda58d;
+  --tb-caramel-hover: #be957d;
+  --tb-sand: #c19e83;
+  --tb-accent: #d46837;
+  --tb-white: #ffffff;
+  --tb-header-h: 0px;
+}
+
+// ──────────────────────────────────────────────────────────────────────────────
+// Дизайн-система «Тёплый берег»
+:root {
+  // ── Цвет: основной (берёзовая роща)
+  --ds-forest-900: #2b3714;
+  --ds-forest-800: #38461c;
+  --ds-forest-700: #455722; // основной бренд-цвет
+  --ds-forest-600: #576c2b;
+  --ds-forest-100: #e9eedd;
+
+  // ── Цвет: дополнительный (река, вода)
+  --ds-river-900: #1d3340;
+  --ds-river-700: #294554; // тёмная вода
+  --ds-river-500: #2b6f96; // читаемый синий (5.5:1 на белом)
+  --ds-river-300: #3886b0; // только декор, текст не использовать
+  --ds-river-100: #eaf2f9;
+
+  // ── Цвет: акцентный (глина / закат)
+  --ds-clay-700: #9a3a18;
+  --ds-clay-600: #b8461f; // кнопки и ссылки на светлом (5,3:1 с белым текстом)
+  --ds-clay-500: #d15b31; // декор: подчёркивания, иконки, крупные элементы
+  --ds-clay-100: #fbe6dc;
+
+  // ── Нейтральные тёплые
+  --ds-cream: #faf2e8;     // фон страницы
+  --ds-sand: #ece9e3;      // фон секций-«подложек»
+  --ds-sand-2: #ddd2c2;    // границы и разделители
+  --ds-white: #ffffff;     // карточки
+  --ds-ink: #3a2719;       // основной текст (12,8:1 на креме)
+  --ds-ink-2: #5b4636;     // вторичный текст (8:1)
+  --ds-ink-3: #6b5a4c;     // подписи (5,9:1 на креме)
+
+  // ── Роли (используются в компонентах)
+  --ds-bg: var(--ds-cream);
+  --ds-bg-alt: var(--ds-sand);
+  --ds-surface: var(--ds-white);
+  --ds-surface-water: var(--ds-river-100);
+  --ds-text: var(--ds-ink);
+  --ds-text-muted: var(--ds-ink-2);
+  --ds-text-subtle: var(--ds-ink-3);
+  --ds-text-on-dark: var(--ds-cream);
+  --ds-border: var(--ds-sand-2);
+  --ds-border-strong: #b9aa94;
+  --ds-primary: var(--ds-forest-700);
+  --ds-primary-hover: var(--ds-forest-800);
+  --ds-primary-active: var(--ds-forest-900);
+  --ds-secondary: var(--ds-river-700);
+  --ds-accent: var(--ds-clay-600);
+  --ds-accent-hover: var(--ds-clay-700);
+  --ds-focus: var(--ds-river-500);
+  --ds-success: #2f6b3a;
+  --ds-error: #b3261e;
+  --ds-overlay: rgb(42 26 16 / 55%);
+
+  // ── Шрифты. Anticva — только для заголовков (декоративный), TildaSans — всё остальное.
+  --ds-font-display: 'Anticva', Georgia, 'Times New Roman', serif;
+  --ds-font-body: 'TildaSans', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+
+  // ── Типографика: плавные размеры (320 → 1920 px)
+  --ds-fs-h1: clamp(2.25rem, 1.55rem + 3.4vw, 4.5rem);    // 36 → 72
+  --ds-fs-h2: clamp(1.75rem, 1.3rem + 2vw, 3rem);          // 28 → 48
+  --ds-fs-h3: clamp(1.375rem, 1.15rem + 1vw, 2rem);        // 22 → 32
+  --ds-fs-h4: clamp(1.125rem, 1.05rem + 0.4vw, 1.375rem);  // 18 → 22
+  --ds-fs-lead: clamp(1.125rem, 1.05rem + 0.4vw, 1.375rem);// 18 → 22
+  --ds-fs-body: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);    // 16 → 18
+  --ds-fs-small: 0.875rem;                                  // 14
+  --ds-fs-caption: 0.8125rem;                               // 13 (минимум для подписей)
+  --ds-fs-button: 1rem;                                     // 16
+  --ds-lh-tight: 1.1;
+  --ds-lh-heading: 1.2;
+  --ds-lh-body: 1.6;
+  --ds-measure: 65ch;   // максимальная длина строки текста
+  --ds-measure-lead: 52ch;
+
+  // ── Отступы: шкала 4 px
+  --ds-space-1: 0.25rem;  // 4
+  --ds-space-2: 0.5rem;   // 8
+  --ds-space-3: 0.75rem;  // 12
+  --ds-space-4: 1rem;     // 16
+  --ds-space-5: 1.5rem;   // 24
+  --ds-space-6: 2rem;     // 32
+  --ds-space-7: 3rem;     // 48
+  --ds-space-8: 4rem;     // 64
+  --ds-space-9: 6rem;     // 96
+  --ds-space-10: 8rem;    // 128
+  --ds-section-y: clamp(3rem, 2rem + 5vw, 7.5rem);  // вертикальный отступ секции 48 → 120
+  --ds-gap: clamp(1rem, 0.7rem + 1.2vw, 2rem);      // промежуток в сетках 16 → 32
+
+  // ── Контейнеры
+  --ds-container: 80rem;         // 1280 — основной контент
+  --ds-container-wide: 90rem;    // 1440 — широкие галереи и hero
+  --ds-container-narrow: 45rem;  // 720  — текстовые блоки
+  --ds-gutter: clamp(1rem, 0.5rem + 2.4vw, 3rem);   // боковые поля 16 → 48
+
+  // ── Форма
+  --ds-radius-sm: 0.5rem;   // 8  — поля, метки
+  --ds-radius-md: 0.75rem;  // 12 — кнопки
+  --ds-radius-lg: 1.25rem;  // 20 — карточки
+  --ds-radius-xl: 1.75rem;  // 28 — крупные фото
+  --ds-radius-pill: 999px;
+  --ds-shadow-sm: 0 1px 2px rgb(58 39 25 / 8%), 0 1px 3px rgb(58 39 25 / 6%);
+  --ds-shadow-md: 0 4px 12px rgb(58 39 25 / 10%), 0 2px 4px rgb(58 39 25 / 6%);
+  --ds-shadow-lg: 0 16px 40px rgb(58 39 25 / 16%);
+  --ds-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ds-dur: 0.2s;
+  --ds-touch: 2.75rem; // 44 px — минимальная область касания
+}
+
+// Темы страниц: то же ядро, другой характер. Подключаются классом на корне страницы.
+.ds-theme-bath { --ds-primary: #3f0506; --ds-primary-hover: #2a0304; --ds-primary-active: #1c0203; --ds-accent: #a2246f; --ds-accent-hover: #801b58; --ds-bg: #faf2e8; }
+.ds-theme-water { --ds-primary: var(--ds-river-700); --ds-primary-hover: var(--ds-river-900); --ds-primary-active: #12232d; --ds-bg: var(--ds-river-100); --ds-accent: var(--ds-clay-600); }
+.ds-theme-festive { --ds-primary: #8c1a14; --ds-primary-hover: #6e130f; --ds-primary-active: #520e0b; --ds-accent: #8a5a12; --ds-bg: #f7efe5; }

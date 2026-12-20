@@ -1,0 +1,33 @@
+<section class="places ds-section ds-section--alt" aria-labelledby="places-title">
+  <div class="ds-container">
+    <div class="ds-section-head ds-section-head--center">
+      <h2 id="places-title" class="ds-h2 ds-upper">Что есть на Тёплом береге</h2>
+      <p class="ds-lead">Семь мест для отдыха и праздников на одной территории у реки</p>
+    </div>
+    <ul class="places__grid" role="list">
+      @for (p of places; track p.title) {
+        <li class="places__cell">
+          @if (p.href) {
+            <a class="ds-card ds-card--service places__card" [href]="p.href" target="_blank" rel="noopener">
+              <div class="ds-card__media"><img [src]="p.image.src" [alt]="p.image.alt" [width]="p.image.width" [height]="p.image.height" loading="lazy" decoding="async" /></div>
+              <div class="ds-card__body">
+                <h3 class="ds-card__title ds-upper" [innerHTML]="p.title | quotes"></h3>
+                <p class="ds-card__text">{{ p.text }}</p>
+                <span class="places__more">Подробнее</span>
+              </div>
+            </a>
+          } @else {
+            <a class="ds-card ds-card--service places__card" [routerLink]="p.link">
+              <div class="ds-card__media"><img [src]="p.image.src" [alt]="p.image.alt" [width]="p.image.width" [height]="p.image.height" loading="lazy" decoding="async" /></div>
+              <div class="ds-card__body">
+                <h3 class="ds-card__title ds-upper" [innerHTML]="p.title | quotes"></h3>
+                <p class="ds-card__text">{{ p.text }}</p>
+                <span class="places__more">Подробнее</span>
+              </div>
+            </a>
+          }
+        </li>
+      }
+    </ul>
+  </div>
+</section>

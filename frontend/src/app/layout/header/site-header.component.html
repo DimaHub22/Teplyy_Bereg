@@ -1,0 +1,51 @@
+<header class="header">
+  <div class="header__bar">
+    <a class="header__logo" routerLink="/" aria-label="Тёплый берег — на главную">
+      <img src="/assets/logos/logo-light.webp" alt="Тёплый берег — комплекс отдыха" width="300" height="69" />
+    </a>
+    <nav class="header__nav" aria-label="Основное меню">
+      <ul class="header__list" role="list">
+        @for (item of nav; track item.label) {
+          <li>
+            @if (item.href) {
+              <a class="header__link" [href]="item.href" target="_blank" rel="noopener">{{ item.label }}</a>
+            } @else {
+              <a class="header__link" [routerLink]="item.link" [fragment]="item.fragment" routerLinkActive="header__link_active"
+                 [routerLinkActiveOptions]="{ exact: true }">{{ item.label }}</a>
+            }
+          </li>
+        }
+      </ul>
+    </nav>
+    <div class="header__right">
+      <tb-social-links class="header__social" />
+      <button type="button" class="header__cta" (click)="ui.openModal('callback', 'header')">Заказать звонок</button>
+    </div>
+    <button type="button" class="header__burger" [class.header__burger_open]="ui.menuOpen()"
+            [attr.aria-expanded]="ui.menuOpen()" aria-controls="mobile-menu"
+            [attr.aria-label]="ui.menuOpen() ? 'Закрыть меню' : 'Открыть меню'" (click)="ui.toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="mmenu" [class.mmenu_open]="ui.menuOpen()" [attr.aria-hidden]="!ui.menuOpen()" [attr.inert]="ui.menuOpen() ? null : ''">
+    <nav aria-label="Мобильное меню">
+      <ul class="mmenu__list" role="list">
+        @for (item of nav; track item.label) {
+          <li>
+            @if (item.href) {
+              <a class="mmenu__link" [href]="item.href" target="_blank" rel="noopener" (click)="ui.closeMenu()">{{ item.label }}</a>
+            } @else {
+              <a class="mmenu__link" [routerLink]="item.link" [fragment]="item.fragment" (click)="ui.closeMenu()">{{ item.label }}</a>
+            }
+          </li>
+        }
+      </ul>
+    </nav>
+    <div class="mmenu__bottom">
+      <a class="mmenu__phone" [href]="'tel:' + site.phones.hotel.tel">{{ site.phones.hotel.display }}</a>
+      <button type="button" class="mmenu__cta" (click)="ui.openModal('callback', 'mobile-menu')">Заказать звонок</button>
+      <tb-social-links />
+    </div>
+  </div>
+</header>

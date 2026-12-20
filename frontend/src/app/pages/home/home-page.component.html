@@ -1,0 +1,31 @@
+<tb-site-header />
+<main id="main">
+  <tb-home-hero />
+  <tb-home-advantages />
+  <section class="home-moments" aria-label="Самые тёплые моменты">
+    <tb-marquee-gallery [images]="moments" [duration]="90" [durationMobile]="50" />
+  </section>
+  <tb-home-welcome />
+  <tb-home-stay />
+  <tb-home-booking-help />
+  <tb-cover-slider id="wedding" label="Свадьба на «Тёплом берегу»" [slides]="weddingSlides" />
+  <tb-home-wedding-gift />
+  <section class="home-wedding-gallery" aria-label="Фотографии свадеб">
+    <tb-mosaic-gallery [tiles]="weddingTiles" />
+  </section>
+  <tb-home-banquets-link />
+  <tb-home-locations />
+  <tb-home-lead />
+  <section id="map" class="home-map ds-section" aria-labelledby="map-title">
+    <div class="ds-container">
+      <div class="home-map__head">
+        <h2 id="map-title" class="ds-h2 ds-upper">Как нас найти</h2>
+        <p class="home-map__address">Воронеж, ул. Изыскателей, 221И · <a class="ds-link" [href]="mapLink" target="_blank" rel="noopener">Открыть в Яндекс Картах</a></p>
+      </div>
+      <tb-yandex-map class="home-map__frame" [lat]="geo.latitude" [lng]="geo.longitude" />
+    </div>
+  </section>
+  <tb-home-contacts />
+</main>
+<tb-site-footer />
+<tb-newyear-popup />

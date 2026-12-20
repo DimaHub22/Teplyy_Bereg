@@ -1,0 +1,342 @@
+// Стили перенесены из блока «Поп-ап Новый год 2027» оригинала.
+.vb-pop-ny,
+    .vb-pop-ny * { box-sizing: border-box; }
+
+    .vb-pop-ny__backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 8, 4, 0.72);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 9998;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.45s ease, visibility 0.45s ease;
+    }
+
+    .vb-pop-ny__backdrop--visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .vb-pop-ny__dialog {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.92);
+      width: min(560px, calc(100vw - 32px));
+      max-height: calc(100vh - 32px);
+      background: linear-gradient(180deg, #1a0f08 0%, #2a1810 100%);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(214, 165, 95, 0.25);
+      z-index: 9999;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+    }
+
+        .vb-pop-ny__dialog--visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .vb-pop-ny__close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(15, 8, 4, 0.55);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border: 1px solid rgba(214, 165, 95, 0.35);
+      color: #f6e3c4;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      transition: background 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .vb-pop-ny__close:hover,
+    .vb-pop-ny__close:focus-visible {
+      background: rgba(214, 165, 95, 0.25);
+      border-color: rgba(246, 227, 196, 0.7);
+      transform: rotate(90deg);
+      outline: none;
+    }
+
+    .vb-pop-ny__close-icon {
+      width: 14px;
+      height: 14px;
+      position: relative;
+    }
+
+    .vb-pop-ny__close-icon::before,
+    .vb-pop-ny__close-icon::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 16px;
+      height: 1.5px;
+      background: currentColor;
+      border-radius: 2px;
+    }
+
+    .vb-pop-ny__close-icon::before { transform: translate(-50%, -50%) rotate(45deg); }
+    .vb-pop-ny__close-icon::after  { transform: translate(-50%, -50%) rotate(-45deg); }
+
+    .vb-pop-ny__media {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      flex-shrink: 0;
+      max-height: 44vh;
+      min-height: 220px;
+      background: #1a0f08;
+    }
+
+    .vb-pop-ny__media-item {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .vb-pop-ny__image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transform: scale(1.02);
+    }
+
+    .vb-pop-ny__media-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg,
+        rgba(15, 8, 4, 0) 0%,
+        rgba(15, 8, 4, 0.05) 35%,
+        rgba(15, 8, 4, 0.55) 70%,
+        rgba(26, 15, 8, 0.95) 100%);
+      pointer-events: none;
+    }
+
+    .vb-pop-ny__media-overlay--soft {
+      background: linear-gradient(180deg,
+        rgba(15, 8, 4, 0.25) 0%,
+        rgba(15, 8, 4, 0.4) 100%);
+    }
+
+    .vb-pop-ny__media-divider {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      height: 1px;
+      background: rgba(214, 165, 95, 0.35);
+      transform: translateY(-0.5px);
+      pointer-events: none;
+    }
+
+    .vb-pop-ny__media-tag {
+      position: absolute;
+      top: 16px;
+      left: 20px;
+      font-family: var(--t-text-font, "Helvetica Neue", Arial, sans-serif);
+      font-size: 10px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #f6e3c4;
+      background: rgba(15, 8, 4, 0.55);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border: 1px solid rgba(214, 165, 95, 0.35);
+      padding: 6px 12px;
+      border-radius: 999px;
+      z-index: 1;
+    }
+
+    .vb-pop-ny__body {
+      padding: 26px 28px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+    }
+
+    .vb-pop-ny__eyebrow {
+      font-family: var(--t-text-font, "Helvetica Neue", Arial, sans-serif);
+      font-size: 11px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #d6a55f;
+      margin: 0;
+      font-weight: 500;
+    }
+
+    .vb-pop-ny__title {
+      font-family: var(--t-headline-font, "Georgia", "Times New Roman", serif);
+      font-size: clamp(22px, 4.4vw, 28px);
+      line-height: 1.15;
+      letter-spacing: 0.02em;
+      color: #f6e3c4;
+      margin: 0;
+      font-weight: 500;
+      text-transform: uppercase;
+    }
+
+    .vb-pop-ny__text {
+      font-family: var(--t-text-font, "Helvetica Neue", Arial, sans-serif);
+      font-size: 14px;
+      line-height: 1.55;
+      color: rgba(246, 227, 196, 0.78);
+      margin: 0;
+    }
+
+    .vb-pop-ny__features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      padding: 10px 0 4px;
+      margin: 0;
+    }
+
+    .vb-pop-ny__feature {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--t-text-font, "Helvetica Neue", Arial, sans-serif);
+      font-size: 12px;
+      color: rgba(246, 227, 196, 0.85);
+    }
+
+    .vb-pop-ny__feature-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #d6a55f;
+      box-shadow: 0 0 8px rgba(214, 165, 95, 0.6);
+      flex-shrink: 0;
+    }
+
+    .vb-pop-ny__cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 16px 24px;
+      margin-top: 8px;
+      background: linear-gradient(180deg, #f6e3c4 0%, #d6a55f 100%);
+      color: #1a0f08;
+      font-family: var(--t-text-font, "Helvetica Neue", Arial, sans-serif);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+      box-shadow: 0 12px 30px rgba(214, 165, 95, 0.35);
+    }
+
+    .vb-pop-ny__cta:hover,
+    .vb-pop-ny__cta:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px rgba(214, 165, 95, 0.5);
+      filter: brightness(1.05);
+      outline: none;
+    }
+
+    .vb-pop-ny__cta:active {
+      transform: translateY(0);
+    }
+
+    .vb-pop-ny__cta-arrow {
+      width: 18px;
+      height: 1.5px;
+      background: currentColor;
+      position: relative;
+      transition: transform 0.25s ease;
+    }
+
+    .vb-pop-ny__cta-arrow::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 50%;
+      width: 7px;
+      height: 7px;
+      border-top: 1.5px solid currentColor;
+      border-right: 1.5px solid currentColor;
+      transform: translateY(-50%) rotate(45deg);
+    }
+
+    .vb-pop-ny__cta:hover .vb-pop-ny__cta-arrow {
+      transform: translateX(4px);
+    }
+
+    @media (max-width: 640px) {
+      .vb-pop-ny__media {
+        max-height: 38vh;
+        min-height: 180px;
+      }
+      .vb-pop-ny__dialog {
+        width: calc(100vw - 24px);
+        border-radius: 18px;
+      }
+      .vb-pop-ny__close {
+        top: 10px;
+        right: 10px;
+        width: 34px;
+        height: 34px;
+      }
+      .vb-pop-ny__body {
+        padding: 22px 22px 24px;
+        gap: 12px;
+      }
+      .vb-pop-ny__features {
+        gap: 6px 10px;
+      }
+      .vb-pop-ny__feature {
+        font-size: 11px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .vb-pop-ny__title {
+        font-size: 20px;
+      }
+      .vb-pop-ny__body {
+        padding: 20px 18px 22px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .vb-pop-ny__backdrop,
+      .vb-pop-ny__dialog,
+      .vb-pop-ny__close,
+      .vb-pop-ny__cta,
+      .vb-pop-ny__cta-arrow {
+        transition: none;
+      }
+      .vb-pop-ny__dialog--visible,
+      .vb-pop-ny__backdrop--visible {
+        transform: translate(-50%, -50%) scale(1);
+      }
+    }

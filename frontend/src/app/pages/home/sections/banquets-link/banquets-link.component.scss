@@ -1,0 +1,3 @@
+:host { display: block; background: var(--ds-bg); }
+.banquets { display: flex; justify-content: center; padding-block: var(--ds-space-6) var(--ds-space-8); text-align: center; }
+@media (max-width: 599px) { .banquets .ds-btn { width: 100%; } }

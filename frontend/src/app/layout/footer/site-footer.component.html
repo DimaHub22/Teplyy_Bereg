@@ -1,0 +1,36 @@
+<footer class="footer ds-on-dark">
+  <div class="ds-container footer__inner">
+    <div class="footer__brand">
+      <a routerLink="/" aria-label="Тёплый берег — на главную"><img src="/assets/logos/logo-light.webp" alt="Тёплый берег — комплекс отдыха" width="300" height="69" loading="lazy" decoding="async" /></a>
+      <p class="footer__note">Комплекс отдыха на первой линии реки Воронеж</p>
+    </div>
+
+    <nav class="footer__col" aria-label="Разделы комплекса">
+      <h2 class="footer__heading">Комплекс</h2>
+      <ul class="footer__list" role="list">
+        <li><a routerLink="/" fragment="rooms">Номера</a></li>
+        <li><a routerLink="/domikivroshe">Домики</a></li>
+        <li><a routerLink="/teploipar">Баня</a></li>
+        <li><a [href]="restaurant" target="_blank" rel="noopener">Ресторан</a></li>
+        <li><a routerLink="/vkusnokakdoma">Семейное кафе</a></li>
+        <li><a routerLink="/sunnyside">Яхт-клуб</a></li>
+        <li><a routerLink="/poolbeach">Открытый бассейн</a></li>
+        <li><a routerLink="/" fragment="map">Карта территории</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__col">
+      <h2 class="footer__heading">Телефоны</h2>
+      <ul class="footer__list" role="list">
+        @for (p of phones; track p.tel) {
+          <li><span class="footer__label">{{ p.label }}</span><a class="footer__phone" [href]="'tel:' + p.tel">{{ p.display }}</a></li>
+        }
+      </ul>
+    </div>
+  </div>
+
+  <div class="ds-container footer__bottom">
+    <p class="footer__legal">Права защищены · <a routerLink="/privacy">Политика конфиденциальности</a></p>
+    <a class="footer__top" href="#top" (click)="ui.scrollTop($event)">↑ Наверх</a>
+  </div>
+</footer>

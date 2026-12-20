@@ -1,0 +1,11 @@
+<section class="advantages ds-section" aria-label="Преимущества комплекса">
+  <ul class="ds-container advantages__list" role="list">
+    @for (item of items; track item.title) {
+      <li class="advantages__item">
+        <span class="advantages__icon"><img [src]="item.icon" alt="" width="64" height="64" loading="lazy" decoding="async" /></span>
+        <h2 class="advantages__title ds-h4 ds-upper">{{ item.title }}</h2>
+        <p class="advantages__text">{{ item.text }}</p>
+      </li>
+    }
+  </ul>
+</section>

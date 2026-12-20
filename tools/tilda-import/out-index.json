@@ -1,0 +1,160 @@
+[
+  {
+    "rec": "3539655401",
+    "type": "2083"
+  },
+  {
+    "rec": "3540167201",
+    "type": "2083"
+  },
+  {
+    "rec": "3540195101",
+    "type": "2432"
+  },
+  {
+    "rec": "4332249301",
+    "type": "396",
+    "cname": "HomeHeroComponent",
+    "file": "./sections/hero/hero.component",
+    "selector": "tb-home-hero"
+  },
+  {
+    "rec": "6245412801",
+    "type": "1370"
+  },
+  {
+    "rec": "6245455901",
+    "type": "1370"
+  },
+  {
+    "rec": "6245456301",
+    "type": "1370"
+  },
+  {
+    "rec": "3531678801",
+    "type": "396",
+    "cname": "HomeAdvantagesComponent",
+    "file": "./sections/advantages/advantages.component",
+    "selector": "tb-home-advantages"
+  },
+  {
+    "rec": "3542198801",
+    "type": "552"
+  },
+  {
+    "rec": "3543402701",
+    "type": "131"
+  },
+  {
+    "rec": "3533487801",
+    "type": "396",
+    "cname": "HomeWelcomeComponent",
+    "file": "./sections/welcome/welcome.component",
+    "selector": "tb-home-welcome"
+  },
+  {
+    "rec": "3561359301",
+    "type": "396",
+    "cname": "HomeStayTabsComponent",
+    "file": "./sections/stay-tabs/stay-tabs.component",
+    "selector": "tb-home-stay-tabs"
+  },
+  {
+    "rec": "3561570401",
+    "type": "396",
+    "cname": "HomeStayHotelComponent",
+    "file": "./sections/stay-hotel/stay-hotel.component",
+    "selector": "tb-home-stay-hotel"
+  },
+  {
+    "rec": "3563093901",
+    "type": "396",
+    "cname": "HomeStayCottagesComponent",
+    "file": "./sections/stay-cottages/stay-cottages.component",
+    "selector": "tb-home-stay-cottages"
+  },
+  {
+    "rec": "3568356601",
+    "type": "131"
+  },
+  {
+    "rec": "4363684601",
+    "type": "396",
+    "cname": "HomeBookingHelpComponent",
+    "file": "./sections/booking-help/booking-help.component",
+    "selector": "tb-home-booking-help"
+  },
+  {
+    "rec": "3812718301",
+    "type": "131"
+  },
+  {
+    "rec": "3569259501",
+    "type": "734"
+  },
+  {
+    "rec": "4362929101",
+    "type": "396",
+    "cname": "HomeWeddingGiftComponent",
+    "file": "./sections/wedding-gift/wedding-gift.component",
+    "selector": "tb-home-wedding-gift"
+  },
+  {
+    "rec": "3569930501",
+    "type": "1236"
+  },
+  {
+    "rec": "3814815401",
+    "type": "396",
+    "cname": "HomeBanquetsLinkComponent",
+    "file": "./sections/banquets-link/banquets-link.component",
+    "selector": "tb-home-banquets-link"
+  },
+  {
+    "rec": "3815153001",
+    "type": "396",
+    "cname": "HomeLocationsComponent",
+    "file": "./sections/locations/locations.component",
+    "selector": "tb-home-locations"
+  },
+  {
+    "rec": "4314081301",
+    "type": "396",
+    "cname": "HomePoolBeachComponent",
+    "file": "./sections/pool-beach/pool-beach.component",
+    "selector": "tb-home-pool-beach"
+  },
+  {
+    "rec": "4362748301",
+    "type": "215"
+  },
+  {
+    "rec": "4362052501",
+    "type": "396",
+    "cname": "HomeLeadComponent",
+    "file": "./sections/lead/lead.component",
+    "selector": "tb-home-lead"
+  },
+  {
+    "rec": "1953979961",
+    "type": "125"
+  },
+  {
+    "rec": "4359237801",
+    "type": "215"
+  },
+  {
+    "rec": "4358697701",
+    "type": "396",
+    "cname": "HomeContactsComponent",
+    "file": "./sections/contacts/contacts.component",
+    "selector": "tb-home-contacts"
+  },
+  {
+    "rec": "4110914701",
+    "type": "396",
+    "cname": "HomeFooterComponent",
+    "file": "./sections/footer/footer.component",
+    "selector": "tb-home-footer"
+  }
+]

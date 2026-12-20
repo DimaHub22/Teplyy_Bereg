@@ -1,0 +1,138 @@
+// Движок свободной раскладки (.canvas): позиционирование элементов, кнопки, анимации появления.
+// Воспроизводит поведение Zero-блока Tilda без её скриптов. Классы — см. tools/tilda-import/class-map.mjs.
+@use 'breakpoints';
+
+.tb-section { display: block; position: relative; overflow-x: clip; }
+.canvas { -webkit-text-size-adjust: 100%; }
+.canvas__board { position: relative; width: 100%; height: 100vh; overflow: hidden; }
+.canvas__backdrop { position: absolute; left: 0; top: 0; z-index: 0; width: 100%; height: 100vh; }
+.canvas__tint { position: absolute; left: 0; top: 0; z-index: 1; width: 100%; height: 100vh; pointer-events: none; }
+.canvas .canvas__item { position: absolute; box-sizing: border-box; display: table; }
+.canvas .canvas__content {
+  display: table-cell; vertical-align: middle; width: 100%;
+  -webkit-text-size-adjust: 100%; text-size-adjust: 100%;
+  overflow-wrap: break-word;
+}
+.canvas .canvas__content ul, .canvas .canvas__content ol { margin-bottom: 0; }
+.canvas a.canvas__content { text-decoration: none; }
+.canvas a.canvas__content, .canvas .canvas__content a { cursor: pointer; }
+.canvas .canvas__image { width: 100%; height: auto; display: block; }
+.canvas .canvas__html { vertical-align: top; }
+.canvas .canvas__item[data-elem-type='image'] .canvas__content { overflow: hidden; }
+.canvas .canvas__item[data-elem-type='shape'] .canvas__content { background-repeat: no-repeat; }
+.canvas .canvas__item[data-elem-type='video'] .canvas__content,
+.canvas .canvas__item[data-elem-type='html'] .canvas__content { display: block; height: 100%; }
+.canvas .canvas__item[data-elem-type='form'] { display: block; }
+.canvas .canvas__item[data-elem-type='form'] .canvas__content { display: block; }
+
+// Флекс-артборды (автолейаут Tilda)
+.canvas__item--flex,
+.canvas__board--flex > .canvas__item:not(.canvas__item--absolute),
+.canvas__board--flex > .canvas__group:not(.canvas__group--absolute) {
+  position: relative !important; left: initial !important; top: initial !important;
+  height: fit-content; flex-shrink: 0;
+}
+.canvas__group { position: absolute; display: block; }
+.canvas__group--flex { display: flex; }
+
+// Кнопки
+.canvas .canvas__item[data-elem-type='button'] { display: block; }
+.canvas .canvas__item[data-elem-type='button'] .canvas__content {
+  display: flex; box-sizing: border-box; width: 100%; height: 100%;
+  flex-direction: row; justify-content: center; align-items: center; overflow: hidden; position: relative;
+}
+.canvas .canvas__item[data-elem-type='button'] .canvas__content::after {
+  content: ''; display: block; position: absolute; width: 100%; height: 100%; left: 0; top: 0;
+  pointer-events: none; opacity: 0; z-index: -1;
+}
+.canvas .canvas__button-body { display: flex; flex-direction: row; align-items: center; justify-content: center; flex: 0 1 auto; min-width: 0; }
+.canvas .canvas__button-label { flex: 1 1 0; text-overflow: ellipsis; }
+.canvas .canvas__button-icon { flex: 0 0 auto; position: relative; }
+.canvas .canvas__button-icon::before,
+.canvas .canvas__button-icon::after {
+  position: absolute; top: 0; left: 0; display: block; width: 100%; height: 100%;
+  background-position: center; background-size: contain; background-repeat: no-repeat; content: '';
+}
+.canvas .canvas__button-icon::before { background-image: var(--icon, none); transition: opacity .2s cubic-bezier(.25,1,.5,1), visibility .2s; }
+.canvas .canvas__button-icon::after { opacity: 0; visibility: hidden; background-image: var(--icon-hover, none); transition: opacity .2s cubic-bezier(.45,0,.55,1), visibility .2s; }
+@media (hover: hover) {
+  .canvas .canvas__content:hover .canvas__button-icon:not(.canvas__button-icon--no-hover)::after { opacity: 1; visibility: visible; }
+  .canvas .canvas__content:hover .canvas__button-icon:not(.canvas__button-icon--no-hover)::before { opacity: 0; visibility: hidden; }
+  .canvas .canvas__content:hover .canvas__button-icon.canvas__button-icon--no-default { display: block; }
+}
+.canvas .canvas__button-icon--no-default { display: none; }
+.canvas .canvas__button-icon--arrow-default::before {
+  mask-image: var(--icon, none); -webkit-mask-image: var(--icon, none);
+  mask-position: center; mask-size: contain; mask-repeat: no-repeat;
+  -webkit-mask-position: center; -webkit-mask-size: contain; -webkit-mask-repeat: no-repeat;
+  background-color: currentcolor; background-image: none;
+}
+.canvas .canvas__button-icon--arrow-hover::after {
+  mask-image: var(--icon-hover, none); -webkit-mask-image: var(--icon-hover, none);
+  mask-position: center; mask-size: contain; mask-repeat: no-repeat;
+  -webkit-mask-position: center; -webkit-mask-size: contain; -webkit-mask-repeat: no-repeat;
+  background-color: currentcolor; background-image: none;
+}
+.canvas .canvas__button-frame { position: absolute; inset: 0; z-index: 1; border-radius: inherit; transition-duration: inherit; transition-timing-function: inherit; pointer-events: none; }
+.canvas .canvas__button-frame::before, .canvas .canvas__button-frame::after { backface-visibility: hidden; position: absolute; inset: 0; content: ''; border-radius: inherit; z-index: 1; }
+.canvas .canvas__button-frame::after { opacity: 0; transition-property: opacity; transition-duration: inherit; transition-timing-function: inherit; }
+.canvas .canvas__content--positioned { position: relative; overflow: hidden; }
+
+// Анимации появления (эквивалент tilda-animation-2.0). Скрываем только когда JS
+// гарантированно запустится (класс tb-anim ставится инлайн-скриптом в <head>).
+html.tb-anim [data-animate-style]:not(.is-animated) { opacity: 0; }
+@include breakpoints.tilda-mobile {
+  html.tb-anim [data-animate-style]:not([data-animate-mobile='y']):not(.is-animated) { opacity: 1; }
+}
+[data-animate-style] {
+  backface-visibility: hidden;
+  transition-property: opacity, transform;
+  transition-timing-function: cubic-bezier(.19, 1, .22, 1);
+}
+html.tb-anim [data-animate-style='fadeinup']:not(.is-animated) { transform: translateY(var(--anim-distance, 100px)); }
+html.tb-anim [data-animate-style='fadeindown']:not(.is-animated) { transform: translateY(calc(-1 * var(--anim-distance, 100px))); }
+html.tb-anim [data-animate-style='fadeinleft']:not(.is-animated) { transform: translateX(var(--anim-distance, 100px)); }
+html.tb-anim [data-animate-style='fadeinright']:not(.is-animated) { transform: translateX(calc(-1 * var(--anim-distance, 100px))); }
+html.tb-anim [data-animate-style='zoomin']:not(.is-animated) { transform: scale(var(--anim-scale, .9)); }
+html.tb-anim [data-animate-style='zoomout']:not(.is-animated) { transform: scale(var(--anim-scale, 1.2)); }
+@include breakpoints.tilda-mobile {
+  html.tb-anim [data-animate-style]:not([data-animate-mobile='y']):not(.is-animated) { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.tb-anim [data-animate-style]:not(.is-animated) { opacity: 1; transform: none; }
+}
+
+// Масштабирование по окну
+.canvas__board[data-artboard-upscale='window'] > .canvas__item,
+.canvas__board[data-artboard-upscale='window'] > .canvas__group { zoom: var(--zoom, 1); }
+
+// Закреплённые панели: до триггера скрыты, затем выезжают сверху
+.tb-fixed-artboard {
+  position: fixed !important; top: 0; left: 0; right: 0; z-index: 990;
+  transform: translateY(-110%); opacity: 0; pointer-events: none;
+  transition: transform .4s ease, opacity .4s ease;
+}
+.tb-fixed-artboard.tb-fixed-artboard_active { transform: none; opacity: 1; pointer-events: auto; }
+
+// Семантические теги вместо <div> в атомах (h1–h3, p, button) — без собственных отступов и рамок
+.canvas :is(h1, h2, h3, p).canvas__content { margin: 0; font: inherit; color: inherit; }
+.canvas button.canvas__content { margin: 0; padding: 0; border: 0; font: inherit; color: inherit; background: none; cursor: pointer; text-align: inherit; -webkit-appearance: none; appearance: none; }
+.canvas .canvas__cell--bg { background-size: cover; background-position: center; background-repeat: no-repeat; }
+
+// Артборды с высотой «по содержимому» (hug): Tilda подгоняет высоту скриптом, здесь — CSS
+.canvas__board[data-artboard-heightmode='hug'] { height: auto !important; }
+.canvas__board[data-artboard-heightmode='hug'] > .canvas__backdrop,
+.canvas__board[data-artboard-heightmode='hug'] > .canvas__tint { height: 100% !important; }
+
+// Фоновая текстура страницы (T674 оригинала, страница кафе)
+.tb-page-texture { position: fixed; inset: 0; z-index: -1; background-repeat: repeat; pointer-events: none; }
+.tb-page { display: block; position: relative; isolation: isolate; }
+
+// Без JavaScript (и для поисковых роботов) элементы с пошаговой анимацией не скрываются
+html:not(.tb-anim) .canvas__item--pending { opacity: 1 !important; }
+
+// Flex-артборды растут по содержимому (высота из Tilda остаётся минимальной) — без обрезки контента
+.canvas__board.canvas__board--flex:not([data-artboard-heightmode='hug']):not([data-artboard-height_vh]) { height: auto !important; }
+.canvas__board.canvas__board--flex:not([data-artboard-heightmode='hug']):not([data-artboard-height_vh]) > :is(.canvas__backdrop, .canvas__tint) { height: 100% !important; min-height: 0 !important; }
+.canvas__board[data-artboard-heightmode='hug'],
+.canvas__board[data-artboard-heightmode='hug'] > :is(.canvas__backdrop, .canvas__tint) { min-height: 0 !important; }

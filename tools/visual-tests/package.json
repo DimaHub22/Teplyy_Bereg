@@ -1,0 +1,16 @@
+{
+  "name": "teplyy-bereg-visual-tests",
+  "private": true,
+  "type": "module",
+  "description": "Автотесты и визуальное сравнение копии сайта «Тёплый берег» с оригиналом",
+  "scripts": {
+    "test": "playwright test --trace off",
+    "test:update": "playwright test --trace off --update-snapshots",
+    "compare": "node compare-original.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "pixelmatch": "^8.0.0",
+    "pngjs": "^7.0.0"
+  }
+}

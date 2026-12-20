@@ -1,0 +1,24 @@
+<section class="glx" [attr.aria-label]="label()">
+  <div class="glx__track-wrap">
+    <ul class="glx__track" #track role="list">
+      @for (img of images(); track img.src; let i = $index) {
+        <li class="glx__card">
+          <button type="button" class="glx__card-btn" [attr.aria-label]="'Открыть фото: ' + img.alt" (click)="open(i, $event)">
+            <img class="glx__card-img" [src]="img.src" [alt]="img.alt" [width]="img.width" [height]="img.height" loading="lazy" decoding="async" draggable="false" />
+          </button>
+        </li>
+      }
+    </ul>
+  </div>
+  <div class="glx__nav">
+    <button type="button" class="glx__nav-btn" aria-label="Прокрутить назад" (click)="scrollBy(-1)">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+    </button>
+    <div class="glx__progress" role="progressbar" aria-label="Прокрутка галереи" [attr.aria-valuenow]="round(progress())" aria-valuemin="0" aria-valuemax="100">
+      <div class="glx__progress-fill" [style.width.%]="progress()"></div>
+    </div>
+    <button type="button" class="glx__nav-btn" aria-label="Прокрутить вперёд" (click)="scrollBy(1)">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+    </button>
+  </div>
+</section>

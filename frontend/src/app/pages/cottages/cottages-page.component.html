@@ -1,0 +1,201 @@
+<tb-site-header [solid]="true" />
+<main id="main">
+  <section class="hero" aria-labelledby="cot-title">
+    <div class="ds-container hero__inner">
+      <div class="hero__text">
+        <p class="ds-eyebrow">Комплекс «Тёплый берег»</p>
+        <h1 id="cot-title" class="ds-h1 ds-upper">Домики в берёзовой роще</h1>
+        <p class="hero__lead">Современная сказка со вкусом природы</p>
+        <ul class="hero__facts" role="list">
+          <li><strong>8</strong> домиков</li>
+          <li><strong>50 м</strong> до реки</li>
+          <li><strong>от 10 тыс.</strong> ₽ / сутки</li>
+        </ul>
+        <div class="hero__actions">
+          <a class="ds-btn ds-btn--accent ds-btn--lg" routerLink="/booking" [queryParams]="{ onlyrooms: allRooms }">Выбрать домик</a>
+          <a class="ds-btn ds-btn--outline ds-btn--lg" routerLink="." fragment="rooms">Смотреть домики</a>
+        </div>
+      </div>
+      <img class="hero__photo" [src]="img + 'cottages-booking-1.webp'" alt="Домик с террасой среди берёз у реки" width="1391" height="927" fetchpriority="high" decoding="async" />
+    </div>
+    <div class="ds-container">
+      <div class="hero__search">
+        <p class="hero__search-label">Проверить свободные даты</p>
+        <tb-bnovo-search variant="domikivroshe" />
+      </div>
+    </div>
+  </section>
+
+  <tb-page-subnav title="Домики" [items]="subnav" />
+
+  <section class="intro ds-section" aria-labelledby="intro-title">
+    <div class="ds-container intro__inner">
+      <div class="intro__body">
+        <p class="ds-eyebrow">Здесь начинается сказка</p>
+        <h2 id="intro-title" class="ds-h2 ds-upper">8 уютных домиков в 50 шагах от реки Воронеж</h2>
+      </div>
+      <div class="intro__photos">
+        <img [src]="img + 'cottages-divider-1.webp'" alt="Терраса домика с видом на берёзовую рощу" width="1680" height="1220" loading="lazy" decoding="async" />
+        <img [src]="img + 'cottages-divider-2.webp'" alt="Спальня в домике" width="1272" height="927" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </section>
+
+  <section class="choose ds-section ds-section--alt" aria-labelledby="choose-title">
+    <div class="ds-container">
+      <div class="ds-section-head ds-section-head--center"><h2 id="choose-title" class="ds-h2 ds-upper">Выберите свой домик</h2></div>
+      <ul class="choose__grid" role="list">
+        @for (c of choose; track c.guests) {
+          <li class="choose__item">
+            <img [src]="c.icon" alt="" width="64" height="64" loading="lazy" decoding="async" />
+            <h3>{{ c.guests }}</h3>
+            <p>{{ c.text }}</p>
+          </li>
+        }
+      </ul>
+      <p class="choose__cta"><a class="ds-btn ds-btn--accent ds-btn--lg" routerLink="/booking" [queryParams]="{ onlyrooms: allRooms }">Выбрать домик</a></p>
+    </div>
+  </section>
+
+  <section id="rooms" class="list ds-section" aria-labelledby="list-title">
+    <div class="ds-container">
+      <div class="ds-section-head ds-section-head--center"><h2 id="list-title" class="ds-h2 ds-upper">Домики в берёзовой роще</h2></div>
+      @for (c of cottages; track c.n) {
+        <article class="cot" [class.cot--flip]="c.n % 2 === 0" [id]="'cottage-' + c.n" [attr.aria-labelledby]="'cot-h-' + c.n">
+          <div class="cot__media">
+            <img [src]="cover(c.gallery).src" [alt]="c.photoAlt" [attr.width]="cover(c.gallery).width" [attr.height]="cover(c.gallery).height" loading="lazy" decoding="async" />
+            <span class="cot__num" aria-hidden="true">№{{ c.n }}</span>
+          </div>
+          <div class="cot__body">
+            <h3 [id]="'cot-h-' + c.n" class="ds-h3 ds-upper">Домик {{ c.name }}</h3>
+            <p class="cot__tagline">{{ c.tagline }}</p>
+            <p class="cot__text">{{ c.text }}</p>
+            <ul class="cot__specs" role="list">
+              @for (s of c.specs; track s.label) {
+                <li><img [src]="s.icon" alt="" width="28" height="28" loading="lazy" decoding="async" />{{ s.label }}</li>
+              }
+            </ul>
+            @if (c.pets) { <p class="cot__pets">В домик можно заселиться с питомцем · <a routerLink="/spitomcem">подробнее</a></p> }
+            <div class="cot__actions">
+              <a class="ds-btn ds-btn--accent" routerLink="/booking" [queryParams]="{ onlyrooms: c.rooms }">Свободные даты</a>
+              <button type="button" class="ds-btn ds-btn--outline" [attr.aria-expanded]="opened().has(c.n)" [attr.aria-controls]="'gal-' + c.n" (click)="toggle(c.n)">
+                {{ opened().has(c.n) ? 'Скрыть фото' : 'Смотреть фото' }}
+              </button>
+            </div>
+          </div>
+          @if (opened().has(c.n)) {
+            <div class="cot__gallery" [id]="'gal-' + c.n">
+              <tb-drag-gallery [images]="gallery(c.gallery)" background="transparent" [label]="'Домик «' + c.name + '» №' + c.n" />
+            </div>
+          }
+        </article>
+      }
+    </div>
+  </section>
+
+  <section id="map" class="map ds-section ds-section--alt" aria-labelledby="map-title">
+    <div class="ds-container">
+      <div class="ds-section-head ds-section-head--center"><h2 id="map-title" class="ds-h2 ds-upper">Карта расположения домиков</h2></div>
+      <img class="map__img" [src]="img + 'cottages-territory-map-1.webp'" alt="Схема территории: восемь домиков в берёзовой роще и река" width="1127" height="803" loading="lazy" decoding="async" />
+    </div>
+  </section>
+
+  <section id="terms" class="eq ds-section" aria-labelledby="eq-title">
+    <div class="ds-container">
+      <div class="ds-section-head">
+        <p class="ds-eyebrow">Что внутри</p>
+        <h2 id="eq-title" class="ds-h2 ds-upper">Всё для комфортного отдыха</h2>
+        <p class="ds-lead">Приезжайте налегке — обо всём остальном мы уже позаботились. Техника, средства гигиены, посуда и всё необходимое для быта в каждом домике</p>
+      </div>
+      <ul class="eq__grid" role="list">
+        @for (e of equipment; track e.n) {
+          <li class="eq__item">
+            <span class="eq__n">{{ e.n }}</span>
+            <h3>{{ e.title }}</h3>
+            <ul role="list">@for (i of e.items; track i) { <li>{{ i }}</li> }</ul>
+          </li>
+        }
+      </ul>
+      <p class="eq__time">Заезд с 15:00, выезд до 12:00. Домик уже готов к вашему заезду.</p>
+      <p class="eq__cta"><a class="ds-btn ds-btn--accent ds-btn--lg" routerLink="/booking" [queryParams]="{ onlyrooms: allRooms }">Забронировать</a></p>
+    </div>
+  </section>
+
+  <section class="food ds-section ds-section--alt" aria-labelledby="food-title">
+    <div class="ds-container food__inner">
+      <div class="food__photos">
+        <img [src]="img + 'cottages-food-note-2.webp'" alt="Веранда домика с креслами" width="1680" height="2241" loading="lazy" decoding="async" />
+        <img [src]="img + 'cottages-food-note-3.webp'" alt="Зона отдыха в домике" width="1328" height="1406" loading="lazy" decoding="async" />
+      </div>
+      <div class="food__body">
+        <h2 id="food-title" class="ds-h2 ds-upper">Отдых здесь — без готовки и хлопот</h2>
+        <p class="ds-lead">В домиках нет плит и мангальных зон. Вы можете привезти готовую еду с собой, заказать блюда из нашего ресторана <span class="q">«</span>Тёплый<span class="q">»</span> прямо в домик или провести вечер в зале ресторана</p>
+        <p><a class="ds-btn ds-btn--outline" [href]="restaurant + 'dailymenu'" target="_blank" rel="noopener">Меню ресторана</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gastronomy" class="eat ds-section" aria-labelledby="eat-title">
+    <div class="ds-container">
+      <div class="ds-section-head ds-section-head--center">
+        <p class="ds-eyebrow">Где поесть</p>
+        <h2 id="eat-title" class="ds-h2 ds-upper">Гастрономия</h2>
+        <p class="ds-lead">Утро — за завтраком в семейном кафе, а вечер — за обедом и ужином в ресторане «Тёплый»</p>
+      </div>
+      <div class="eat__grid">
+        <article class="ds-card">
+          <div class="ds-card__media"><img [src]="img + 'cottages-where-to-eat-3.webp'" alt="Зал семейного кафе «Вкусно как дома»" width="704" height="944" loading="lazy" decoding="async" /></div>
+          <div class="ds-card__body">
+            <h3 class="ds-card__title">Семейное кафе</h3>
+            <p class="ds-card__text">Семейное кафе «Вкусно как дома» — домашняя кухня всего в 5 минутах от домиков. Горячие завтраки, обеды и ужины, фаст-фуд меню, холодные и горячие напитки. Открыто круглосуточно — 24/7</p>
+            <a class="ds-btn ds-btn--outline ds-btn--sm" routerLink="/vkusnokakdoma">Узнать подробнее</a>
+          </div>
+        </article>
+        <article class="ds-card">
+          <div class="ds-card__media"><img [src]="img + 'cottages-food-note-1.webp'" alt="Ресторан «Тёплый» с панорамным видом" width="1680" height="1115" loading="lazy" decoding="async" /></div>
+          <div class="ds-card__body">
+            <h3 class="ds-card__title" [innerHTML]="'Ресторан «Тёплый»' | quotes"></h3>
+            <p class="ds-card__text">Ресторан «Тёплый» с панорамным видом на реку и отдалённый город. В меню — блюда европейской кухни: первые и вторые блюда, салаты, закуски, десерты, мясо на мангале и барная карта. Блюда из ресторана можно заказать прямо в домик</p>
+            <a class="ds-btn ds-btn--outline ds-btn--sm" [href]="restaurant" target="_blank" rel="noopener">Узнать подробнее</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq ds-section ds-section--alt" aria-labelledby="faq-title">
+    <div class="ds-container faq__inner">
+      <h2 id="faq-title" class="ds-h2 ds-upper">Частые вопросы</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Как забронировать домик и когда оплачивать?</summary>
+          <p>Забронировать домик можно онлайн на сайте или по телефону <a [href]="'tel:' + phone.tel">{{ phone.display }}</a>. Администратор поможет подобрать для вас домик на интересующие вас даты. Мы не берём предоплаты. Оплатить проживание можно при заселении на ресепшене отеля «Тёплый берег» (ул. Изыскателей, 221И)</p>
+        </details>
+        <details>
+          <summary>Что уже включено в стоимость?</summary>
+          <p>Летом в стоимость проживания входит посещение открытого бассейна на стандартных местах — с лежаками и зонтами. Завтраки оплачиваются отдельно</p>
+        </details>
+        <details>
+          <summary>Можно ли приехать с питомцем?</summary>
+          <p>Да! Мы рады гостям с питомцами любого размера и веса. <a routerLink="/spitomcem">Все условия проживания с питомцем</a></p>
+        </details>
+        <details>
+          <summary>Где можно поесть?</summary>
+          <p>Не придётся далеко ходить: на въезде в комплекс вас встречает семейное кафе «Вкусно как дома» — оно работает круглосуточно, поэтому позавтракать, пообедать или поужинать можно в любой момент. А ресторан «Тёплый» порадует блюдами европейской кухни и работает ежедневно с 12:00 до 24:00. <a routerLink="." fragment="gastronomy">Подробнее о гастрономии комплекса</a></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="form" class="book ds-section ds-section--dark" aria-labelledby="book-title">
+    <div class="ds-container book__inner">
+      <div class="book__text">
+        <h2 id="book-title" class="ds-h2 ds-upper">Забронируйте свой домик</h2>
+        <p class="ds-lead">Оставьте заявку прямо сейчас. Мы свяжемся с вами и подберём удобные для вас даты. Свободных домиков на выходные становится всё меньше!</p>
+        <p class="book__phone">Или позвоните: <a [href]="'tel:' + phone.tel">{{ phone.display }}</a></p>
+      </div>
+      <div class="book__form"><tb-lead-form variant="box" [config]="form" source="domikivroshe/booking" /></div>
+    </div>
+  </section>
+</main>
+<tb-site-footer />

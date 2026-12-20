@@ -1,0 +1,74 @@
+@if (state() === 'success') {
+  <div class="lf__success" role="status" aria-live="polite">
+    <p class="lf__success-title">Спасибо! Заявка отправлена.</p>
+    <p class="lf__success-text">Мы свяжемся с вами в ближайшее время.</p>
+    <button type="button" class="lf__link" (click)="again()">Отправить ещё одну заявку</button>
+  </div>
+} @else {
+  <form class="lf" [formGroup]="form()" (ngSubmit)="submit()" (focusin)="markStarted()" novalidate>
+    @for (f of fields(); track f.name) {
+      @switch (f.type) {
+        @case ('rd') {
+          <fieldset class="lf__group" [class.lf__group_invalid]="invalid(key(f))">
+            <legend class="lf__title">{{ f.title }}</legend>
+            @for (o of f.variants; track o) {
+              <label class="lf__choice">
+                <input type="radio" [formControlName]="key(f)" [attr.aria-invalid]="invalid(key(f)) || null" [value]="o" />
+                <span class="lf__radio" aria-hidden="true"></span>
+                <span>{{ o }}</span>
+              </label>
+            }
+            @if (invalid(key(f))) { <span class="lf__error">Выберите вариант</span> }
+          </fieldset>
+        }
+        @case ('sb') {
+          <div class="lf__group" [class.lf__group_invalid]="invalid(key(f))">
+            <label class="lf__title" [for]="uid + key(f)">{{ f.title }}</label>
+            <select class="lf__input lf__select" [id]="uid + key(f)" [formControlName]="key(f)" [attr.aria-invalid]="invalid(key(f)) || null">
+              <option value="" disabled>Выберите</option>
+              @for (o of f.variants; track o) { <option [value]="o">{{ o }}</option> }
+            </select>
+            @if (invalid(key(f))) { <span class="lf__error">{{ error(f) }}</span> }
+          </div>
+        }
+        @case ('cb') {
+          <div class="lf__group" [class.lf__group_invalid]="invalid(key(f))">
+            <label class="lf__choice lf__consent">
+              <input type="checkbox" [formControlName]="key(f)" [attr.aria-invalid]="invalid(key(f)) || null" />
+              <span class="lf__check" aria-hidden="true"></span>
+              <span>Я даю согласие на обработку персональных данных в соответствии с
+                <a routerLink="/privacy" target="_blank">Политикой конфиденциальности</a>.</span>
+            </label>
+            @if (invalid(key(f))) { <span class="lf__error">{{ error(f) }}</span> }
+          </div>
+        }
+        @default {
+          <div class="lf__group" [class.lf__group_invalid]="invalid(key(f))">
+            <label class="lf__title" [class.visually-hidden]="!f.title" [for]="uid + key(f)">{{ f.title || f.placeholder || 'Ваше имя' }}</label>
+            @if (f.type === 'ph') {
+              <input class="lf__input" [id]="uid + key(f)" type="tel" inputmode="tel" autocomplete="tel"
+                     placeholder="+7 (000) 000-00-00" [formControlName]="key(f)" [attr.aria-invalid]="invalid(key(f)) || null" (input)="onPhoneInput($event)" (focus)="onPhoneFocus($event)" />
+            } @else if (f.type === 'ta') {
+              <textarea class="lf__input lf__textarea" [id]="uid + key(f)" [placeholder]="f.placeholder || ''" [formControlName]="key(f)" [attr.aria-invalid]="invalid(key(f)) || null"></textarea>
+            } @else {
+              <input class="lf__input" [id]="uid + key(f)" [type]="f.type === 'em' ? 'email' : 'text'"
+                     [attr.autocomplete]="f.type === 'nm' ? 'name' : f.type === 'em' ? 'email' : null"
+                     [placeholder]="f.placeholder || ''" [formControlName]="key(f)" [attr.aria-invalid]="invalid(key(f)) || null" />
+            }
+            @if (invalid(key(f))) { <span class="lf__error">{{ error(f) }}</span> }
+          </div>
+        }
+      }
+    }
+    <!-- Ловушка для ботов: поле скрыто от людей -->
+    <div class="lf__hp" aria-hidden="true">
+      <label>Сайт <input type="text" tabindex="-1" autocomplete="off" [formControl]="honeypot" /></label>
+    </div>
+    @if (state() === 'error') {
+      <p class="lf__fail" role="alert">Не удалось отправить заявку. Попробуйте ещё раз или позвоните: <a href="tel:+79805561112">+7 (980) 556-11-12</a></p>
+    }
+    <button type="submit" class="lf__submit" [disabled]="state() === 'sending'">
+      {{ state() === 'sending' ? 'Отправляем…' : buttonText() }}
+    </button>
+  </form>
+}

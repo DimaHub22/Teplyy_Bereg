@@ -1,0 +1,13 @@
+{
+  "name": "Комплекс отдыха «Тёплый берег»",
+  "short_name": "Тёплый берег",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#faf2e8",
+  "theme_color": "#3c291b",
+  "icons": [
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

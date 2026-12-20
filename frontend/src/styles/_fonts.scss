@@ -1,0 +1,24 @@
+// Tilda Sans (SIL Open Font License) — фирменный шрифт оригинального сайта.
+// Вариативный файл покрывает начертания 250–1000.
+@font-face {
+  font-family: 'TildaSans';
+  font-style: normal;
+  font-weight: 250 1000;
+  font-display: swap;
+  src: url('/assets/fonts/TildaSans-VF.woff2') format('woff2-variations'),
+       url('/assets/fonts/TildaSans-VF.woff2') format('woff2');
+}
+
+// «Anticva» — семейство, собранное владельцем в Tilda из разных шрифтов: каждое начертание — свой файл
+// (300 Parsek, 400 Anticva, 500 Cyrillic Old Bold, 600 Sawarabi Gothic, 700 Montserrat Bold).
+// Повторяем это соответствие, иначе страницы домиков, бани, кафе и яхт-клуба выглядят иначе.
+$anticva: (300: 'parsek-cyrillic', 400: 'Anticva', 500: 'CyrillicOldBold', 600: 'SawarabiGothic-Regular', 700: 'Montserrat-Bold');
+@each $w, $file in $anticva {
+  @font-face {
+    font-family: 'Anticva';
+    src: url('/assets/fonts/#{$file}.woff2') format('woff2');
+    font-weight: $w;
+    font-style: normal;
+    font-display: swap;
+  }
+}

@@ -1,0 +1,22 @@
+<section class="contacts ds-section ds-section--alt" aria-labelledby="contacts-title">
+  <div class="ds-container contacts__inner">
+    <div class="contacts__text">
+      <h2 id="contacts-title" class="ds-h2 ds-upper">Ваш отдых вместе — в тёплом месте</h2>
+      <dl class="contacts__list">
+        @for (p of phones; track p.tel) {
+          <div class="contacts__row">
+            <dt>{{ p.label }}</dt>
+            <dd><a [href]="'tel:' + p.tel">{{ p.display }}</a></dd>
+          </div>
+        }
+        <div class="contacts__row">
+          <dt>Адрес</dt>
+          <dd><a [href]="mapLink" target="_blank" rel="noopener">{{ address }}</a></dd>
+        </div>
+      </dl>
+    </div>
+    <figure class="contacts__figure">
+      <img src="/assets/images/home/home-contacts-1.webp" alt="Въезд в комплекс отдыха «Тёплый берег»: вывеска и указатели" width="1378" height="914" loading="lazy" decoding="async" />
+    </figure>
+  </div>
+</section>

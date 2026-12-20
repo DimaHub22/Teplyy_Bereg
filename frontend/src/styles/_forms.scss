@@ -1,0 +1,10 @@
+// Поля форм: .ds-field, .ds-label, .ds-input, .ds-error. Состояния форм секций (form-error, form-success) стилизуются в самих секциях.
+@use 'mixins';
+
+.ds-field { display: grid; gap: var(--ds-space-2); }
+.ds-label { font: 600 var(--ds-fs-small) / 1.3 var(--ds-font-body); color: var(--ds-text); }
+.ds-input { min-height: 3rem; padding: 0.625rem 1rem; border: 1.5px solid var(--ds-border-strong); border-radius: var(--ds-radius-sm); background: var(--ds-white); color: var(--ds-text); font: 400 1rem / 1.4 var(--ds-font-body);
+  &::placeholder { color: var(--ds-text-subtle); opacity: 1; } &:hover { border-color: var(--ds-primary); }
+  &:focus-visible { @include mixins.focus-ring(1px); border-color: var(--ds-focus); }
+  &[aria-invalid='true'] { border-color: var(--ds-error); } }
+.ds-error { color: var(--ds-error); font-size: var(--ds-fs-small); }

@@ -1,0 +1,14 @@
+<section class="wg ds-container" aria-labelledby="wg-title">
+  <div class="wg__intro" data-animate-style="fadeinup" data-animate-duration="1" data-animate-distance="60" data-animate-mobile="y">
+    <h2 id="wg-title" class="wg__title ds-h2 ds-upper">Подарок молодожёнам</h2>
+    <p class="wg__text">Дарим <strong>сутки</strong> молодожёнам в отеле «Тёплый берег» при заказе свадебного банкета</p>
+    <a class="ds-btn ds-btn--accent ds-btn--lg wg__btn" [href]="maxLink" target="_blank" rel="noopener">Заказать банкет</a>
+  </div>
+  <ul class="wg__photos" role="list">
+    @for (p of photos; track p.src; let i = $index) {
+      <li class="wg__photo wg__photo_{{ i + 1 }}" data-animate-style="fadeinup" data-animate-duration="1.4" data-animate-distance="80" [attr.data-animate-delay]="0.15 * i" data-animate-mobile="y">
+        <img [src]="p.src" [alt]="p.alt" [width]="p.width" [height]="p.height" loading="lazy" decoding="async" />
+      </li>
+    }
+  </ul>
+</section>

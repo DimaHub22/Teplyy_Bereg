@@ -1,0 +1,29 @@
+<section class="stay ds-section" aria-labelledby="stay-title">
+  <div class="ds-container">
+    <div class="ds-section-head ds-section-head--center">
+      <h2 id="stay-title" class="ds-h2 ds-upper">Наши уютные домики и номера</h2>
+    </div>
+
+    <div class="stay__tabs" role="tablist" aria-label="Тип проживания">
+      @for (o of options; track o.id) {
+        <button type="button" role="tab" class="stay__tab" [id]="'stay-tab-' + o.id" [attr.aria-selected]="state.tab() === o.id"
+                [attr.aria-controls]="'stay-panel-' + o.id" [attr.tabindex]="state.tab() === o.id ? 0 : -1"
+                (click)="select(o.id)" (keydown)="onKey($event)">{{ o.tab }}</button>
+      }
+    </div>
+
+    @for (o of options; track o.id) {
+      @if (state.tab() === o.id) {
+        <article class="stay__panel" role="tabpanel" [id]="'stay-panel-' + o.id" [attr.aria-labelledby]="'stay-tab-' + o.id">
+          <img class="stay__photo" [src]="o.image.src" [alt]="o.image.alt" [width]="o.image.width" [height]="o.image.height" loading="lazy" decoding="async" />
+          <div class="stay__body">
+            <h3 class="stay__title ds-h3 ds-upper" [innerHTML]="o.title | quotes"></h3>
+            <p class="stay__summary">{{ o.summary }}</p>
+            @for (p of o.paragraphs; track $index) { <p class="stay__text">{{ p }}</p> }
+            <a class="ds-btn ds-btn--lg stay__cta" routerLink="/booking" [queryParams]="{ onlyrooms: o.rooms }">{{ o.cta }}</a>
+          </div>
+        </article>
+      }
+    }
+  </div>
+</section>

@@ -1,0 +1,8 @@
+:host { display: block; }
+.home-moments { display: block; padding-block: var(--ds-space-6) var(--ds-space-8); background: var(--ds-bg); }
+.home-wedding-gallery { display: block; padding-block: 0 var(--ds-space-7); background: var(--ds-bg); }
+// Карта: крупный блок с закруглением, высота растёт с экраном (440 → 640 px)
+.home-map { display: block; background: var(--ds-bg); padding-block: var(--ds-space-7) var(--ds-space-8);
+  &__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--ds-space-3) var(--ds-space-6); margin-bottom: var(--ds-space-5); }
+  &__address { margin: 0; color: var(--ds-text-muted); font-size: var(--ds-fs-body); }
+  &__frame { --ym-h: clamp(27.5rem, 55vw, 40rem); border-radius: var(--ds-radius-xl); box-shadow: var(--ds-shadow-md); } }

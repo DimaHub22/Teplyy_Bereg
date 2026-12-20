@@ -1,0 +1,281 @@
+[
+  {
+    "rec": "3957522601",
+    "type": "396",
+    "cname": "CottagesMenuBarComponent",
+    "file": "./sections/menu-bar/menu-bar.component",
+    "selector": "tb-cottages-menu-bar"
+  },
+  {
+    "rec": "3957535901",
+    "type": "396",
+    "cname": "CottagesMenuPanelComponent",
+    "file": "./sections/menu-panel/menu-panel.component",
+    "selector": "tb-cottages-menu-panel"
+  },
+  {
+    "rec": "4342041701",
+    "type": "396",
+    "cname": "CottagesHeroComponent",
+    "file": "./sections/hero/hero.component",
+    "selector": "tb-cottages-hero"
+  },
+  {
+    "rec": "3959578401",
+    "type": "396",
+    "cname": "CottagesIntroTitleComponent",
+    "file": "./sections/intro-title/intro-title.component",
+    "selector": "tb-cottages-intro-title"
+  },
+  {
+    "rec": "2386331491",
+    "type": "160"
+  },
+  {
+    "rec": "3959149801",
+    "type": "396",
+    "cname": "CottagesIntroComponent",
+    "file": "./sections/intro/intro.component",
+    "selector": "tb-cottages-intro"
+  },
+  {
+    "rec": "2386331511",
+    "type": "160"
+  },
+  {
+    "rec": "4014412901",
+    "type": "396",
+    "cname": "CottagesChooseComponent",
+    "file": "./sections/choose/choose.component",
+    "selector": "tb-cottages-choose"
+  },
+  {
+    "rec": "4015995701",
+    "type": "396",
+    "cname": "CottagesListTitleComponent",
+    "file": "./sections/list-title/list-title.component",
+    "selector": "tb-cottages-list-title"
+  },
+  {
+    "rec": "4322393801",
+    "type": "215"
+  },
+  {
+    "rec": "4015849901",
+    "type": "396",
+    "cname": "CottagesCottage1Component",
+    "file": "./sections/cottage-1/cottage-1.component",
+    "selector": "tb-cottages-cottage-1"
+  },
+  {
+    "rec": "4328361801",
+    "type": "2911"
+  },
+  {
+    "rec": "4020545401",
+    "type": "396",
+    "cname": "CottagesDates1Component",
+    "file": "./sections/dates-1/dates-1.component",
+    "selector": "tb-cottages-dates-1"
+  },
+  {
+    "rec": "4019851601",
+    "type": "396",
+    "cname": "CottagesCottage2Component",
+    "file": "./sections/cottage-2/cottage-2.component",
+    "selector": "tb-cottages-cottage-2"
+  },
+  {
+    "rec": "4327822301",
+    "type": "2911"
+  },
+  {
+    "rec": "4021069701",
+    "type": "396",
+    "cname": "CottagesDates2Component",
+    "file": "./sections/dates-2/dates-2.component",
+    "selector": "tb-cottages-dates-2"
+  },
+  {
+    "rec": "4021063901",
+    "type": "396",
+    "cname": "CottagesCottage3Component",
+    "file": "./sections/cottage-3/cottage-3.component",
+    "selector": "tb-cottages-cottage-3"
+  },
+  {
+    "rec": "4328888301",
+    "type": "2911"
+  },
+  {
+    "rec": "4021418301",
+    "type": "396",
+    "cname": "CottagesDates3Component",
+    "file": "./sections/dates-3/dates-3.component",
+    "selector": "tb-cottages-dates-3"
+  },
+  {
+    "rec": "4021429801",
+    "type": "396",
+    "cname": "CottagesCottage4Component",
+    "file": "./sections/cottage-4/cottage-4.component",
+    "selector": "tb-cottages-cottage-4"
+  },
+  {
+    "rec": "4330457101",
+    "type": "2911"
+  },
+  {
+    "rec": "4021640901",
+    "type": "396",
+    "cname": "CottagesDates4Component",
+    "file": "./sections/dates-4/dates-4.component",
+    "selector": "tb-cottages-dates-4"
+  },
+  {
+    "rec": "4021698501",
+    "type": "396",
+    "cname": "CottagesCottage5Component",
+    "file": "./sections/cottage-5/cottage-5.component",
+    "selector": "tb-cottages-cottage-5"
+  },
+  {
+    "rec": "4330472101",
+    "type": "2911"
+  },
+  {
+    "rec": "4021834101",
+    "type": "396",
+    "cname": "CottagesDates5Component",
+    "file": "./sections/dates-5/dates-5.component",
+    "selector": "tb-cottages-dates-5"
+  },
+  {
+    "rec": "4021906401",
+    "type": "396",
+    "cname": "CottagesCottage6Component",
+    "file": "./sections/cottage-6/cottage-6.component",
+    "selector": "tb-cottages-cottage-6"
+  },
+  {
+    "rec": "4330478601",
+    "type": "2911"
+  },
+  {
+    "rec": "4021952501",
+    "type": "396",
+    "cname": "CottagesDates6Component",
+    "file": "./sections/dates-6/dates-6.component",
+    "selector": "tb-cottages-dates-6"
+  },
+  {
+    "rec": "4021977201",
+    "type": "396",
+    "cname": "CottagesCottage7Component",
+    "file": "./sections/cottage-7/cottage-7.component",
+    "selector": "tb-cottages-cottage-7"
+  },
+  {
+    "rec": "4330486001",
+    "type": "2911"
+  },
+  {
+    "rec": "4022036501",
+    "type": "396",
+    "cname": "CottagesDates7Component",
+    "file": "./sections/dates-7/dates-7.component",
+    "selector": "tb-cottages-dates-7"
+  },
+  {
+    "rec": "4022066101",
+    "type": "396",
+    "cname": "CottagesCottage8Component",
+    "file": "./sections/cottage-8/cottage-8.component",
+    "selector": "tb-cottages-cottage-8"
+  },
+  {
+    "rec": "4330487901",
+    "type": "2911"
+  },
+  {
+    "rec": "4022088701",
+    "type": "396",
+    "cname": "CottagesDates8Component",
+    "file": "./sections/dates-8/dates-8.component",
+    "selector": "tb-cottages-dates-8"
+  },
+  {
+    "rec": "4322462701",
+    "type": "215"
+  },
+  {
+    "rec": "4022194501",
+    "type": "396",
+    "cname": "CottagesTerritoryMapComponent",
+    "file": "./sections/territory-map/territory-map.component",
+    "selector": "tb-cottages-territory-map"
+  },
+  {
+    "rec": "4322603601",
+    "type": "215"
+  },
+  {
+    "rec": "4318975201",
+    "type": "1370"
+  },
+  {
+    "rec": "2386557491",
+    "type": "396",
+    "cname": "CottagesFoodNoteComponent",
+    "file": "./sections/food-note/food-note.component",
+    "selector": "tb-cottages-food-note"
+  },
+  {
+    "rec": "4325359601",
+    "type": "215"
+  },
+  {
+    "rec": "4322884301",
+    "type": "396",
+    "cname": "CottagesWhereToEatComponent",
+    "file": "./sections/where-to-eat/where-to-eat.component",
+    "selector": "tb-cottages-where-to-eat"
+  },
+  {
+    "rec": "4325353101",
+    "type": "215"
+  },
+  {
+    "rec": "2387128541",
+    "type": "396",
+    "cname": "CottagesFaqComponent",
+    "file": "./sections/faq/faq.component",
+    "selector": "tb-cottages-faq"
+  },
+  {
+    "rec": "4327475301",
+    "type": "215"
+  },
+  {
+    "rec": "4322894701",
+    "type": "396",
+    "cname": "CottagesBookingComponent",
+    "file": "./sections/booking/booking.component",
+    "selector": "tb-cottages-booking"
+  },
+  {
+    "rec": "4327618901",
+    "type": "215"
+  },
+  {
+    "rec": "4020730401",
+    "type": "396",
+    "cname": "CottagesFooterComponent",
+    "file": "./sections/footer/footer.component",
+    "selector": "tb-cottages-footer"
+  },
+  {
+    "rec": "4020706201",
+    "type": "270"
+  }
+]

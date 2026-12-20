@@ -1,0 +1,81 @@
+[
+  {
+    "rec": "4111055001",
+    "type": "396",
+    "cname": "BathMenuBarComponent",
+    "file": "./sections/menu-bar/menu-bar.component",
+    "selector": "tb-bath-menu-bar"
+  },
+  {
+    "rec": "4111055101",
+    "type": "396",
+    "cname": "BathHeroComponent",
+    "file": "./sections/hero/hero.component",
+    "selector": "tb-bath-hero"
+  },
+  {
+    "rec": "4113810201",
+    "type": "215"
+  },
+  {
+    "rec": "4111055501",
+    "type": "396",
+    "cname": "BathAboutComponent",
+    "file": "./sections/about/about.component",
+    "selector": "tb-bath-about"
+  },
+  {
+    "rec": "4111055201",
+    "type": "396",
+    "cname": "BathIncludedComponent",
+    "file": "./sections/included/included.component",
+    "selector": "tb-bath-included"
+  },
+  {
+    "rec": "4115048901",
+    "type": "215"
+  },
+  {
+    "rec": "4111055601",
+    "type": "396",
+    "cname": "BathPricesComponent",
+    "file": "./sections/prices/prices.component",
+    "selector": "tb-bath-prices"
+  },
+  {
+    "rec": "4115995401",
+    "type": "215"
+  },
+  {
+    "rec": "4111056001",
+    "type": "396",
+    "cname": "BathPromoComponent",
+    "file": "./sections/promo/promo.component",
+    "selector": "tb-bath-promo"
+  },
+  {
+    "rec": "4115926001",
+    "type": "215"
+  },
+  {
+    "rec": "4111056101",
+    "type": "396",
+    "cname": "BathBookingComponent",
+    "file": "./sections/booking/booking.component",
+    "selector": "tb-bath-booking"
+  },
+  {
+    "rec": "4117341901",
+    "type": "396",
+    "cname": "BathSocialComponent",
+    "file": "./sections/social/social.component",
+    "selector": "tb-bath-social"
+  },
+  {
+    "rec": "4111056201",
+    "type": "396",
+    "cname": "BathFooterComponent",
+    "file": "./sections/footer/footer.component",
+    "selector": "tb-bath-footer"
+  }
+]

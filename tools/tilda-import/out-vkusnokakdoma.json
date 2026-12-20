@@ -1,0 +1,73 @@
+[
+  {
+    "rec": "4348485601",
+    "type": "360"
+  },
+  {
+    "rec": "4348485701",
+    "type": "674"
+  },
+  {
+    "rec": "4348488501",
+    "type": "396",
+    "cname": "CafeMenuBarComponent",
+    "file": "./sections/menu-bar/menu-bar.component",
+    "selector": "tb-cafe-menu-bar"
+  },
+  {
+    "rec": "4348485801",
+    "type": "396",
+    "cname": "CafeHeroComponent",
+    "file": "./sections/hero/hero.component",
+    "selector": "tb-cafe-hero"
+  },
+  {
+    "rec": "4348485901",
+    "type": "215"
+  },
+  {
+    "rec": "4348486001",
+    "type": "396",
+    "cname": "CafeAboutComponent",
+    "file": "./sections/about/about.component",
+    "selector": "tb-cafe-about"
+  },
+  {
+    "rec": "4348486701",
+    "type": "396",
+    "cname": "CafeFeaturesComponent",
+    "file": "./sections/features/features.component",
+    "selector": "tb-cafe-features"
+  },
+  {
+    "rec": "4354956201",
+    "type": "215"
+  },
+  {
+    "rec": "4355460701",
+    "type": "2911"
+  },
+  {
+    "rec": "4348487601",
+    "type": "215"
+  },
+  {
+    "rec": "4354289301",
+    "type": "570"
+  },
+  {
+    "rec": "4348487801",
+    "type": "396",
+    "cname": "CafeFooterComponent",
+    "file": "./sections/footer/footer.component",
+    "selector": "tb-cafe-footer"
+  },
+  {
+    "rec": "4348487901",
+    "type": "450"
+  },
+  {
+    "rec": "4348488001",
+    "type": "270"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "name": "tilda-import",
+  "version": "1.0.0",
+  "description": "ЗАМОРОЖЕНО: конвертер Tilda -> Angular. Каждый скрипт требует флаг --confirm-overwrite. См. docs/TILDA_CONVERTER.md",
+  "main": "index.js",
+  "scripts": {
+    "extract-blocks": "node extract-blocks.mjs",
+    "download-assets": "node download-assets.mjs",
+    "rename-assets": "node rename-assets.mjs",
+    "build-pages": "node build-pages.mjs",
+    "convert-vibe": "node convert-vibe.mjs",
+    "convert": "node convert.mjs",
+    "optimize-zero": "node optimize-zero.mjs",
+    "migrate-classes": "node migrate-classes.mjs",
+    "make-og": "node make-og.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "sharp": "^0.33.5"
+  }
+}

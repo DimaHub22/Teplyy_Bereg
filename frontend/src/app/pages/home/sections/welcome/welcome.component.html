@@ -1,0 +1,22 @@
+<section class="welcome ds-section" aria-labelledby="welcome-title">
+  <div class="ds-container welcome__inner">
+    <div class="welcome__body">
+      <div class="ds-section-head">
+        <h2 id="welcome-title" class="ds-h2 ds-upper">Добро пожаловать в комплекс отдыха</h2>
+        <p class="ds-lead">По-настоящему тёплое место в Воронеже для семейного отдыха, встреч с друзьями, коллегами, романтических вечеров и самых тёплых праздников.</p>
+      </div>
+      <ul class="welcome__features" role="list">
+        @for (f of features; track f.title) {
+          <li class="welcome__feature">
+            <img class="welcome__check" src="/assets/images/home/home-welcome-1.webp" alt="" width="204" height="189" loading="lazy" decoding="async" />
+            <h3 class="welcome__feature-title ds-h4 ds-upper">{{ f.title }}</h3>
+            <p class="welcome__feature-text">{{ f.text }}</p>
+          </li>
+        }
+      </ul>
+    </div>
+    <figure class="welcome__figure">
+      <img src="/assets/images/home/home-welcome-3.webp" alt="Фасад отеля «Тёплый берег» с вывеской" width="1680" height="2240" loading="lazy" decoding="async" />
+    </figure>
+  </div>
+</section>

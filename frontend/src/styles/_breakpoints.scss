@@ -1,0 +1,11 @@
+// Брейкпоинты. Дизайн-система: 480 / 768 / 1024 / 1280 / 1440 / 1920 (min-width, «от»).
+// Секции из Tilda используют собственные точки перехода (1920 / 1200 / 960 / 640 / 480) в сгенерированных стилях.
+@use 'sass:map';
+
+$breakpoints: (sm: 480px, md: 768px, lg: 1024px, xl: 1280px, xxl: 1440px, xxxl: 1920px);
+// Граница «мобильной» версии Tilda: ниже неё отключаются часть анимаций.
+$tilda-mobile: 979px;
+
+@mixin up($name) { @media (min-width: map.get($breakpoints, $name)) { @content; } }
+@mixin down($name) { @media (max-width: map.get($breakpoints, $name) - 1px) { @content; } }
+@mixin tilda-mobile { @media screen and (max-width: $tilda-mobile) { @content; } }

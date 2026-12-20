@@ -1,0 +1,12 @@
+node_modules/
+.npm-cache/
+dist/
+.angular/
+.env
+tools/tilda-import/source/
+tools/visual-tests/shots/
+tools/visual-tests/report/
+.DS_Store
+blocks/
+.idea/
+_backup-originals/

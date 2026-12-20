@@ -1,0 +1,99 @@
+<tb-site-header />
+<main id="main">
+  <section class="hero" aria-labelledby="pool-title">
+    <img class="hero__bg" [src]="img + 'pool-hero-1.webp'" alt="" width="1680" height="1120" fetchpriority="high" decoding="async" />
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="ds-container hero__inner">
+      <p class="ds-eyebrow hero__eyebrow">Летние локации «Тёплого берега»</p>
+      <h1 id="pool-title" class="ds-h1 ds-upper hero__title">Пляж и бассейн под открытым небом</h1>
+      <p class="hero__lead">Открытый бассейн с лежаками и матрасами, зонтами и VIP-зоной, а также песчаный пляж с лежаками и зонтами, прокатом сап-бордов и катамаранов</p>
+      <div class="hero__actions">
+        <a class="ds-btn ds-btn--accent ds-btn--lg" [href]="'tel:' + phone.tel">Связаться</a>
+        <a class="ds-btn ds-btn--outline ds-on-dark ds-btn--lg" [href]="tour" target="_blank" rel="noopener">3D-тур</a>
+      </div>
+    </div>
+  </section>
+
+  <tb-page-subnav title="Бассейн и пляж" [items]="subnav" />
+
+  <section id="pool" class="stats ds-section" aria-label="Бассейн в цифрах">
+    <div class="ds-container">
+      <dl class="stats__grid">
+        @for (s of stats; track s.value) {
+          <div class="stats__item"><dt>{{ s.value }}</dt><dd>{{ s.text }}</dd></div>
+        }
+      </dl>
+    </div>
+    <div class="stats__gallery"><tb-drag-gallery [images]="g.GALLERY1" background="transparent" label="Открытый бассейн «Тёплый берег»" /></div>
+  </section>
+
+  <section id="price" class="price ds-section ds-section--alt" aria-labelledby="price-title">
+    <div class="ds-container price__inner">
+      <img class="price__photo" [src]="img + 'pool-gallery-1.webp'" alt="Открытый бассейн «Тёплый берег»" width="1680" height="2240" loading="lazy" decoding="async" />
+      <div class="price__body">
+        <h2 id="price-title" class="ds-h2 ds-upper">Отдых в открытом бассейне — 2026</h2>
+        <p class="price__lead">Актуальные цены на сезон</p>
+        <div class="price__tariffs">
+          @for (t of tariffs; track t.day) {
+            <section class="tariff" [attr.aria-label]="t.day">
+              <h3 class="tariff__day">{{ t.day }}</h3>
+              <dl class="tariff__rows">
+                @for (r of t.rows; track r[0]) { <div><dt>{{ r[0] }}</dt><dd>{{ r[1] }}</dd></div> }
+              </dl>
+            </section>
+          }
+        </div>
+        <p class="price__note">Сезон 2026 закрыт до следующего лета. Цены на бассейн, пляж и прокат в 2027 году — уточняйте по телефону <a [href]="'tel:' + phone.tel">{{ phone.display }}</a> или в соцсетях.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="vip ds-section" aria-labelledby="vip-title">
+    <div class="ds-container">
+      <div class="ds-section-head ds-section-head--center"><h2 id="vip-title" class="ds-h2 ds-upper">VIP-зона</h2></div>
+      <img class="vip__photo" [src]="img + 'pool-cabanas-1.webp'" alt="Кабаны и лежаки у бассейна" width="1680" height="1120" loading="lazy" decoding="async" />
+      <ol class="vip__list" role="list">
+        @for (c of cabanas; track c.n) {
+          <li class="vip__item">
+            <span class="vip__n" aria-hidden="true">{{ c.n }}</span>
+            <h3 class="vip__title">{{ c.title }}</h3>
+            <p>{{ c.text }}</p>
+          </li>
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section id="beach" class="beach ds-section ds-section--alt" aria-labelledby="beach-title">
+    <div class="ds-container beach__inner">
+      <div class="beach__body">
+        <h2 id="beach-title" class="ds-h2 ds-upper">Песчаный пляж</h2>
+        <p class="ds-lead">Песчаный пляж на первой линии реки Воронеж. Уютные кабаны и лежаки для отдыха у воды, а также прокат сап-бордов, катамаранов и яхты на электромоторе</p>
+      </div>
+      <div class="beach__photos">
+        <img [src]="img + 'pool-beach-1.webp'" alt="Кабаны на песчаном пляже" width="1680" height="1120" loading="lazy" decoding="async" />
+        <img [src]="img + 'pool-beach-3.webp'" alt="Песчаный пляж с зонтами" width="1680" height="1120" loading="lazy" decoding="async" />
+        <img [src]="img + 'pool-beach-4.webp'" alt="Гостьи на пляже у реки" width="1043" height="1280" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </section>
+
+  <section id="prokat" class="rent ds-section" aria-labelledby="rent-title">
+    <div class="ds-container">
+      <div class="ds-section-head ds-section-head--center"><h2 id="rent-title" class="ds-h2 ds-upper">Прокат</h2></div>
+      <ul class="rent__grid" role="list">
+        @for (r of rental; track r.title) {
+          <li class="ds-card">
+            <div class="ds-card__media"><img [src]="r.img" [alt]="r.alt" [attr.width]="r.w" [attr.height]="r.h" loading="lazy" decoding="async" /></div>
+            <div class="ds-card__body">
+              <h3 class="ds-card__title">{{ r.title }}</h3>
+              <p class="ds-card__text">{{ r.text }}</p>
+            </div>
+          </li>
+        }
+      </ul>
+      <p class="rent__cta"><a class="ds-btn ds-btn--accent ds-btn--lg" [href]="'tel:' + phone.tel">Позвонить: {{ phone.display }}</a></p>
+    </div>
+  </section>
+</main>
+<tb-site-footer />

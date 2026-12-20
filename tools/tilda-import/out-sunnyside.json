@@ -1,0 +1,82 @@
+[
+  {
+    "rec": "4119758501",
+    "type": "1368"
+  },
+  {
+    "rec": "4119758701",
+    "type": "474"
+  },
+  {
+    "rec": "4123080501",
+    "type": "215"
+  },
+  {
+    "rec": "4121616701",
+    "type": "490"
+  },
+  {
+    "rec": "4121865101",
+    "type": "209"
+  },
+  {
+    "rec": "4123017001",
+    "type": "215"
+  },
+  {
+    "rec": "4122008701",
+    "type": "396",
+    "cname": "YachtClubServicesComponent",
+    "file": "./sections/services/services.component",
+    "selector": "tb-yacht-club-services"
+  },
+  {
+    "rec": "4123028401",
+    "type": "215"
+  },
+  {
+    "rec": "4122441501",
+    "type": "396",
+    "cname": "YachtClubFeaturesComponent",
+    "file": "./sections/features/features.component",
+    "selector": "tb-yacht-club-features"
+  },
+  {
+    "rec": "4122811401",
+    "type": "209"
+  },
+  {
+    "rec": "4123098301",
+    "type": "215"
+  },
+  {
+    "rec": "4122912701",
+    "type": "396",
+    "cname": "YachtClubSecurityComponent",
+    "file": "./sections/security/security.component",
+    "selector": "tb-yacht-club-security"
+  },
+  {
+    "rec": "4123317301",
+    "type": "215"
+  },
+  {
+    "rec": "4123133601",
+    "type": "396",
+    "cname": "YachtClubPricingComponent",
+    "file": "./sections/pricing/pricing.component",
+    "selector": "tb-yacht-club-pricing"
+  },
+  {
+    "rec": "4123102601",
+    "type": "215"
+  },
+  {
+    "rec": "4119761301",
+    "type": "555"
+  },
+  {
+    "rec": "4119761601",
+    "type": "389"
+  }
+]

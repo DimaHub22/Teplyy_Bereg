@@ -1,0 +1,2298 @@
+{
+  "images": {
+    "https://static.tildacdn.com/tild3462-3864-4036-b162-633165663931/-35.png": {
+      "local": "/assets/images/home/home-hero-1.webp",
+      "page": "home",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 3029,
+      "width": 192,
+      "height": 227,
+      "bytes": 1490
+    },
+    "https://static.tildacdn.com/lib/icons/button/arw_right_semibold.svg": {
+      "local": "/assets/images/home/home-hero-2.svg",
+      "page": "home",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 323
+    },
+    "https://static.tildacdn.com/tild3037-6230-4138-b835-303631353633/__-36.png": {
+      "local": "/assets/images/home/home-advantages-1.webp",
+      "page": "home",
+      "section": "advantages",
+      "hint": "",
+      "bytesOriginal": 4132,
+      "width": 614,
+      "height": 425,
+      "bytes": 1860
+    },
+    "https://static.tildacdn.com/tild6431-3133-4733-a463-386138383234/_-37.png": {
+      "local": "/assets/images/home/home-advantages-2.webp",
+      "page": "home",
+      "section": "advantages",
+      "hint": "",
+      "bytesOriginal": 10506,
+      "width": 574,
+      "height": 494,
+      "bytes": 5284
+    },
+    "https://static.tildacdn.com/tild3763-3765-4235-b266-346636623935/_-36.png": {
+      "local": "/assets/images/home/home-advantages-3.webp",
+      "page": "home",
+      "section": "advantages",
+      "hint": "",
+      "bytesOriginal": 8338,
+      "width": 614,
+      "height": 425,
+      "bytes": 4346
+    },
+    "https://static.tildacdn.com/tild3733-3765-4463-b837-653639653231/-40.png": {
+      "local": "/assets/images/home/home-welcome-1.webp",
+      "page": "home",
+      "section": "welcome",
+      "hint": "",
+      "bytesOriginal": 2413,
+      "width": 204,
+      "height": 189,
+      "bytes": 950
+    },
+    "https://static.tildacdn.com/tild3161-6533-4434-b031-643664323332/_-39.png": {
+      "local": "/assets/images/home/home-welcome-2.webp",
+      "page": "home",
+      "section": "welcome",
+      "hint": "",
+      "bytesOriginal": 9284,
+      "width": 979,
+      "height": 227,
+      "bytes": 10630
+    },
+    "https://static.tildacdn.com/tild6236-3830-4966-b865-396364333661/IMG_2367.jpg": {
+      "local": "/assets/images/home/home-welcome-3.webp",
+      "page": "home",
+      "section": "welcome",
+      "hint": "",
+      "bytesOriginal": 1000787,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 722538
+    },
+    "https://static.tildacdn.com/tild3266-3339-4639-b838-353134616137/photo.jpg": {
+      "local": "/assets/images/home/home-stay-hotel-1.webp",
+      "page": "home",
+      "section": "stay-hotel",
+      "hint": "",
+      "bytesOriginal": 85892,
+      "width": 681,
+      "height": 839,
+      "bytes": 31354
+    },
+    "https://static.tildacdn.com/tild3737-3131-4234-b764-333133343364/_-45.png": {
+      "local": "/assets/images/home/home-stay-hotel-2.webp",
+      "page": "home",
+      "section": "stay-hotel",
+      "hint": "",
+      "bytesOriginal": 31146,
+      "width": 1906,
+      "height": 270,
+      "bytes": 20358
+    },
+    "https://static.tildacdn.com/tild6431-3066-4663-b437-656637333432/__.jpg": {
+      "local": "/assets/images/home/home-stay-cottages-1.webp",
+      "page": "home",
+      "section": "stay-cottages",
+      "hint": "",
+      "bytesOriginal": 172734,
+      "width": 659,
+      "height": 815,
+      "bytes": 68692
+    },
+    "https://static.tildacdn.com/tild3061-3365-4435-b832-326463643334/__-46.png": {
+      "local": "/assets/images/home/home-stay-cottages-2.webp",
+      "page": "home",
+      "section": "stay-cottages",
+      "hint": "",
+      "bytesOriginal": 24358,
+      "width": 1638,
+      "height": 562,
+      "bytes": 25354
+    },
+    "https://static.tildacdn.com/tild6562-3430-4731-a433-376666303331/0234_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-gift-1.webp",
+      "page": "home",
+      "section": "wedding-gift",
+      "hint": "",
+      "bytesOriginal": 224104,
+      "width": 1680,
+      "height": 1825,
+      "bytes": 96216
+    },
+    "https://static.tildacdn.com/tild6234-3336-4765-b039-363965623739/0400_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-gift-2.webp",
+      "page": "home",
+      "section": "wedding-gift",
+      "hint": "",
+      "bytesOriginal": 312344,
+      "width": 1680,
+      "height": 2520,
+      "bytes": 161756
+    },
+    "https://static.tildacdn.com/tild6335-3336-4339-b635-343232643464/Screenshot_14.png": {
+      "local": "/assets/images/home/home-wedding-gift-3.webp",
+      "page": "home",
+      "section": "wedding-gift",
+      "hint": "",
+      "bytesOriginal": 997987,
+      "width": 754,
+      "height": 924,
+      "bytes": 60948
+    },
+    "https://static.tildacdn.com/tild3266-3930-4638-b235-363061313330/e1cbb6e8-647c-46bb-8.png": {
+      "local": "/assets/images/home/home-wedding-gift-4.webp",
+      "page": "home",
+      "section": "wedding-gift",
+      "hint": "",
+      "bytesOriginal": 2233339,
+      "width": 1104,
+      "height": 1504,
+      "bytes": 108440
+    },
+    "https://static.tildacdn.com/lib/icons/button/shortarw_up_semibold.svg": {
+      "local": "/assets/images/home/home-footer-1.svg",
+      "page": "home",
+      "section": "footer",
+      "hint": "",
+      "bytesOriginal": 404
+    },
+    "https://static.tildacdn.com/lib/icons/button/burger_bold.svg": {
+      "local": "/assets/images/cottages/cottages-menu-bar-1.svg",
+      "page": "cottages",
+      "section": "menu-bar",
+      "hint": "",
+      "bytesOriginal": 258
+    },
+    "https://static.tildacdn.com/lib/icons/button/curvedarw_right_regular.svg": {
+      "local": "/assets/images/cottages/cottages-menu-bar-2.svg",
+      "page": "cottages",
+      "section": "menu-bar",
+      "hint": "",
+      "bytesOriginal": 354
+    },
+    "https://static.tildacdn.com/lib/icons/button/shortarw_right_semibold.svg": {
+      "local": "/assets/images/cottages/cottages-menu-panel-1.svg",
+      "page": "cottages",
+      "section": "menu-panel",
+      "hint": "",
+      "bytesOriginal": 323
+    },
+    "https://static.tildacdn.com/tild3231-3634-4637-b762-386432613130/Screenshot_2.png": {
+      "local": "/assets/images/cottages/cottages-hero-1.webp",
+      "page": "cottages",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 805725,
+      "width": 1129,
+      "height": 799,
+      "bytes": 31682
+    },
+    "https://static.tildacdn.com/tild3566-3039-4132-b234-383439383763/-07.png": {
+      "local": "/assets/images/cottages/cottages-intro-title-1.webp",
+      "page": "cottages",
+      "section": "intro-title",
+      "hint": "",
+      "bytesOriginal": 12271,
+      "width": 1680,
+      "height": 905,
+      "bytes": 15348
+    },
+    "https://static.tildacdn.com/tild3863-3463-4235-a132-613864616235/-08.png": {
+      "local": "/assets/images/cottages/cottages-intro-title-2.webp",
+      "page": "cottages",
+      "section": "intro-title",
+      "hint": "",
+      "bytesOriginal": 53543,
+      "width": 1680,
+      "height": 455,
+      "bytes": 38902
+    },
+    "https://static.tildacdn.com/tild3862-3861-4139-b866-393432653231/___-10.png": {
+      "local": "/assets/images/cottages/cottages-intro-1.webp",
+      "page": "cottages",
+      "section": "intro",
+      "hint": "",
+      "bytesOriginal": 40886,
+      "width": 1669,
+      "height": 1009,
+      "bytes": 39524
+    },
+    "https://static.tildacdn.com/tild3962-6165-4632-b937-623533653562/0259aa70-b8b1-4131-b.png": {
+      "local": "/assets/images/cottages/cottages-choose-1.webp",
+      "page": "cottages",
+      "section": "choose",
+      "hint": "",
+      "bytesOriginal": 1369472,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 14824
+    },
+    "https://static.tildacdn.com/tild3966-3865-4264-b765-663130313830/Image_11.png": {
+      "local": "/assets/images/cottages/cottages-choose-2.webp",
+      "page": "cottages",
+      "section": "choose",
+      "hint": "",
+      "bytesOriginal": 37050,
+      "width": 249,
+      "height": 420,
+      "bytes": 15336
+    },
+    "https://static.tildacdn.com/tild3237-6132-4438-b438-346632626538/Image_12.png": {
+      "local": "/assets/images/cottages/cottages-choose-3.webp",
+      "page": "cottages",
+      "section": "choose",
+      "hint": "",
+      "bytesOriginal": 60665,
+      "width": 409,
+      "height": 495,
+      "bytes": 17178
+    },
+    "https://static.tildacdn.com/tild3033-3831-4530-b436-323964306430/Image_13.png": {
+      "local": "/assets/images/cottages/cottages-choose-4.webp",
+      "page": "cottages",
+      "section": "choose",
+      "hint": "",
+      "bytesOriginal": 75291,
+      "width": 380,
+      "height": 443,
+      "bytes": 28748
+    },
+    "https://static.tildacdn.com/tild3037-3930-4565-a438-353366616466/Image_14.png": {
+      "local": "/assets/images/cottages/cottages-choose-5.webp",
+      "page": "cottages",
+      "section": "choose",
+      "hint": "",
+      "bytesOriginal": 67391,
+      "width": 270,
+      "height": 378,
+      "bytes": 20438
+    },
+    "https://static.tildacdn.com/lib/icons/button/curvedarw_right_semibold.svg": {
+      "local": "/assets/images/cottages/cottages-choose-6.svg",
+      "page": "cottages",
+      "section": "choose",
+      "hint": "",
+      "bytesOriginal": 369
+    },
+    "https://static.tildacdn.com/tild3536-6331-4433-b731-333761396363/ddb14362-32dc-4d4b-8.png": {
+      "local": "/assets/images/cottages/cottages-cottage-1-1.webp",
+      "page": "cottages",
+      "section": "cottage-1",
+      "hint": "",
+      "bytesOriginal": 536370,
+      "width": 1008,
+      "height": 704,
+      "bytes": 7376
+    },
+    "https://static.tildacdn.com/tild3137-3932-4366-a132-336565306265/___-42.png": {
+      "local": "/assets/images/cottages/cottages-cottage-1-2.webp",
+      "page": "cottages",
+      "section": "cottage-1",
+      "hint": "",
+      "bytesOriginal": 8035,
+      "width": 671,
+      "height": 504,
+      "bytes": 8960
+    },
+    "https://static.tildacdn.com/tild3737-6364-4539-b533-646433623761/___-43.png": {
+      "local": "/assets/images/cottages/cottages-cottage-1-3.webp",
+      "page": "cottages",
+      "section": "cottage-1",
+      "hint": "",
+      "bytesOriginal": 4655,
+      "width": 689,
+      "height": 474,
+      "bytes": 5206
+    },
+    "https://static.tildacdn.com/tild3936-3461-4433-b366-643937323363/___-44.png": {
+      "local": "/assets/images/cottages/cottages-cottage-1-4.webp",
+      "page": "cottages",
+      "section": "cottage-1",
+      "hint": "",
+      "bytesOriginal": 7104,
+      "width": 608,
+      "height": 542,
+      "bytes": 8076
+    },
+    "https://static.tildacdn.com/tild6161-6566-4734-b661-373164623337/___-45.png": {
+      "local": "/assets/images/cottages/cottages-cottage-1-5.webp",
+      "page": "cottages",
+      "section": "cottage-1",
+      "hint": "",
+      "bytesOriginal": 5553,
+      "width": 549,
+      "height": 498,
+      "bytes": 6394
+    },
+    "https://static.tildacdn.com/tild6238-3936-4231-b238-383830353964/-46.png": {
+      "local": "/assets/images/cottages/cottages-cottage-1-6.webp",
+      "page": "cottages",
+      "section": "cottage-1",
+      "hint": "",
+      "bytesOriginal": 3129,
+      "width": 556,
+      "height": 500,
+      "bytes": 3272
+    },
+    "https://static.tildacdn.com/lib/icons/button/shortarw_down_semibold.svg": {
+      "local": "/assets/images/cottages/cottages-cottage-1-7.svg",
+      "page": "cottages",
+      "section": "cottage-1",
+      "hint": "",
+      "bytesOriginal": 338
+    },
+    "https://static.tildacdn.com/tild3434-6362-4434-b966-383834303436/a89333d8-85db-4db5-8.png": {
+      "local": "/assets/images/cottages/cottages-cottage-2-1.webp",
+      "page": "cottages",
+      "section": "cottage-2",
+      "hint": "",
+      "bytesOriginal": 608527,
+      "width": 1120,
+      "height": 784,
+      "bytes": 6564
+    },
+    "https://static.tildacdn.com/tild3235-3461-4735-b732-666461333866/___-48.png": {
+      "local": "/assets/images/cottages/cottages-cottage-2-2.webp",
+      "page": "cottages",
+      "section": "cottage-2",
+      "hint": "",
+      "bytesOriginal": 9336,
+      "width": 630,
+      "height": 582,
+      "bytes": 10848
+    },
+    "https://static.tildacdn.com/tild6633-6537-4166-b662-666666666263/1915e1de-0d83-4d4f-a.png": {
+      "local": "/assets/images/cottages/cottages-cottage-3-1.webp",
+      "page": "cottages",
+      "section": "cottage-3",
+      "hint": "",
+      "bytesOriginal": 1473756,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 15772
+    },
+    "https://static.tildacdn.com/tild3530-6132-4230-b462-356130313035/___-47.png": {
+      "local": "/assets/images/cottages/cottages-cottage-3-2.webp",
+      "page": "cottages",
+      "section": "cottage-3",
+      "hint": "",
+      "bytesOriginal": 12158,
+      "width": 678,
+      "height": 535,
+      "bytes": 13828
+    },
+    "https://static.tildacdn.com/tild3461-6633-4331-b237-343734633539/-50.png": {
+      "local": "/assets/images/cottages/cottages-cottage-3-3.webp",
+      "page": "cottages",
+      "section": "cottage-3",
+      "hint": "",
+      "bytesOriginal": 6283,
+      "width": 623,
+      "height": 504,
+      "bytes": 6864
+    },
+    "https://static.tildacdn.com/tild6134-3637-4936-b539-633263366361/-49.png": {
+      "local": "/assets/images/cottages/cottages-cottage-4-1.webp",
+      "page": "cottages",
+      "section": "cottage-4",
+      "hint": "",
+      "bytesOriginal": 13829,
+      "width": 782,
+      "height": 504,
+      "bytes": 16212
+    },
+    "https://static.tildacdn.com/tild3837-3762-4436-b864-643932656331/fc55031d-ac10-4194-8.png": {
+      "local": "/assets/images/cottages/cottages-cottage-5-1.webp",
+      "page": "cottages",
+      "section": "cottage-5",
+      "hint": "",
+      "bytesOriginal": 461408,
+      "width": 976,
+      "height": 688,
+      "bytes": 5188
+    },
+    "https://static.tildacdn.com/tild6165-3761-4330-a236-656331303239/b767f203-863a-48cf-8.png": {
+      "local": "/assets/images/cottages/cottages-cottage-7-1.webp",
+      "page": "cottages",
+      "section": "cottage-7",
+      "hint": "",
+      "bytesOriginal": 460383,
+      "width": 960,
+      "height": 688,
+      "bytes": 4442
+    },
+    "https://static.tildacdn.com/tild3631-3665-4164-b433-613038636236/92055857-b623-44ea-9.png": {
+      "local": "/assets/images/cottages/cottages-cottage-8-1.webp",
+      "page": "cottages",
+      "section": "cottage-8",
+      "hint": "",
+      "bytesOriginal": 489769,
+      "width": 976,
+      "height": 688,
+      "bytes": 5180
+    },
+    "https://static.tildacdn.com/tild6533-3863-4131-a662-346662343965/Screenshot_7.png": {
+      "local": "/assets/images/cottages/cottages-territory-map-1.webp",
+      "page": "cottages",
+      "section": "territory-map",
+      "hint": "",
+      "bytesOriginal": 1221359,
+      "width": 1127,
+      "height": 803,
+      "bytes": 101254
+    },
+    "https://static.tildacdn.com/tild3735-6230-4430-b463-383662366534/__-03.png": {
+      "local": "/assets/images/cottages/cottages-footer-1.webp",
+      "page": "cottages",
+      "section": "footer",
+      "hint": "",
+      "bytesOriginal": 54517,
+      "width": 1096,
+      "height": 911,
+      "bytes": 18568
+    },
+    "https://static.tildacdn.com/tild3561-3766-4330-b030-326337343233/Screenshot_2.png": {
+      "local": "/assets/images/bath/bath-promo-1.webp",
+      "page": "bath",
+      "section": "promo",
+      "hint": "",
+      "bytesOriginal": 358667,
+      "width": 1391,
+      "height": 924,
+      "bytes": 328448
+    },
+    "https://static.tildacdn.com/tild6438-3663-4335-a138-633937633238/Group_2136137313_2_1.jpg": {
+      "local": "/assets/images/bath/bath-promo-2.webp",
+      "page": "bath",
+      "section": "promo",
+      "hint": "",
+      "bytesOriginal": 162825,
+      "width": 1920,
+      "height": 979,
+      "bytes": 73552
+    },
+    "https://static.tildacdn.com/lib/icons/button/shortarw_right_regular.svg": {
+      "local": "/assets/images/pool/pool-menu-bar-1.svg",
+      "page": "pool",
+      "section": "menu-bar",
+      "hint": "",
+      "bytesOriginal": 332
+    },
+    "https://static.tildacdn.com/lib/icons/button/burger_regular.svg": {
+      "local": "/assets/images/pool/pool-menu-bar-2.svg",
+      "page": "pool",
+      "section": "menu-bar",
+      "hint": "",
+      "bytesOriginal": 258
+    },
+    "https://static.tildacdn.com/tild6565-6434-4330-b539-346665313535/sunnyside0142.jpg": {
+      "local": "/assets/images/pool/pool-hero-1.webp",
+      "page": "pool",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 485968,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 292334
+    },
+    "https://static.tildacdn.com/tild6565-6235-4263-b762-303631386539/DSC09662.jpg": {
+      "local": "/assets/images/pool/pool-cabanas-1.webp",
+      "page": "pool",
+      "section": "cabanas",
+      "hint": "",
+      "bytesOriginal": 276903,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 144724
+    },
+    "https://static.tildacdn.com/tild3361-3865-4335-a462-376466323238/DSC09742.jpg": {
+      "local": "/assets/images/pool/pool-beach-1.webp",
+      "page": "pool",
+      "section": "beach",
+      "hint": "",
+      "bytesOriginal": 329540,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 184674
+    },
+    "https://static.tildacdn.com/tild3161-3438-4931-b031-343037346361/IMG_2921.jpg": {
+      "local": "/assets/images/pool/pool-beach-2.webp",
+      "page": "pool",
+      "section": "beach",
+      "hint": "",
+      "bytesOriginal": 494416,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 340552
+    },
+    "https://static.tildacdn.com/tild6531-3635-4533-b362-383933643466/DSC09710.jpg": {
+      "local": "/assets/images/pool/pool-beach-3.webp",
+      "page": "pool",
+      "section": "beach",
+      "hint": "",
+      "bytesOriginal": 295135,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 174142
+    },
+    "https://static.tildacdn.com/tild3531-3933-4237-a461-336264343936/IMG_3032.jpeg": {
+      "local": "/assets/images/pool/pool-beach-4.webp",
+      "page": "pool",
+      "section": "beach",
+      "hint": "",
+      "bytesOriginal": 207400,
+      "width": 1043,
+      "height": 1280,
+      "bytes": 80424
+    },
+    "https://static.tildacdn.com/tild3962-3935-4134-a230-383133393635/IMG_2939.jpg": {
+      "local": "/assets/images/pool/pool-prices-note-1.webp",
+      "page": "pool",
+      "section": "prices-note",
+      "hint": "",
+      "bytesOriginal": 429786,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 269876
+    },
+    "https://static.tildacdn.com/tild6131-6264-4737-b130-393764353630/DSC09665.jpg": {
+      "local": "/assets/images/pool/pool-prices-note-2.webp",
+      "page": "pool",
+      "section": "prices-note",
+      "hint": "",
+      "bytesOriginal": 726732,
+      "width": 1680,
+      "height": 2520,
+      "bytes": 401492
+    },
+    "https://static.tildacdn.com/tild3231-3630-4230-b863-666532363362/_2.png": {
+      "local": "/assets/images/cafe/cafe-hero-1.webp",
+      "page": "cafe",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 828131,
+      "width": 947,
+      "height": 455,
+      "bytes": 80116
+    },
+    "https://static.tildacdn.com/tild6235-3339-4636-b038-643365383463/-02.png": {
+      "local": "/assets/images/cafe/cafe-hero-2.webp",
+      "page": "cafe",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 11392,
+      "width": 848,
+      "height": 837,
+      "bytes": 12854
+    },
+    "https://static.tildacdn.com/tild3530-3037-4561-a164-623932363766/d75654d6-dce5-488b-a.png": {
+      "local": "/assets/images/cafe/cafe-about-1.webp",
+      "page": "cafe",
+      "section": "about",
+      "hint": "",
+      "bytesOriginal": 1210896,
+      "width": 704,
+      "height": 944,
+      "bytes": 101870
+    },
+    "https://static.tildacdn.com/tild6230-6233-4231-a538-376664353030/noroot.png": {
+      "local": "/assets/images/cafe/cafe-features-1.webp",
+      "page": "cafe",
+      "section": "features",
+      "hint": "",
+      "bytesOriginal": 1458285,
+      "width": 1532,
+      "height": 719,
+      "bytes": 64832
+    },
+    "https://static.tildacdn.com/tild3835-6363-4130-a531-346539633163/a36bc14a-1ab5-4e4c-8.png": {
+      "local": "/assets/images/cafe/cafe-features-2.webp",
+      "page": "cafe",
+      "section": "features",
+      "hint": "",
+      "bytesOriginal": 353213,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 276080
+    },
+    "https://static.tildacdn.com/tild6131-6531-4363-a263-353361353933/Screenshot_7.png": {
+      "local": "/assets/images/cafe/cafe-features-3.webp",
+      "page": "cafe",
+      "section": "features",
+      "hint": "",
+      "bytesOriginal": 1646419,
+      "width": 1382,
+      "height": 815,
+      "bytes": 117530
+    },
+    "https://static.tildacdn.com/tild6334-3939-4237-a137-363339646332/sunnyside0054.jpg": {
+      "local": "/assets/images/yacht-club/yacht-club-pricing-1.webp",
+      "page": "yacht-club",
+      "section": "pricing",
+      "hint": "",
+      "bytesOriginal": 700757,
+      "width": 1680,
+      "height": 2520,
+      "bytes": 412690
+    },
+    "https://static.tildacdn.com/tild3135-6437-4338-a561-316662343062/__-32.png": {
+      "local": "/assets/images/home/home-logo-1.webp",
+      "page": "home",
+      "section": "logo",
+      "bytesOriginal": 52455,
+      "width": 1680,
+      "height": 386,
+      "bytes": 34456
+    },
+    "https://static.tildacdn.com/tila6261-3733-4663-b863-666663643065/g-30c6e53d-5818-429d.png": {
+      "local": "/assets/images/home/home-newyear-promo-1.webp",
+      "page": "home",
+      "section": "newyear-promo",
+      "bytesOriginal": 2541374,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 274258
+    },
+    "https://static.tildacdn.com/tild3366-6466-4362-a438-633536666532/IMG_3034-5b5f8b9d-d2.png": {
+      "local": "/assets/images/home/home-moments-1.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 1901115,
+      "width": 1230,
+      "height": 1623,
+      "bytes": 49202
+    },
+    "https://static.tildacdn.com/tild6234-3336-4030-b861-393461386539/IMG_3035.jpeg": {
+      "local": "/assets/images/home/home-moments-2.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 209404,
+      "width": 1024,
+      "height": 1280,
+      "bytes": 78794
+    },
+    "https://static.tildacdn.com/tild3362-3261-4264-a166-623866376330/0635_resized.jpg": {
+      "local": "/assets/images/home/home-moments-3.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 405947,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 202884
+    },
+    "https://static.tildacdn.com/tild3364-3366-4463-a538-333136383666/IMG_2355.jpg": {
+      "local": "/assets/images/home/home-moments-4.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 674414,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 425330
+    },
+    "https://static.tildacdn.com/tild6637-3662-4465-a661-663830633234/0263_resized.jpg": {
+      "local": "/assets/images/home/home-moments-5.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 399999,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 206916
+    },
+    "https://static.tildacdn.com/tild3433-6235-4839-b732-383666323238/IMG_2957.jpg": {
+      "local": "/assets/images/home/home-moments-6.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 486249,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 244364
+    },
+    "https://static.tildacdn.com/tild3965-6464-4935-a532-653561653134/IMG_2367_1.jpg": {
+      "local": "/assets/images/home/home-moments-7.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 1000793,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 722682
+    },
+    "https://static.tildacdn.com/tild6235-6432-4536-b164-653863343065/IMG_3032.jpeg": {
+      "local": "/assets/images/home/home-moments-8.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 207455,
+      "width": 1043,
+      "height": 1280,
+      "bytes": 80074
+    },
+    "https://static.tildacdn.com/tild6634-3635-4132-a233-636362303866/0594_resized.jpg": {
+      "local": "/assets/images/home/home-moments-9.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 164606,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 80454
+    },
+    "https://static.tildacdn.com/tild3733-3066-4464-b736-313837653134/IMG_2326.jpg": {
+      "local": "/assets/images/home/home-moments-10.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 683965,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 482434
+    },
+    "https://static.tildacdn.com/tild3830-3235-4432-a533-626265366266/0590_resized.jpg": {
+      "local": "/assets/images/home/home-moments-11.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 272772,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 129766
+    },
+    "https://static.tildacdn.com/tild6132-3565-4666-b634-663465653964/0519_resized.jpg": {
+      "local": "/assets/images/home/home-moments-12.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 277618,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 124008
+    },
+    "https://static.tildacdn.com/tild3835-3630-4438-b739-623230616335/IMG_2946.jpg": {
+      "local": "/assets/images/home/home-moments-13.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 368244,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 188856
+    },
+    "https://static.tildacdn.com/tild3136-6533-4031-b134-346361636339/0622_resized.jpg": {
+      "local": "/assets/images/home/home-moments-14.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 350952,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 164496
+    },
+    "https://static.tildacdn.com/tild6435-6136-4134-b133-323634323936/IMG_2910.jpg": {
+      "local": "/assets/images/home/home-moments-15.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 518430,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 304216
+    },
+    "https://static.tildacdn.com/tild3062-6131-4239-a562-356163303466/0610_resized.jpg": {
+      "local": "/assets/images/home/home-moments-16.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 236429,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 92868
+    },
+    "https://static.tildacdn.com/tild6433-6331-4839-b561-363130316261/IMG_3036.png": {
+      "local": "/assets/images/home/home-moments-17.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 908352,
+      "width": 1189,
+      "height": 1553,
+      "bytes": 177072
+    },
+    "https://static.tildacdn.com/tild3133-3463-4166-b039-363461373766/IMG_3033.jpeg": {
+      "local": "/assets/images/home/home-moments-18.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 207634,
+      "width": 967,
+      "height": 1280,
+      "bytes": 87572
+    },
+    "https://static.tildacdn.com/tild3062-3465-4533-b238-643762353635/IMG_2347.jpg": {
+      "local": "/assets/images/home/home-moments-19.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 501788,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 279692
+    },
+    "https://static.tildacdn.com/tild3464-6435-4635-b239-303435366436/IMG_2362.jpg": {
+      "local": "/assets/images/home/home-moments-20.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 533719,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 319284
+    },
+    "https://static.tildacdn.com/tild3162-3039-4061-b336-653831396364/0324_resized.jpg": {
+      "local": "/assets/images/home/home-moments-21.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 331369,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 160578
+    },
+    "https://static.tildacdn.com/tild3539-6335-4633-b164-303839663536/0223_resized.jpg": {
+      "local": "/assets/images/home/home-moments-22.webp",
+      "page": "home",
+      "section": "moments",
+      "bytesOriginal": 122659,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 56808
+    },
+    "https://static.tildacdn.com/tild6238-6662-4762-a638-373963623831/0288_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-slider-1.webp",
+      "page": "home",
+      "section": "wedding-slider",
+      "bytesOriginal": 183718,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 97964
+    },
+    "https://static.tildacdn.com/tild6661-3435-4230-b535-363032666265/0227_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-slider-2.webp",
+      "page": "home",
+      "section": "wedding-slider",
+      "bytesOriginal": 178878,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 102718
+    },
+    "https://static.tildacdn.com/tild6335-3561-4665-a332-633065613435/0327_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-gallery-1.webp",
+      "page": "home",
+      "section": "wedding-gallery",
+      "bytesOriginal": 284543,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 125894
+    },
+    "https://static.tildacdn.com/tild3630-3261-4134-a533-626331316231/0694_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-gallery-2.webp",
+      "page": "home",
+      "section": "wedding-gallery",
+      "bytesOriginal": 267532,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 94692
+    },
+    "https://static.tildacdn.com/tild6162-3035-4164-b239-646639396462/0689_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-gallery-3.webp",
+      "page": "home",
+      "section": "wedding-gallery",
+      "bytesOriginal": 481130,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 256106
+    },
+    "https://static.tildacdn.com/tild3134-3165-4462-a536-366331326138/0543_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-gallery-4.webp",
+      "page": "home",
+      "section": "wedding-gallery",
+      "bytesOriginal": 207219,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 80880
+    },
+    "https://static.tildacdn.com/tild3230-6431-4765-b137-376333346362/0331_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-gallery-5.webp",
+      "page": "home",
+      "section": "wedding-gallery",
+      "bytesOriginal": 175044,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 87584
+    },
+    "https://static.tildacdn.com/tild6664-3732-4538-a536-623831653035/0474_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-gallery-6.webp",
+      "page": "home",
+      "section": "wedding-gallery",
+      "bytesOriginal": 361975,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 175932
+    },
+    "https://static.tildacdn.com/tild3563-3237-4265-a163-346636356463/0558_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-gallery-7.webp",
+      "page": "home",
+      "section": "wedding-gallery",
+      "bytesOriginal": 344423,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 175598
+    },
+    "https://static.tildacdn.com/tild3864-3533-4165-b762-316466326465/0659_resized.jpg": {
+      "local": "/assets/images/home/home-wedding-gallery-8.webp",
+      "page": "home",
+      "section": "wedding-gallery",
+      "bytesOriginal": 209733,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 120510
+    },
+    "https://static.tildacdn.com/tild6338-3837-4631-b331-623238396565/photo.jpg": {
+      "local": "/assets/images/cottages/cottages-divider-1.webp",
+      "page": "cottages",
+      "section": "divider",
+      "bytesOriginal": 670765,
+      "width": 1680,
+      "height": 1220,
+      "bytes": 503440
+    },
+    "https://static.tildacdn.com/tild3039-3132-4430-a138-643461666533/Screenshot_8.png": {
+      "local": "/assets/images/cottages/cottages-divider-2.webp",
+      "page": "cottages",
+      "section": "divider",
+      "bytesOriginal": 1999393,
+      "width": 1272,
+      "height": 927,
+      "bytes": 133546
+    },
+    "https://static.tildacdn.com/tild6634-3930-4331-b330-333865376563/Screenshot_12.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-1.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 1147078,
+      "width": 693,
+      "height": 928,
+      "bytes": 98230
+    },
+    "https://static.tildacdn.com/tild3337-3938-4038-b636-313033313235/Screenshot_13.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-2.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 1075067,
+      "width": 695,
+      "height": 925,
+      "bytes": 87934
+    },
+    "https://static.tildacdn.com/tild6431-6530-4166-b931-663662643736/Screenshot_9.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-3.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 942808,
+      "width": 693,
+      "height": 929,
+      "bytes": 61534
+    },
+    "https://static.tildacdn.com/tild3635-3661-4433-b566-303061343237/Screenshot_5.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-4.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 1093981,
+      "width": 687,
+      "height": 926,
+      "bytes": 90498
+    },
+    "https://static.tildacdn.com/tild6661-3866-4065-a164-393063363032/Screenshot_7.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-5.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 983018,
+      "width": 689,
+      "height": 928,
+      "bytes": 67902
+    },
+    "https://static.tildacdn.com/tild6133-3535-4338-a434-663934376336/Screenshot_4.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-6.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 980070,
+      "width": 694,
+      "height": 926,
+      "bytes": 71350
+    },
+    "https://static.tildacdn.com/tild6465-6235-4665-a336-343764306532/Screenshot_2.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-7.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 943266,
+      "width": 684,
+      "height": 925,
+      "bytes": 71170
+    },
+    "https://static.tildacdn.com/tild3931-3733-4064-a339-623431623835/Screenshot_8.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-8.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 1096414,
+      "width": 691,
+      "height": 923,
+      "bytes": 86532
+    },
+    "https://static.tildacdn.com/tild3233-3866-4738-a261-643563653230/Screenshot_16.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-9.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 1115195,
+      "width": 693,
+      "height": 927,
+      "bytes": 89814
+    },
+    "https://static.tildacdn.com/tild3061-6435-4162-b632-343566623264/Screenshot_3.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-10.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 935636,
+      "width": 690,
+      "height": 926,
+      "bytes": 62284
+    },
+    "https://static.tildacdn.com/tild6435-3637-4464-a337-353235613739/Screenshot_1.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-11.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 964918,
+      "width": 685,
+      "height": 926,
+      "bytes": 65352
+    },
+    "https://static.tildacdn.com/tild3232-6561-4665-a465-376336366630/Screenshot_17.png": {
+      "local": "/assets/images/cottages/cottages-gallery-1-12.webp",
+      "page": "cottages",
+      "section": "gallery-1",
+      "bytesOriginal": 1296037,
+      "width": 691,
+      "height": 928,
+      "bytes": 146066
+    },
+    "https://static.tildacdn.com/tild3537-6261-4138-b439-356665633062/Screenshot_1.png": {
+      "local": "/assets/images/cottages/cottages-gallery-2-1.webp",
+      "page": "cottages",
+      "section": "gallery-2",
+      "bytesOriginal": 1080600,
+      "width": 687,
+      "height": 924,
+      "bytes": 89600
+    },
+    "https://static.tildacdn.com/tild3138-3338-4439-a130-363238623263/Screenshot_2.png": {
+      "local": "/assets/images/cottages/cottages-gallery-2-2.webp",
+      "page": "cottages",
+      "section": "gallery-2",
+      "bytesOriginal": 1598127,
+      "width": 867,
+      "height": 909,
+      "bytes": 154466
+    },
+    "https://static.tildacdn.com/tild6531-3761-4464-a137-633934343733/Screenshot_3.png": {
+      "local": "/assets/images/cottages/cottages-gallery-2-3.webp",
+      "page": "cottages",
+      "section": "gallery-2",
+      "bytesOriginal": 1643490,
+      "width": 1228,
+      "height": 923,
+      "bytes": 90022
+    },
+    "https://static.tildacdn.com/tild6263-3633-4364-b365-323135653837/Screenshot_4.png": {
+      "local": "/assets/images/cottages/cottages-gallery-2-4.webp",
+      "page": "cottages",
+      "section": "gallery-2",
+      "bytesOriginal": 998478,
+      "width": 685,
+      "height": 925,
+      "bytes": 71374
+    },
+    "https://static.tildacdn.com/tild3662-6462-4933-b364-303763633466/Screenshot_5.png": {
+      "local": "/assets/images/cottages/cottages-gallery-2-5.webp",
+      "page": "cottages",
+      "section": "gallery-2",
+      "bytesOriginal": 1042777,
+      "width": 756,
+      "height": 918,
+      "bytes": 74278
+    },
+    "https://static.tildacdn.com/tild3138-3232-4466-a332-356263363330/Screenshot_6.png": {
+      "local": "/assets/images/cottages/cottages-gallery-2-6.webp",
+      "page": "cottages",
+      "section": "gallery-2",
+      "bytesOriginal": 777309,
+      "width": 675,
+      "height": 903,
+      "bytes": 46862
+    },
+    "https://static.tildacdn.com/tild3266-6430-4637-b338-343836383936/Screenshot_7.png": {
+      "local": "/assets/images/cottages/cottages-gallery-2-7.webp",
+      "page": "cottages",
+      "section": "gallery-2",
+      "bytesOriginal": 1135315,
+      "width": 690,
+      "height": 922,
+      "bytes": 99002
+    },
+    "https://static.tildacdn.com/tild6434-3237-4438-b437-383239393638/Screenshot_8.png": {
+      "local": "/assets/images/cottages/cottages-gallery-2-8.webp",
+      "page": "cottages",
+      "section": "gallery-2",
+      "bytesOriginal": 908582,
+      "width": 670,
+      "height": 926,
+      "bytes": 53104
+    },
+    "https://static.tildacdn.com/tild6537-3866-4264-a332-343232356634/Screenshot_11.png": {
+      "local": "/assets/images/cottages/cottages-gallery-2-9.webp",
+      "page": "cottages",
+      "section": "gallery-2",
+      "bytesOriginal": 1716497,
+      "width": 1015,
+      "height": 923,
+      "bytes": 148666
+    },
+    "https://static.tildacdn.com/tild3563-6634-4138-a634-396363633066/Screenshot_8.png": {
+      "local": "/assets/images/cottages/cottages-gallery-3-1.webp",
+      "page": "cottages",
+      "section": "gallery-3",
+      "bytesOriginal": 809170,
+      "width": 694,
+      "height": 927,
+      "bytes": 39184
+    },
+    "https://static.tildacdn.com/tild3334-3466-4332-a633-623765316139/Screenshot_9.png": {
+      "local": "/assets/images/cottages/cottages-gallery-3-2.webp",
+      "page": "cottages",
+      "section": "gallery-3",
+      "bytesOriginal": 940301,
+      "width": 684,
+      "height": 923,
+      "bytes": 67472
+    },
+    "https://static.tildacdn.com/tild3366-6261-4463-a137-343130646335/Screenshot_2.png": {
+      "local": "/assets/images/cottages/cottages-gallery-3-3.webp",
+      "page": "cottages",
+      "section": "gallery-3",
+      "bytesOriginal": 961272,
+      "width": 687,
+      "height": 926,
+      "bytes": 66436
+    },
+    "https://static.tildacdn.com/tild6662-6461-4135-a431-353663343237/Screenshot_1.png": {
+      "local": "/assets/images/cottages/cottages-gallery-3-4.webp",
+      "page": "cottages",
+      "section": "gallery-3",
+      "bytesOriginal": 1134182,
+      "width": 684,
+      "height": 923,
+      "bytes": 94910
+    },
+    "https://static.tildacdn.com/tild3530-6231-4936-b631-313034323533/Screenshot_3.png": {
+      "local": "/assets/images/cottages/cottages-gallery-3-5.webp",
+      "page": "cottages",
+      "section": "gallery-3",
+      "bytesOriginal": 2004826,
+      "width": 1175,
+      "height": 925,
+      "bytes": 190116
+    },
+    "https://static.tildacdn.com/tild6231-3938-4865-b861-643266336162/Screenshot_4.png": {
+      "local": "/assets/images/cottages/cottages-gallery-3-6.webp",
+      "page": "cottages",
+      "section": "gallery-3",
+      "bytesOriginal": 1055046,
+      "width": 686,
+      "height": 925,
+      "bytes": 78872
+    },
+    "https://static.tildacdn.com/tild6533-3761-4631-b861-656135313861/Screenshot_5.png": {
+      "local": "/assets/images/cottages/cottages-gallery-3-7.webp",
+      "page": "cottages",
+      "section": "gallery-3",
+      "bytesOriginal": 929095,
+      "width": 687,
+      "height": 925,
+      "bytes": 60392
+    },
+    "https://static.tildacdn.com/tild3230-3862-4433-a137-326433363439/Screenshot_6.png": {
+      "local": "/assets/images/cottages/cottages-gallery-3-8.webp",
+      "page": "cottages",
+      "section": "gallery-3",
+      "bytesOriginal": 804280,
+      "width": 692,
+      "height": 926,
+      "bytes": 42960
+    },
+    "https://static.tildacdn.com/tild3137-3632-4661-a639-613132333939/Screenshot_8.png": {
+      "local": "/assets/images/cottages/cottages-gallery-4-1.webp",
+      "page": "cottages",
+      "section": "gallery-4",
+      "bytesOriginal": 1297550,
+      "width": 675,
+      "height": 925,
+      "bytes": 143424
+    },
+    "https://static.tildacdn.com/tild3833-6561-4262-b238-303430353432/Screenshot_1.png": {
+      "local": "/assets/images/cottages/cottages-gallery-4-2.webp",
+      "page": "cottages",
+      "section": "gallery-4",
+      "bytesOriginal": 1931157,
+      "width": 1228,
+      "height": 920,
+      "bytes": 148200
+    },
+    "https://static.tildacdn.com/tild6661-6663-4439-a332-633934383039/Screenshot_2.png": {
+      "local": "/assets/images/cottages/cottages-gallery-4-3.webp",
+      "page": "cottages",
+      "section": "gallery-4",
+      "bytesOriginal": 924515,
+      "width": 681,
+      "height": 923,
+      "bytes": 58850
+    },
+    "https://static.tildacdn.com/tild3339-6562-4539-b336-343164643166/Screenshot_7.png": {
+      "local": "/assets/images/cottages/cottages-gallery-4-4.webp",
+      "page": "cottages",
+      "section": "gallery-4",
+      "bytesOriginal": 1027545,
+      "width": 685,
+      "height": 925,
+      "bytes": 76208
+    },
+    "https://static.tildacdn.com/tild3561-6535-4837-b832-386631343963/Screenshot_3.png": {
+      "local": "/assets/images/cottages/cottages-gallery-4-5.webp",
+      "page": "cottages",
+      "section": "gallery-4",
+      "bytesOriginal": 1090841,
+      "width": 685,
+      "height": 920,
+      "bytes": 95710
+    },
+    "https://static.tildacdn.com/tild6431-3431-4463-a537-383238396132/Screenshot_4.png": {
+      "local": "/assets/images/cottages/cottages-gallery-4-6.webp",
+      "page": "cottages",
+      "section": "gallery-4",
+      "bytesOriginal": 1113523,
+      "width": 687,
+      "height": 925,
+      "bytes": 100830
+    },
+    "https://static.tildacdn.com/tild3863-3230-4632-b962-383736643063/Screenshot_5.png": {
+      "local": "/assets/images/cottages/cottages-gallery-4-7.webp",
+      "page": "cottages",
+      "section": "gallery-4",
+      "bytesOriginal": 1151492,
+      "width": 692,
+      "height": 929,
+      "bytes": 104046
+    },
+    "https://static.tildacdn.com/tild6161-3662-4838-b737-383730613436/Screenshot_6.png": {
+      "local": "/assets/images/cottages/cottages-gallery-5-1.webp",
+      "page": "cottages",
+      "section": "gallery-5",
+      "bytesOriginal": 1033262,
+      "width": 686,
+      "height": 922,
+      "bytes": 82024
+    },
+    "https://static.tildacdn.com/tild3735-3063-4332-b837-636533663761/Screenshot_1.png": {
+      "local": "/assets/images/cottages/cottages-gallery-5-2.webp",
+      "page": "cottages",
+      "section": "gallery-5",
+      "bytesOriginal": 1112266,
+      "width": 914,
+      "height": 917,
+      "bytes": 65248
+    },
+    "https://static.tildacdn.com/tild3430-3333-4066-a463-353238316137/Screenshot_3.png": {
+      "local": "/assets/images/cottages/cottages-gallery-5-3.webp",
+      "page": "cottages",
+      "section": "gallery-5",
+      "bytesOriginal": 712252,
+      "width": 645,
+      "height": 925,
+      "bytes": 42714
+    },
+    "https://static.tildacdn.com/tild3265-3766-4237-b465-623066316165/Screenshot_4.png": {
+      "local": "/assets/images/cottages/cottages-gallery-5-4.webp",
+      "page": "cottages",
+      "section": "gallery-5",
+      "bytesOriginal": 1128362,
+      "width": 681,
+      "height": 920,
+      "bytes": 110450
+    },
+    "https://static.tildacdn.com/tild3963-3631-4164-b265-333463363433/Screenshot_5.png": {
+      "local": "/assets/images/cottages/cottages-gallery-5-5.webp",
+      "page": "cottages",
+      "section": "gallery-5",
+      "bytesOriginal": 1042734,
+      "width": 681,
+      "height": 914,
+      "bytes": 84836
+    },
+    "https://static.tildacdn.com/tild3630-3536-4835-b731-303836396463/Screenshot_2.png": {
+      "local": "/assets/images/cottages/cottages-gallery-5-6.webp",
+      "page": "cottages",
+      "section": "gallery-5",
+      "bytesOriginal": 1190982,
+      "width": 778,
+      "height": 924,
+      "bytes": 86536
+    },
+    "https://static.tildacdn.com/tild6235-3366-4233-b839-383161656166/Screenshot_7.png": {
+      "local": "/assets/images/cottages/cottages-gallery-5-7.webp",
+      "page": "cottages",
+      "section": "gallery-5",
+      "bytesOriginal": 1032679,
+      "width": 681,
+      "height": 921,
+      "bytes": 82442
+    },
+    "https://static.tildacdn.com/tild3436-3561-4538-b337-303930393061/Screenshot_2.png": {
+      "local": "/assets/images/cottages/cottages-gallery-5-8.webp",
+      "page": "cottages",
+      "section": "gallery-5",
+      "bytesOriginal": 957356,
+      "width": 691,
+      "height": 922,
+      "bytes": 64594
+    },
+    "https://static.tildacdn.com/tild6530-6362-4763-b431-333439343165/6.png": {
+      "local": "/assets/images/cottages/cottages-gallery-6-1.webp",
+      "page": "cottages",
+      "section": "gallery-6",
+      "bytesOriginal": 1023109,
+      "width": 704,
+      "height": 944,
+      "bytes": 82710
+    },
+    "https://static.tildacdn.com/tild3163-6535-4066-b430-333964353239/7.png": {
+      "local": "/assets/images/cottages/cottages-gallery-6-2.webp",
+      "page": "cottages",
+      "section": "gallery-6",
+      "bytesOriginal": 1127709,
+      "width": 704,
+      "height": 944,
+      "bytes": 100594
+    },
+    "https://static.tildacdn.com/tild6366-3438-4230-b962-383564376166/2.png": {
+      "local": "/assets/images/cottages/cottages-gallery-6-3.webp",
+      "page": "cottages",
+      "section": "gallery-6",
+      "bytesOriginal": 1772332,
+      "width": 1232,
+      "height": 928,
+      "bytes": 141198
+    },
+    "https://static.tildacdn.com/tild3237-6331-4039-b562-383138306162/5.png": {
+      "local": "/assets/images/cottages/cottages-gallery-6-4.webp",
+      "page": "cottages",
+      "section": "gallery-6",
+      "bytesOriginal": 962588,
+      "width": 704,
+      "height": 944,
+      "bytes": 70600
+    },
+    "https://static.tildacdn.com/tild3634-6663-4365-a363-353165383535/4.png": {
+      "local": "/assets/images/cottages/cottages-gallery-6-5.webp",
+      "page": "cottages",
+      "section": "gallery-6",
+      "bytesOriginal": 948812,
+      "width": 704,
+      "height": 944,
+      "bytes": 61876
+    },
+    "https://static.tildacdn.com/tild6564-3263-4138-a639-356364386138/8.png": {
+      "local": "/assets/images/cottages/cottages-gallery-6-6.webp",
+      "page": "cottages",
+      "section": "gallery-6",
+      "bytesOriginal": 947215,
+      "width": 704,
+      "height": 944,
+      "bytes": 67740
+    },
+    "https://static.tildacdn.com/tild3832-3234-4262-a131-376534336565/1_1.png": {
+      "local": "/assets/images/cottages/cottages-gallery-6-7.webp",
+      "page": "cottages",
+      "section": "gallery-6",
+      "bytesOriginal": 988595,
+      "width": 704,
+      "height": 944,
+      "bytes": 68444
+    },
+    "https://static.tildacdn.com/tild3630-3832-4631-a134-656165366566/Screenshot_1.png": {
+      "local": "/assets/images/cottages/cottages-gallery-6-8.webp",
+      "page": "cottages",
+      "section": "gallery-6",
+      "bytesOriginal": 1024509,
+      "width": 693,
+      "height": 925,
+      "bytes": 84698
+    },
+    "https://static.tildacdn.com/tild3639-3939-4232-b165-333063376335/Screenshot_33.png": {
+      "local": "/assets/images/cottages/cottages-gallery-6-9.webp",
+      "page": "cottages",
+      "section": "gallery-6",
+      "bytesOriginal": 987207,
+      "width": 687,
+      "height": 925,
+      "bytes": 66234
+    },
+    "https://static.tildacdn.com/tild3032-6261-4238-a239-353961363664/4.png": {
+      "local": "/assets/images/cottages/cottages-gallery-7-1.webp",
+      "page": "cottages",
+      "section": "gallery-7",
+      "bytesOriginal": 1137464,
+      "width": 704,
+      "height": 944,
+      "bytes": 103440
+    },
+    "https://static.tildacdn.com/tild3439-3164-4162-a632-613431373463/5.png": {
+      "local": "/assets/images/cottages/cottages-gallery-7-2.webp",
+      "page": "cottages",
+      "section": "gallery-7",
+      "bytesOriginal": 1113444,
+      "width": 704,
+      "height": 944,
+      "bytes": 108560
+    },
+    "https://static.tildacdn.com/tild6661-3964-4539-b938-656363306530/6.png": {
+      "local": "/assets/images/cottages/cottages-gallery-7-3.webp",
+      "page": "cottages",
+      "section": "gallery-7",
+      "bytesOriginal": 899471,
+      "width": 704,
+      "height": 944,
+      "bytes": 57718
+    },
+    "https://static.tildacdn.com/tild3034-6635-4363-b033-326333333964/1.png": {
+      "local": "/assets/images/cottages/cottages-gallery-7-4.webp",
+      "page": "cottages",
+      "section": "gallery-7",
+      "bytesOriginal": 1008070,
+      "width": 704,
+      "height": 944,
+      "bytes": 67586
+    },
+    "https://static.tildacdn.com/tild6239-6364-4935-b065-373265313164/9.png": {
+      "local": "/assets/images/cottages/cottages-gallery-7-5.webp",
+      "page": "cottages",
+      "section": "gallery-7",
+      "bytesOriginal": 1159595,
+      "width": 704,
+      "height": 944,
+      "bytes": 104706
+    },
+    "https://static.tildacdn.com/tild6238-3961-4630-b032-323335616432/8.png": {
+      "local": "/assets/images/cottages/cottages-gallery-7-6.webp",
+      "page": "cottages",
+      "section": "gallery-7",
+      "bytesOriginal": 1115024,
+      "width": 704,
+      "height": 944,
+      "bytes": 106686
+    },
+    "https://static.tildacdn.com/tild6461-6462-4463-b331-323836356262/7.png": {
+      "local": "/assets/images/cottages/cottages-gallery-7-7.webp",
+      "page": "cottages",
+      "section": "gallery-7",
+      "bytesOriginal": 998808,
+      "width": 704,
+      "height": 944,
+      "bytes": 84234
+    },
+    "https://static.tildacdn.com/tild3534-6530-4435-b162-303230366438/3.png": {
+      "local": "/assets/images/cottages/cottages-gallery-7-8.webp",
+      "page": "cottages",
+      "section": "gallery-7",
+      "bytesOriginal": 1245413,
+      "width": 704,
+      "height": 944,
+      "bytes": 140510
+    },
+    "https://static.tildacdn.com/tild6664-3835-4735-a334-646163663266/2_1.png": {
+      "local": "/assets/images/cottages/cottages-gallery-8-1.webp",
+      "page": "cottages",
+      "section": "gallery-8",
+      "bytesOriginal": 1239814,
+      "width": 1280,
+      "height": 640,
+      "bytes": 106990
+    },
+    "https://static.tildacdn.com/tild3866-6531-4437-b762-643430336434/3.png": {
+      "local": "/assets/images/cottages/cottages-gallery-8-2.webp",
+      "page": "cottages",
+      "section": "gallery-8",
+      "bytesOriginal": 1138195,
+      "width": 704,
+      "height": 944,
+      "bytes": 112118
+    },
+    "https://static.tildacdn.com/tild3738-6464-4533-a230-333735333339/7.png": {
+      "local": "/assets/images/cottages/cottages-gallery-8-3.webp",
+      "page": "cottages",
+      "section": "gallery-8",
+      "bytesOriginal": 1170206,
+      "width": 704,
+      "height": 944,
+      "bytes": 106614
+    },
+    "https://static.tildacdn.com/tild6636-6230-4638-b234-366436376135/4.png": {
+      "local": "/assets/images/cottages/cottages-gallery-8-4.webp",
+      "page": "cottages",
+      "section": "gallery-8",
+      "bytesOriginal": 924537,
+      "width": 704,
+      "height": 944,
+      "bytes": 61874
+    },
+    "https://static.tildacdn.com/tild3466-6331-4432-b332-313964626365/5.png": {
+      "local": "/assets/images/cottages/cottages-gallery-8-5.webp",
+      "page": "cottages",
+      "section": "gallery-8",
+      "bytesOriginal": 944279,
+      "width": 704,
+      "height": 944,
+      "bytes": 65628
+    },
+    "https://static.tildacdn.com/tild6638-6538-4436-b762-326663653462/8.png": {
+      "local": "/assets/images/cottages/cottages-gallery-8-6.webp",
+      "page": "cottages",
+      "section": "gallery-8",
+      "bytesOriginal": 996811,
+      "width": 704,
+      "height": 944,
+      "bytes": 69138
+    },
+    "https://static.tildacdn.com/tild3764-3633-4835-b434-636664616633/9.png": {
+      "local": "/assets/images/cottages/cottages-gallery-8-7.webp",
+      "page": "cottages",
+      "section": "gallery-8",
+      "bytesOriginal": 849072,
+      "width": 704,
+      "height": 944,
+      "bytes": 53478
+    },
+    "https://static.tildacdn.com/tild3033-6137-4436-a665-326666383339/Screenshot_1.png": {
+      "local": "/assets/images/cottages/cottages-gallery-8-8.webp",
+      "page": "cottages",
+      "section": "gallery-8",
+      "bytesOriginal": 1077320,
+      "width": 689,
+      "height": 919,
+      "bytes": 94040
+    },
+    "https://static.tildacdn.com/tild6630-6466-4638-b935-666162353735/ce71e537-9faf-4f84-a.png": {
+      "local": "/assets/images/cottages/cottages-gallery-8-9.webp",
+      "page": "cottages",
+      "section": "gallery-8",
+      "bytesOriginal": 1808307,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 136656
+    },
+    "https://static.tildacdn.com/tild6434-3038-4361-b330-393237303136/IMG_2943.jpg": {
+      "local": "/assets/images/pool/pool-gallery-1.webp",
+      "page": "pool",
+      "section": "gallery",
+      "bytesOriginal": 344418,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 169228
+    },
+    "https://static.tildacdn.com/tild6634-3231-4134-a631-306464616664/IMG_2982.jpg": {
+      "local": "/assets/images/pool/pool-gallery-2.webp",
+      "page": "pool",
+      "section": "gallery",
+      "bytesOriginal": 453675,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 287388
+    },
+    "https://static.tildacdn.com/tild3039-3163-4237-b933-323136343438/DSC09650.jpg": {
+      "local": "/assets/images/pool/pool-gallery-3.webp",
+      "page": "pool",
+      "section": "gallery",
+      "bytesOriginal": 661727,
+      "width": 1680,
+      "height": 2519,
+      "bytes": 361726
+    },
+    "https://static.tildacdn.com/tild3266-3966-4261-b261-613362356265/IMG_2972.jpg": {
+      "local": "/assets/images/pool/pool-gallery-4.webp",
+      "page": "pool",
+      "section": "gallery",
+      "bytesOriginal": 547290,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 336340
+    },
+    "https://static.tildacdn.com/tild6161-3230-4733-b439-353262373761/Screenshot_2.png": {
+      "local": "/assets/images/pool/pool-gallery-5.webp",
+      "page": "pool",
+      "section": "gallery",
+      "bytesOriginal": 858788,
+      "width": 609,
+      "height": 921,
+      "bytes": 45254
+    },
+    "https://static.tildacdn.com/tild3161-3138-4630-a635-656531376466/Screenshot_15.png": {
+      "local": "/assets/images/pool/pool-gallery-6.webp",
+      "page": "pool",
+      "section": "gallery",
+      "bytesOriginal": 609643,
+      "width": 608,
+      "height": 689,
+      "bytes": 20148
+    },
+    "https://static.tildacdn.com/tild3838-6137-4062-a132-663532343831/7e41824a-cc66-41e7-9.png": {
+      "local": "/assets/images/pool/pool-rental-1.webp",
+      "page": "pool",
+      "section": "rental",
+      "bytesOriginal": 1644032,
+      "width": 1040,
+      "height": 1280,
+      "bytes": 82472
+    },
+    "https://static.tildacdn.com/tild3632-3334-4137-a666-303764303966/arrow-circle_1.png": {
+      "local": "/assets/images/pool/pool-rental-2.webp",
+      "page": "pool",
+      "section": "rental",
+      "bytesOriginal": 1614,
+      "width": 128,
+      "height": 128,
+      "bytes": 1138
+    },
+    "https://static.tildacdn.com/tild3236-3036-4437-b731-623862333039/58bebda9-8912-484e-8.png": {
+      "local": "/assets/images/pool/pool-rental-3.webp",
+      "page": "pool",
+      "section": "rental",
+      "bytesOriginal": 1974304,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 89242
+    },
+    "https://static.tildacdn.com/tild3336-3966-4336-b466-333037353631/g-a4f2bd1f-5276-42cd.png": {
+      "local": "/assets/images/pool/pool-rental-4.webp",
+      "page": "pool",
+      "section": "rental",
+      "bytesOriginal": 993025,
+      "width": 608,
+      "height": 1104,
+      "bytes": 88204
+    },
+    "https://static.tildacdn.com/tild3764-3932-4638-a461-356134313662/Noise_background5.png": {
+      "local": "/assets/images/cafe/cafe-cover-1.webp",
+      "page": "cafe",
+      "section": "cover",
+      "bytesOriginal": 761573,
+      "width": 1680,
+      "height": 899,
+      "bytes": 590976
+    },
+    "https://static.tildacdn.com/tild6539-3334-4263-b465-326639646166/930ad15f-4162-498c-8.png": {
+      "local": "/assets/images/cafe/cafe-gallery-1.webp",
+      "page": "cafe",
+      "section": "gallery",
+      "bytesOriginal": 2774728,
+      "width": 1680,
+      "height": 1115,
+      "bytes": 223348
+    },
+    "https://static.tildacdn.com/tild3533-3431-4062-b438-626433663234/0818dad5-7d20-462f-9.png": {
+      "local": "/assets/images/cafe/cafe-gallery-2.webp",
+      "page": "cafe",
+      "section": "gallery",
+      "bytesOriginal": 3025715,
+      "width": 1680,
+      "height": 1115,
+      "bytes": 250506
+    },
+    "https://static.tildacdn.com/tild6562-3032-4039-b030-363935316265/3f90bbce-4712-4a8b-9.png": {
+      "local": "/assets/images/cafe/cafe-gallery-3.webp",
+      "page": "cafe",
+      "section": "gallery",
+      "bytesOriginal": 2192669,
+      "width": 1680,
+      "height": 1115,
+      "bytes": 97578
+    },
+    "https://static.tildacdn.com/tild3165-6133-4565-a362-356539393736/Screenshot_1.png": {
+      "local": "/assets/images/cafe/cafe-gallery-4.webp",
+      "page": "cafe",
+      "section": "gallery",
+      "bytesOriginal": 1084006,
+      "width": 686,
+      "height": 922,
+      "bytes": 102818
+    },
+    "https://static.tildacdn.com/tild6165-6435-4636-a166-303533303933/Screenshot_13.png": {
+      "local": "/assets/images/cafe/cafe-gallery-5.webp",
+      "page": "cafe",
+      "section": "gallery",
+      "bytesOriginal": 1239504,
+      "width": 686,
+      "height": 917,
+      "bytes": 126062
+    },
+    "https://static.tildacdn.com/tild3066-3539-4431-b539-386436636336/Screenshot_21.png": {
+      "local": "/assets/images/cafe/cafe-gallery-6.webp",
+      "page": "cafe",
+      "section": "gallery",
+      "bytesOriginal": 1086188,
+      "width": 690,
+      "height": 927,
+      "bytes": 100154
+    },
+    "https://static.tildacdn.com/tild3932-3962-4134-a539-366339353462/Screenshot_2.png": {
+      "local": "/assets/images/cafe/cafe-gallery-7.webp",
+      "page": "cafe",
+      "section": "gallery",
+      "bytesOriginal": 959680,
+      "width": 689,
+      "height": 900,
+      "bytes": 76980
+    },
+    "https://static.tildacdn.com/tild3735-3636-4164-a632-616437616631/Screenshot_3.png": {
+      "local": "/assets/images/cafe/cafe-gallery-8.webp",
+      "page": "cafe",
+      "section": "gallery",
+      "bytesOriginal": 1147726,
+      "width": 686,
+      "height": 921,
+      "bytes": 116252
+    },
+    "https://static.tildacdn.com/tila3231-3462-4739-b966-396235366361/photo.png": {
+      "local": "/assets/images/pets/pets-hero-1.webp",
+      "page": "pets",
+      "section": "hero",
+      "bytesOriginal": 2063186,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 110638
+    },
+    "https://static.tildacdn.com/tila6434-3763-4538-b065-653331343930/photo-1670262257345-.jpg": {
+      "local": "/assets/images/pets/pets-conditions-1.webp",
+      "page": "pets",
+      "section": "conditions",
+      "bytesOriginal": 175517,
+      "width": 1680,
+      "height": 1121,
+      "bytes": 104820
+    },
+    "https://static.tildacdn.com/tila6336-3635-4330-a132-313536393739/___.png": {
+      "local": "/assets/images/new-year/new-year-intro-1.webp",
+      "page": "new-year",
+      "section": "intro",
+      "bytesOriginal": 2240375,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 190878
+    },
+    "https://static.tildacdn.com/tila6561-3434-4264-b634-343433303161/photo-1580657274234-.jpg": {
+      "local": "/assets/images/new-year/new-year-formats-1.webp",
+      "page": "new-year",
+      "section": "formats",
+      "bytesOriginal": 174562,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 97290
+    },
+    "https://static.tildacdn.com/tila6161-3737-4538-b838-356639386630/_.jpg": {
+      "local": "/assets/images/new-year/new-year-formats-2.webp",
+      "page": "new-year",
+      "section": "formats",
+      "bytesOriginal": 871576,
+      "width": 1122,
+      "height": 1402,
+      "bytes": 185636
+    },
+    "https://static.tildacdn.com/tila3664-3430-4165-a536-343337373266/_.webp": {
+      "local": "/assets/images/new-year/new-year-program-1.webp",
+      "page": "new-year",
+      "section": "program",
+      "bytesOriginal": 135128,
+      "width": 1920,
+      "height": 1280,
+      "bytes": 138586
+    },
+    "https://static.tildacdn.com/tila3434-6632-4631-a331-626135376136/photo.png": {
+      "local": "/assets/images/new-year/new-year-packages-1.webp",
+      "page": "new-year",
+      "section": "packages",
+      "bytesOriginal": 1727410,
+      "width": 1408,
+      "height": 1024,
+      "bytes": 92944
+    },
+    "https://static.tildacdn.com/tila3762-3861-4639-b334-353739306230/1.png": {
+      "local": "/assets/images/new-year/new-year-package-1-1.webp",
+      "page": "new-year",
+      "section": "package-1",
+      "bytesOriginal": 1163267,
+      "width": 687,
+      "height": 926,
+      "bytes": 109746
+    },
+    "https://static.tildacdn.com/tila6631-3231-4232-b232-373232316636/Screenshot_1.png": {
+      "local": "/assets/images/new-year/new-year-package-1-2.webp",
+      "page": "new-year",
+      "section": "package-1",
+      "bytesOriginal": 2037086,
+      "width": 1138,
+      "height": 921,
+      "bytes": 203540
+    },
+    "https://static.tildacdn.com/tila3137-3530-4862-b131-633533646662/Screenshot_2.png": {
+      "local": "/assets/images/new-year/new-year-package-1-3.webp",
+      "page": "new-year",
+      "section": "package-1",
+      "bytesOriginal": 1812554,
+      "width": 1090,
+      "height": 890,
+      "bytes": 177180
+    },
+    "https://static.tildacdn.com/tila6331-3663-4836-b932-303438616461/4.png": {
+      "local": "/assets/images/new-year/new-year-package-1-4.webp",
+      "page": "new-year",
+      "section": "package-1",
+      "bytesOriginal": 1981016,
+      "width": 1121,
+      "height": 820,
+      "bytes": 210410
+    },
+    "https://static.tildacdn.com/tila3034-3963-4132-b031-616361336666/g-cd899791-5aa3-4d87.png": {
+      "local": "/assets/images/new-year/new-year-package-1-5.webp",
+      "page": "new-year",
+      "section": "package-1",
+      "bytesOriginal": 2605659,
+      "width": 928,
+      "height": 1664,
+      "bytes": 272302
+    },
+    "https://static.tildacdn.com/tila6665-3765-4266-a461-313230303032/Screenshot_3.png": {
+      "local": "/assets/images/new-year/new-year-package-2-1.webp",
+      "page": "new-year",
+      "section": "package-2",
+      "bytesOriginal": 837849,
+      "width": 697,
+      "height": 925,
+      "bytes": 43316
+    },
+    "https://static.tildacdn.com/tila6236-3733-4664-a664-353963363634/_2.png": {
+      "local": "/assets/images/new-year/new-year-package-2-2.webp",
+      "page": "new-year",
+      "section": "package-2",
+      "bytesOriginal": 930366,
+      "width": 689,
+      "height": 921,
+      "bytes": 61752
+    },
+    "https://static.tildacdn.com/tila3632-3630-4532-a363-386236333531/g-d0370c9d-8b6d-48fe.png": {
+      "local": "/assets/images/new-year/new-year-banquets-1.webp",
+      "page": "new-year",
+      "section": "banquets",
+      "bytesOriginal": 3124350,
+      "width": 1680,
+      "height": 1115,
+      "bytes": 251834
+    },
+    "https://static.tildacdn.com/tila3465-3238-4139-a634-303036633964/photo.png": {
+      "local": "/assets/images/new-year/new-year-banquets-2.webp",
+      "page": "new-year",
+      "section": "banquets",
+      "bytesOriginal": 2091491,
+      "width": 1536,
+      "height": 1024,
+      "bytes": 154990
+    },
+    "https://static.tildacdn.com/tila6666-6666-4630-b732-326361333365/photo.png": {
+      "local": "/assets/images/new-year/new-year-banquets-3.webp",
+      "page": "new-year",
+      "section": "banquets",
+      "bytesOriginal": 1834880,
+      "width": 1072,
+      "height": 1440,
+      "bytes": 105198
+    },
+    "https://static.tildacdn.com/tila6234-3861-4534-a436-626130313162/photo-1671991397943-.jpg": {
+      "local": "/assets/images/new-year/new-year-booking-1.webp",
+      "page": "new-year",
+      "section": "booking",
+      "bytesOriginal": 329878,
+      "width": 1680,
+      "height": 942,
+      "bytes": 253636
+    },
+    "https://static.tildacdn.com/tild3932-3738-4366-b163-333366363030/photo.png": {
+      "local": "/assets/images/home/home-contacts-1.webp",
+      "page": "home",
+      "section": "contacts",
+      "hint": "",
+      "bytesOriginal": 391199,
+      "width": 1378,
+      "height": 914,
+      "bytes": 351952
+    },
+    "https://static.tildacdn.com/tild6231-6639-4337-b061-356136643737/2454343.svg": {
+      "local": "/assets/images/cottages/cottages-hero-2.svg",
+      "page": "cottages",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 209
+    },
+    "https://static.tildacdn.com/tild6538-3539-4537-a136-623630636563/photo.png": {
+      "local": "/assets/images/cottages/cottages-list-title-1.webp",
+      "page": "cottages",
+      "section": "list-title",
+      "hint": "",
+      "bytesOriginal": 665725,
+      "width": 563,
+      "height": 758,
+      "bytes": 45466
+    },
+    "https://static.tildacdn.com/tild3338-6532-4533-b836-326464653132/Screenshot_14.png": {
+      "local": "/assets/images/cottages/cottages-list-title-2.webp",
+      "page": "cottages",
+      "section": "list-title",
+      "hint": "",
+      "bytesOriginal": 925815,
+      "width": 691,
+      "height": 921,
+      "bytes": 61924
+    },
+    "https://static.tildacdn.com/tild6532-3735-4662-b266-343661336661/fc6c0b9d-35c0-4e36-a.png": {
+      "local": "/assets/images/cottages/cottages-list-title-3.webp",
+      "page": "cottages",
+      "section": "list-title",
+      "hint": "",
+      "bytesOriginal": 1110928,
+      "width": 1536,
+      "height": 2048,
+      "bytes": 984442
+    },
+    "https://static.tildacdn.com/tild3934-3562-4561-b066-633762393836/b41430bf-c62f-462d-b.png": {
+      "local": "/assets/images/cottages/cottages-list-title-4.webp",
+      "page": "cottages",
+      "section": "list-title",
+      "hint": "",
+      "bytesOriginal": 1118891,
+      "width": 704,
+      "height": 944,
+      "bytes": 90010
+    },
+    "https://static.tildacdn.com/tild3535-3765-4632-b339-366234336463/qvMHrRC01vKZqvN2FKOH.jpg": {
+      "local": "/assets/images/cottages/cottages-food-note-1.webp",
+      "page": "cottages",
+      "section": "food-note",
+      "hint": "",
+      "bytesOriginal": 256751,
+      "width": 1680,
+      "height": 1115,
+      "bytes": 152316
+    },
+    "https://static.tildacdn.com/tild3135-3564-4139-a430-396366386334/Aw8ljU1yOFNXvDzU2v9d.jpg": {
+      "local": "/assets/images/cottages/cottages-food-note-2.webp",
+      "page": "cottages",
+      "section": "food-note",
+      "hint": "",
+      "bytesOriginal": 615697,
+      "width": 1680,
+      "height": 2241,
+      "bytes": 407140
+    },
+    "https://static.tildacdn.com/tild3331-3866-4362-a264-306630653038/uLnYhjb9GwbJzKTJtLbD.jpg": {
+      "local": "/assets/images/cottages/cottages-food-note-3.webp",
+      "page": "cottages",
+      "section": "food-note",
+      "hint": "",
+      "bytesOriginal": 498849,
+      "width": 1328,
+      "height": 1406,
+      "bytes": 159478
+    },
+    "https://static.tildacdn.com/tild3463-3364-4532-a537-356364343865/qoKRrGIKkAu5UF-xmFJm.jpg": {
+      "local": "/assets/images/cottages/cottages-food-note-4.webp",
+      "page": "cottages",
+      "section": "food-note",
+      "hint": "",
+      "bytesOriginal": 671707,
+      "width": 1680,
+      "height": 2241,
+      "bytes": 501776
+    },
+    "https://static.tildacdn.com/tild3232-3233-4565-b535-313766323232/__-05.png": {
+      "local": "/assets/images/cottages/cottages-where-to-eat-1.webp",
+      "page": "cottages",
+      "section": "where-to-eat",
+      "hint": "",
+      "bytesOriginal": 12742,
+      "width": 489,
+      "height": 696,
+      "bytes": 6470
+    },
+    "https://static.tildacdn.com/tild6638-6466-4231-b561-313736616661/__-04.png": {
+      "local": "/assets/images/cottages/cottages-where-to-eat-2.webp",
+      "page": "cottages",
+      "section": "where-to-eat",
+      "hint": "",
+      "bytesOriginal": 14064,
+      "width": 741,
+      "height": 685,
+      "bytes": 7270
+    },
+    "https://static.tildacdn.com/tild6637-3131-4637-a565-653939646636/Screenshot_11.png": {
+      "local": "/assets/images/cottages/cottages-booking-1.webp",
+      "page": "cottages",
+      "section": "booking",
+      "hint": ".tn-atom__video-play-link{display:flex;a",
+      "bytesOriginal": 2095108,
+      "width": 1391,
+      "height": 927,
+      "bytes": 167058
+    },
+    "https://static.tildacdn.com/tild3265-3831-4263-a134-363638373939/5242436556456.svg": {
+      "local": "/assets/images/cottages/cottages-booking-2.svg",
+      "page": "cottages",
+      "section": "booking",
+      "hint": "",
+      "bytesOriginal": 213
+    },
+    "https://static.tildacdn.com/tild6465-3139-4535-a534-323839373239/lzgoKWvMx3pkBpctla3D.jpg": {
+      "local": "/assets/images/bath/bath-hero-1.webp",
+      "page": "bath",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 497245,
+      "width": 704,
+      "height": 944,
+      "bytes": 76342
+    },
+    "https://static.tildacdn.com/tild6539-3231-4365-a539-313263353439/g-6d7c13f5-ba8c-41ab.png": {
+      "local": "/assets/images/bath/bath-hero-2.webp",
+      "page": "bath",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 2318579,
+      "width": 960,
+      "height": 1280,
+      "bytes": 281350
+    },
+    "https://static.tildacdn.com/tild3734-6330-4865-a536-353464373865/RsQ5VwMiQCvJ4KKrQrzU.jpg": {
+      "local": "/assets/images/bath/bath-hero-3.webp",
+      "page": "bath",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 514455,
+      "width": 704,
+      "height": 944,
+      "bytes": 102636
+    },
+    "https://static.tildacdn.com/tild3931-6462-4966-b030-323238386166/cc5327c7-edfb-4c6c-9.png": {
+      "local": "/assets/images/bath/bath-hero-4.webp",
+      "page": "bath",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 1176116,
+      "width": 704,
+      "height": 944,
+      "bytes": 113276
+    },
+    "https://static.tildacdn.com/tild3766-6264-4736-b637-346538396237/3WYscqg-tSDAwhRDpiv7.jpg": {
+      "local": "/assets/images/bath/bath-included-1.webp",
+      "page": "bath",
+      "section": "included",
+      "hint": "",
+      "bytesOriginal": 504784,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 394408
+    },
+    "https://static.tildacdn.com/tild3535-3932-4937-b735-313935303364/l-ndy70s7PcLkZZWOK98.jpg": {
+      "local": "/assets/images/bath/bath-prices-1.webp",
+      "page": "bath",
+      "section": "prices",
+      "hint": "",
+      "bytesOriginal": 615947,
+      "width": 704,
+      "height": 944,
+      "bytes": 153764
+    },
+    "https://static.tildacdn.com/tild3262-3935-4332-a539-623832386130/g-5113046d-1787-4300.png": {
+      "local": "/assets/images/bath/bath-prices-2.webp",
+      "page": "bath",
+      "section": "prices",
+      "hint": "",
+      "bytesOriginal": 1826912,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 178378
+    },
+    "https://static.tildacdn.com/tild3062-6566-4339-b738-323264353638/Screenshot_15.png": {
+      "local": "/assets/images/bath/bath-prices-3.webp",
+      "page": "bath",
+      "section": "prices",
+      "hint": "",
+      "bytesOriginal": 1045038,
+      "width": 687,
+      "height": 921,
+      "bytes": 86480
+    },
+    "https://static.tildacdn.com/tild6461-3839-4663-b966-323063343462/sunnyside0232.jpg": {
+      "local": "/assets/images/yacht-club/yacht-club-features-1.webp",
+      "page": "yacht-club",
+      "section": "features",
+      "hint": "",
+      "bytesOriginal": 698021,
+      "width": 1680,
+      "height": 2520,
+      "bytes": 388594
+    },
+    "https://static.tildacdn.com/tild6236-3566-4431-b236-376232626433/DSC09790.jpg": {
+      "local": "/assets/images/yacht-club/yacht-club-features-2.webp",
+      "page": "yacht-club",
+      "section": "features",
+      "hint": "",
+      "bytesOriginal": 464531,
+      "width": 1680,
+      "height": 1120,
+      "bytes": 297216
+    },
+    "https://static.tildacdn.com/tild6338-3337-4237-b238-313932383862/09aee56b-e6d0-4b80-a.png": {
+      "local": "/assets/images/yacht-club/yacht-club-security-1.webp",
+      "page": "yacht-club",
+      "section": "security",
+      "hint": "",
+      "bytesOriginal": 1972415,
+      "width": 1408,
+      "height": 1024,
+      "bytes": 73566
+    },
+    "https://static.tildacdn.com/tild6133-6235-4062-b363-633264646336/529dfa0a-c79e-40c7-8.png": {
+      "local": "/assets/images/home/home-locations-1.webp",
+      "page": "home",
+      "section": "locations",
+      "hint": "card",
+      "bytesOriginal": 820300,
+      "width": 704,
+      "height": 944,
+      "bytes": 28548
+    },
+    "https://static.tildacdn.com/tild3961-3633-4439-b965-326461633539/Screenshot_18.png": {
+      "local": "/assets/images/home/home-locations-2.webp",
+      "page": "home",
+      "section": "locations",
+      "hint": "card",
+      "bytesOriginal": 687872,
+      "width": 562,
+      "height": 754,
+      "bytes": 50514
+    },
+    "https://static.tildacdn.com/tild3930-3730-4131-b664-333963393765/_.png": {
+      "local": "/assets/images/cottages/cottages-where-to-eat-3.webp",
+      "page": "cottages",
+      "section": "where-to-eat",
+      "hint": "card",
+      "bytesOriginal": 1259626,
+      "width": 704,
+      "height": 944,
+      "bytes": 121826
+    },
+    "https://static.tildacdn.com/lib/icons/tilda/tree_spruce_fur-tree.svg": {
+      "local": "/assets/images/new-year/new-year-hero-1.svg",
+      "page": "new-year",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 1102
+    },
+    "https://static.tildacdn.com/lib/icons/tilda/champagne_bottle_celebration.svg": {
+      "local": "/assets/images/new-year/new-year-hero-2.svg",
+      "page": "new-year",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 1088
+    },
+    "https://static.tildacdn.com/lib/icons/tilda/snowflake_pattern.svg": {
+      "local": "/assets/images/new-year/new-year-hero-3.svg",
+      "page": "new-year",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 1016
+    },
+    "https://static.tildacdn.com/lib/icons/tilda/box_present.svg": {
+      "local": "/assets/images/new-year/new-year-hero-4.svg",
+      "page": "new-year",
+      "section": "hero",
+      "hint": "",
+      "bytesOriginal": 745
+    },
+    "https://static.tildacdn.com/lib/icons/tilda/bed_lux_room.svg": {
+      "local": "/assets/images/new-year/new-year-package-warm-1.svg",
+      "page": "new-year",
+      "section": "package-warm",
+      "hint": "",
+      "bytesOriginal": 885
+    },
+    "https://static.tildacdn.com/lib/icons/tilda/lobster_dinner_plate.svg": {
+      "local": "/assets/images/new-year/new-year-package-warm-2.svg",
+      "page": "new-year",
+      "section": "package-warm",
+      "hint": "",
+      "bytesOriginal": 3561
+    },
+    "https://static.tildacdn.com/lib/icons/tilda/melody_note_music.svg": {
+      "local": "/assets/images/new-year/new-year-package-warm-3.svg",
+      "page": "new-year",
+      "section": "package-warm",
+      "hint": "",
+      "bytesOriginal": 1076
+    },
+    "https://static.tildacdn.com/lib/icons/tilda/invitation_certificate_present.svg": {
+      "local": "/assets/images/new-year/new-year-package-warm-4.svg",
+      "page": "new-year",
+      "section": "package-warm",
+      "hint": "",
+      "bytesOriginal": 1503
+    },
+    "https://static.tildacdn.com/lib/icons/tilda/glasses_stars_party.svg": {
+      "local": "/assets/images/new-year/new-year-package-warm-5.svg",
+      "page": "new-year",
+      "section": "package-warm",
+      "hint": "",
+      "bytesOriginal": 1219
+    },
+    "https://static.tildacdn.com/lib/icons/tilda/table_chair_furniture_food.svg": {
+      "local": "/assets/images/new-year/new-year-booking-2.svg",
+      "page": "new-year",
+      "section": "booking",
+      "hint": "",
+      "bytesOriginal": 806
+    },
+    "https://static.tildacdn.com/tild3866-3565-4566-b666-366638346633/noroot.png": {
+      "local": "/assets/images/home/home-wedding-gift-5.webp",
+      "page": "home",
+      "section": "wedding-gift",
+      "hint": "",
+      "bytesOriginal": 1555893,
+      "width": 1667,
+      "height": 1440,
+      "bytes": 65488
+    },
+    "https://static.tildacdn.com/tild3661-6562-4839-b837-653962366135/IMG_2922.jpg": {
+      "local": "/assets/images/pool/pool-beach-5.webp",
+      "page": "pool",
+      "section": "beach",
+      "hint": "",
+      "bytesOriginal": 397197,
+      "width": 1680,
+      "height": 2240,
+      "bytes": 251262
+    }
+  }
+}

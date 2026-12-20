@@ -1,0 +1,618 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Дизайн-система «Тёплый берег» — образец</title>
+<style>
+@font-face{font-family:'TildaSans';src:url('../../frontend/public/assets/fonts/TildaSans-VF.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Anticva';src:url('../../frontend/public/assets/fonts/Anticva.woff2') format('woff2');font-weight:400;font-display:swap}
+:root {
+  --ds-forest-900: #2b3714;
+  --ds-forest-800: #38461c;
+  --ds-forest-700: #455722;
+  --ds-forest-600: #576c2b;
+  --ds-forest-100: #e9eedd;
+  --ds-river-900: #1d3340;
+  --ds-river-700: #294554;
+  --ds-river-500: #2b6f96;
+  --ds-river-300: #3886b0;
+  --ds-river-100: #eaf2f9;
+  --ds-clay-700: #9a3a18;
+  --ds-clay-600: #b8461f;
+  --ds-clay-500: #d15b31;
+  --ds-clay-100: #fbe6dc;
+  --ds-cream: #faf2e8;
+  --ds-sand: #ece9e3;
+  --ds-sand-2: #ddd2c2;
+  --ds-white: #ffffff;
+  --ds-ink: #3a2719;
+  --ds-ink-2: #5b4636;
+  --ds-ink-3: #6b5a4c;
+  --ds-bg: var(--ds-cream);
+  --ds-bg-alt: var(--ds-sand);
+  --ds-surface: var(--ds-white);
+  --ds-surface-water: var(--ds-river-100);
+  --ds-text: var(--ds-ink);
+  --ds-text-muted: var(--ds-ink-2);
+  --ds-text-subtle: var(--ds-ink-3);
+  --ds-text-on-dark: var(--ds-cream);
+  --ds-border: var(--ds-sand-2);
+  --ds-border-strong: #b9aa94;
+  --ds-primary: var(--ds-forest-700);
+  --ds-primary-hover: var(--ds-forest-800);
+  --ds-primary-active: var(--ds-forest-900);
+  --ds-secondary: var(--ds-river-700);
+  --ds-accent: var(--ds-clay-600);
+  --ds-accent-hover: var(--ds-clay-700);
+  --ds-focus: var(--ds-river-500);
+  --ds-success: #2f6b3a;
+  --ds-error: #b3261e;
+  --ds-overlay: rgb(42 26 16 / 55%);
+  --ds-font-display: "Anticva", Georgia, "Times New Roman", serif;
+  --ds-font-body: "TildaSans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --ds-fs-h1: clamp(2.25rem, 1.55rem + 3.4vw, 4.5rem);
+  --ds-fs-h2: clamp(1.75rem, 1.3rem + 2vw, 3rem);
+  --ds-fs-h3: clamp(1.375rem, 1.15rem + 1vw, 2rem);
+  --ds-fs-h4: clamp(1.125rem, 1.05rem + 0.4vw, 1.375rem);
+  --ds-fs-lead: clamp(1.125rem, 1.05rem + 0.4vw, 1.375rem);
+  --ds-fs-body: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --ds-fs-small: 0.875rem;
+  --ds-fs-caption: 0.8125rem;
+  --ds-fs-button: 1rem;
+  --ds-lh-tight: 1.1;
+  --ds-lh-heading: 1.2;
+  --ds-lh-body: 1.6;
+  --ds-measure: 65ch;
+  --ds-measure-lead: 52ch;
+  --ds-space-1: 0.25rem;
+  --ds-space-2: 0.5rem;
+  --ds-space-3: 0.75rem;
+  --ds-space-4: 1rem;
+  --ds-space-5: 1.5rem;
+  --ds-space-6: 2rem;
+  --ds-space-7: 3rem;
+  --ds-space-8: 4rem;
+  --ds-space-9: 6rem;
+  --ds-space-10: 8rem;
+  --ds-section-y: clamp(3rem, 2rem + 5vw, 7.5rem);
+  --ds-gap: clamp(1rem, 0.7rem + 1.2vw, 2rem);
+  --ds-container: 80rem;
+  --ds-container-wide: 90rem;
+  --ds-container-narrow: 45rem;
+  --ds-gutter: clamp(1rem, 0.5rem + 2.4vw, 3rem);
+  --ds-radius-sm: 0.5rem;
+  --ds-radius-md: 0.75rem;
+  --ds-radius-lg: 1.25rem;
+  --ds-radius-xl: 1.75rem;
+  --ds-radius-pill: 999px;
+  --ds-shadow-sm: 0 1px 2px rgb(58 39 25 / 8%), 0 1px 3px rgb(58 39 25 / 6%);
+  --ds-shadow-md: 0 4px 12px rgb(58 39 25 / 10%), 0 2px 4px rgb(58 39 25 / 6%);
+  --ds-shadow-lg: 0 16px 40px rgb(58 39 25 / 16%);
+  --ds-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ds-dur: 0.2s;
+  --ds-touch: 2.75rem;
+}
+
+.ds-theme-bath {
+  --ds-primary: #3f0506;
+  --ds-primary-hover: #2a0304;
+  --ds-primary-active: #1c0203;
+  --ds-accent: #a2246f;
+  --ds-accent-hover: #801b58;
+  --ds-bg: #faf2e8;
+}
+
+.ds-theme-water {
+  --ds-primary: var(--ds-river-700);
+  --ds-primary-hover: var(--ds-river-900);
+  --ds-primary-active: #12232d;
+  --ds-bg: var(--ds-river-100);
+  --ds-accent: var(--ds-clay-600);
+}
+
+.ds-theme-festive {
+  --ds-primary: #8c1a14;
+  --ds-primary-hover: #6e130f;
+  --ds-primary-active: #520e0b;
+  --ds-accent: #8a5a12;
+  --ds-bg: #f7efe5;
+}
+
+.ds-container {
+  width: 100%;
+  max-width: var(--ds-container);
+  margin-inline: auto;
+  padding-inline: var(--ds-gutter);
+}
+
+.ds-container--wide {
+  max-width: var(--ds-container-wide);
+}
+
+.ds-container--narrow {
+  max-width: var(--ds-container-narrow);
+}
+
+.ds-section {
+  padding-block: var(--ds-section-y);
+}
+
+.ds-section--alt {
+  background: var(--ds-bg-alt);
+}
+
+.ds-section--water {
+  background: var(--ds-surface-water);
+}
+
+.ds-section--dark {
+  background: var(--ds-primary);
+  color: var(--ds-text-on-dark);
+}
+
+.ds-stack > * + * {
+  margin-top: var(--ds-stack, var(--ds-space-4));
+}
+
+.ds-grid {
+  display: grid;
+  gap: var(--ds-gap);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--ds-col, 18rem)), 1fr));
+}
+
+.ds-h1, .ds-h2, .ds-h3, .ds-h4 {
+  font-family: var(--ds-font-display);
+  font-weight: 400;
+  color: inherit;
+  text-wrap: balance;
+  margin: 0;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.ds-h1 {
+  font-size: var(--ds-fs-h1);
+  line-height: var(--ds-lh-tight);
+  letter-spacing: 0.01em;
+}
+
+.ds-h2 {
+  font-size: var(--ds-fs-h2);
+  line-height: var(--ds-lh-heading);
+}
+
+.ds-h3 {
+  font-size: var(--ds-fs-h3);
+  line-height: var(--ds-lh-heading);
+}
+
+.ds-h4 {
+  font-size: var(--ds-fs-h4);
+  line-height: 1.3;
+  font-family: var(--ds-font-body);
+  font-weight: 600;
+}
+
+.ds-text {
+  font: 400 var(--ds-fs-body)/var(--ds-lh-body) var(--ds-font-body);
+  max-width: var(--ds-measure);
+  color: var(--ds-text);
+}
+
+.ds-lead {
+  font: 400 var(--ds-fs-lead)/1.5 var(--ds-font-body);
+  max-width: var(--ds-measure-lead);
+  color: var(--ds-text-muted);
+}
+
+.ds-small {
+  font-size: var(--ds-fs-small);
+  line-height: 1.5;
+  color: var(--ds-text-muted);
+}
+
+.ds-caption {
+  font-size: var(--ds-fs-caption);
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  color: var(--ds-text-subtle);
+}
+
+.ds-eyebrow {
+  font: 600 var(--ds-fs-caption)/1.2 var(--ds-font-body);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ds-accent);
+}
+
+.ds-link {
+  color: var(--ds-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+.ds-link:hover {
+  color: var(--ds-accent-hover);
+  text-decoration-thickness: 2px;
+}
+
+:where(.ds-btn, .ds-input, .ds-link, a.ds-card):focus-visible {
+  outline: 3px solid var(--ds-focus);
+  outline-offset: 3px;
+  border-radius: var(--ds-radius-sm);
+}
+
+.ds-btn {
+  --b-bg: var(--ds-primary);
+  --b-fg: var(--ds-white);
+  --b-bd: var(--ds-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ds-space-2);
+  min-height: var(--ds-touch);
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--b-bd);
+  border-radius: var(--ds-radius-md);
+  background: var(--b-bg);
+  color: var(--b-fg);
+  font: 600 var(--ds-fs-button)/1.2 var(--ds-font-body);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--ds-dur) var(--ds-ease), color var(--ds-dur) var(--ds-ease), border-color var(--ds-dur) var(--ds-ease), transform var(--ds-dur) var(--ds-ease), box-shadow var(--ds-dur) var(--ds-ease);
+  -webkit-tap-highlight-color: transparent;
+}
+.ds-btn:hover {
+  --b-bg: var(--ds-primary-hover);
+  --b-bd: var(--ds-primary-hover);
+  box-shadow: var(--ds-shadow-md);
+  transform: translateY(-1px);
+}
+.ds-btn:active {
+  --b-bg: var(--ds-primary-active);
+  --b-bd: var(--ds-primary-active);
+  transform: none;
+  box-shadow: none;
+}
+.ds-btn[disabled], .ds-btn[aria-disabled=true] {
+  --b-bg: #cfc7b9;
+  --b-fg: #6b6458;
+  --b-bd: #cfc7b9;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+  pointer-events: none;
+}
+.ds-btn[aria-busy=true] {
+  cursor: progress;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.ds-btn--lg {
+  min-height: 3.5rem;
+  padding-inline: 2rem;
+  font-size: 1.125rem;
+}
+
+.ds-btn--sm {
+  min-height: var(--ds-touch);
+  padding: 0.5rem 1rem;
+  font-size: var(--ds-fs-small);
+}
+
+.ds-btn--block {
+  width: 100%;
+}
+
+.ds-btn--accent {
+  --b-bg: var(--ds-accent);
+  --b-bd: var(--ds-accent);
+}
+.ds-btn--accent:hover {
+  --b-bg: var(--ds-accent-hover);
+  --b-bd: var(--ds-accent-hover);
+}
+.ds-btn--accent:active {
+  --b-bg: var(--ds-clay-700);
+  --b-bd: var(--ds-clay-700);
+}
+
+.ds-btn--secondary {
+  --b-bg: var(--ds-sand);
+  --b-fg: var(--ds-ink);
+  --b-bd: var(--ds-sand);
+}
+.ds-btn--secondary:hover {
+  --b-bg: var(--ds-sand-2);
+  --b-bd: var(--ds-sand-2);
+}
+.ds-btn--secondary:active {
+  --b-bg: #cfc3b0;
+  --b-bd: #cfc3b0;
+}
+
+.ds-btn--outline {
+  --b-bg: transparent;
+  --b-fg: var(--ds-primary);
+  --b-bd: var(--ds-primary);
+}
+.ds-btn--outline:hover {
+  --b-bg: var(--ds-primary);
+  --b-fg: var(--ds-white);
+  box-shadow: none;
+}
+.ds-btn--outline:active {
+  --b-bg: var(--ds-primary-active);
+  --b-fg: var(--ds-white);
+}
+
+.ds-btn--text {
+  --b-bg: transparent;
+  --b-fg: var(--ds-primary);
+  --b-bd: transparent;
+  padding-inline: 0.5rem;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  text-decoration-thickness: 1px;
+}
+.ds-btn--text:hover {
+  --b-bg: transparent;
+  --b-bd: transparent;
+  box-shadow: none;
+  transform: none;
+  text-decoration-thickness: 2px;
+}
+.ds-btn--text:active {
+  --b-bg: transparent;
+  --b-bd: transparent;
+}
+
+.ds-on-dark .ds-btn {
+  --b-bg: var(--ds-cream);
+  --b-fg: var(--ds-primary);
+  --b-bd: var(--ds-cream);
+}
+.ds-on-dark .ds-btn:hover {
+  --b-bg: var(--ds-white);
+  --b-bd: var(--ds-white);
+}
+
+.ds-on-dark .ds-btn--outline {
+  --b-bg: transparent;
+  --b-fg: var(--ds-cream);
+  --b-bd: var(--ds-cream);
+}
+.ds-on-dark .ds-btn--outline:hover {
+  --b-bg: var(--ds-cream);
+  --b-fg: var(--ds-primary);
+}
+
+.ds-field {
+  display: grid;
+  gap: var(--ds-space-2);
+}
+
+.ds-label {
+  font: 600 var(--ds-fs-small)/1.3 var(--ds-font-body);
+  color: var(--ds-text);
+}
+
+.ds-input {
+  min-height: 3rem;
+  padding: 0.625rem 1rem;
+  border: 1.5px solid var(--ds-border-strong);
+  border-radius: var(--ds-radius-sm);
+  background: var(--ds-white);
+  color: var(--ds-text);
+  font: 400 1rem/1.4 var(--ds-font-body);
+}
+.ds-input::placeholder {
+  color: var(--ds-text-subtle);
+  opacity: 1;
+}
+.ds-input:hover {
+  border-color: var(--ds-primary);
+}
+.ds-input:focus-visible {
+  outline-offset: 1px;
+  border-color: var(--ds-focus);
+}
+.ds-input[aria-invalid=true] {
+  border-color: var(--ds-error);
+}
+
+.ds-error {
+  color: var(--ds-error);
+  font-size: var(--ds-fs-small);
+}
+
+.ds-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--ds-surface);
+  border: 1px solid var(--ds-border);
+  border-radius: var(--ds-radius-lg);
+  box-shadow: var(--ds-shadow-sm);
+  color: var(--ds-text);
+  transition: box-shadow var(--ds-dur) var(--ds-ease), transform var(--ds-dur) var(--ds-ease), border-color var(--ds-dur) var(--ds-ease);
+}
+.ds-card__media {
+  position: relative;
+  aspect-ratio: var(--ds-ratio, 4/3);
+  overflow: hidden;
+  background: var(--ds-sand);
+}
+.ds-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s var(--ds-ease);
+}
+.ds-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-3);
+  padding: var(--ds-space-5);
+  flex: 1;
+}
+.ds-card__title {
+  margin: 0;
+  font: 400 var(--ds-fs-h4)/1.25 var(--ds-font-display);
+}
+.ds-card__text {
+  margin: 0;
+  font-size: var(--ds-fs-body);
+  line-height: 1.55;
+  color: var(--ds-text-muted);
+}
+.ds-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-space-2) var(--ds-space-4);
+  font-size: var(--ds-fs-small);
+  color: var(--ds-text-subtle);
+}
+.ds-card__footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ds-space-4);
+  padding-top: var(--ds-space-3);
+  border-top: 1px solid var(--ds-border);
+}
+.ds-card__price {
+  font: 600 1.25rem/1.2 var(--ds-font-body);
+  color: var(--ds-primary);
+}
+.ds-card__price small {
+  font-size: var(--ds-fs-small);
+  font-weight: 400;
+  color: var(--ds-text-subtle);
+}
+.ds-card__badge {
+  position: absolute;
+  top: var(--ds-space-3);
+  left: var(--ds-space-3);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--ds-radius-pill);
+  background: rgba(250, 242, 232, 0.94);
+  color: var(--ds-primary);
+  font: 600 var(--ds-fs-caption)/1.4 var(--ds-font-body);
+}
+
+a.ds-card, .ds-card--link {
+  text-decoration: none;
+}
+a.ds-card:hover, .ds-card--link:hover {
+  box-shadow: var(--ds-shadow-md);
+  transform: translateY(-3px);
+  border-color: var(--ds-border-strong);
+}
+a.ds-card:hover .ds-card__media img, .ds-card--link:hover .ds-card__media img {
+  transform: scale(1.04);
+}
+
+.ds-card--cottage {
+  --ds-ratio: 4 / 3;
+}
+
+.ds-card--service {
+  --ds-ratio: 3 / 2;
+}
+
+.ds-card--offer {
+  --ds-ratio: 1 / 1;
+}
+.ds-card--offer .ds-card__body {
+  padding: var(--ds-space-4);
+}
+
+.ds-card--advantage {
+  padding: var(--ds-space-5);
+  gap: var(--ds-space-3);
+  background: var(--ds-surface-water);
+  border-color: transparent;
+  box-shadow: none;
+}
+.ds-card--advantage .ds-card__icon {
+  width: 3rem;
+  height: 3rem;
+  display: grid;
+  place-items: center;
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-white);
+  color: var(--ds-secondary);
+}
+
+.ds-card--gallery {
+  border: 0;
+  border-radius: var(--ds-radius-xl);
+  box-shadow: none;
+  background: transparent;
+}
+.ds-card--gallery .ds-card__media {
+  aspect-ratio: var(--ds-ratio, 4/5);
+  border-radius: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-btn, .ds-card, .ds-card__media img {
+    transition: none;
+  }
+  a.ds-card:hover, .ds-btn:hover {
+    transform: none;
+  }
+  a.ds-card:hover .ds-card__media img {
+    transform: none;
+  }
+}
+
+*{box-sizing:border-box} body{margin:0;background:var(--ds-bg);color:var(--ds-text);font:400 var(--ds-fs-body)/var(--ds-lh-body) var(--ds-font-body)}
+img{max-width:100%} code{font-size:.8em;background:var(--ds-sand);padding:.1em .4em;border-radius:4px}
+.sw{display:grid;gap:4px;font-size:var(--ds-fs-small)} .sw__c{height:64px;border-radius:var(--ds-radius-md);border:1px solid var(--ds-border)} .sw span{color:var(--ds-text-muted)}
+.swgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:var(--ds-gap)}
+.row{display:flex;flex-wrap:wrap;gap:var(--ds-space-4);align-items:center}
+.sp{display:flex;align-items:center;gap:12px;margin:4px 0;font-size:var(--ds-fs-small)} .sp i{display:block;height:16px;background:var(--ds-clay-500);border-radius:3px}
+table{border-collapse:collapse;width:100%;font-size:var(--ds-fs-small)} td,th{border-bottom:1px solid var(--ds-border);padding:8px;text-align:left;vertical-align:top}
+.tw{overflow-x:auto} .state{display:grid;gap:6px;justify-items:start} .state small{color:var(--ds-text-subtle)}
+.hero{background:var(--ds-primary);color:var(--ds-cream)}
+</style></head><body>
+<header class="ds-section hero ds-on-dark"><div class="ds-container ds-stack" style="--ds-stack:var(--ds-space-5)">
+<span class="ds-eyebrow" style="color:#f1c9b4">Дизайн-система · образец</span><h1 class="ds-h1">Тёплый берег</h1>
+<p class="ds-lead" style="color:#e9dfd0">Тёплые природные цвета, речная вода, живая типографика и спокойные карточки. Без «гостиничных» синих шаблонов.</p>
+<div class="row"><a class="ds-btn ds-btn--lg" href="#c">Забронировать</a><a class="ds-btn ds-btn--outline ds-btn--lg" href="#t">Типографика</a></div></div></header>
+
+<section class="ds-section"><div class="ds-container ds-stack"><h2 class="ds-h2">Цвет</h2><p class="ds-text">Палитра собрана из реальных цветов сайта (лес <code>#455722</code>, вода <code>#294554</code>, крем <code>#faf2e8</code>, глина <code>#d15b31</code>) и приведена к контрастам WCAG AA.</p><div class="swgrid"><div class="sw"><div class="sw__c" style="background:var(--ds-forest-700)"></div><b>Основной · лес</b><code>#455722</code><span>кнопки, заголовки, бренд</span></div><div class="sw"><div class="sw__c" style="background:var(--ds-forest-900)"></div><b>Лес тёмный</b><code>#2b3714</code><span>hover, фон подвала</span></div><div class="sw"><div class="sw__c" style="background:var(--ds-river-700)"></div><b>Дополнительный · река</b><code>#294554</code><span>вторичные акценты, вода</span></div><div class="sw"><div class="sw__c" style="background:var(--ds-river-100)"></div><b>Река светлая</b><code>#eaf2f9</code><span>фон блоков про воду</span></div><div class="sw"><div class="sw__c" style="background:var(--ds-clay-600)"></div><b>Акцент · глина</b><code>#b8461f</code><span>CTA, ссылки</span></div><div class="sw"><div class="sw__c" style="background:var(--ds-clay-500)"></div><b>Глина декор</b><code>#d15b31</code><span>иконки, линии (не для текста)</span></div><div class="sw"><div class="sw__c" style="background:var(--ds-cream)"></div><b>Фон · крем</b><code>#faf2e8</code><span>фон страницы</span></div><div class="sw"><div class="sw__c" style="background:var(--ds-sand)"></div><b>Песок</b><code>#ece9e3</code><span>чередующиеся секции</span></div><div class="sw"><div class="sw__c" style="background:var(--ds-white)"></div><b>Карточка</b><code>#ffffff</code><span>карточки, поля</span></div><div class="sw"><div class="sw__c" style="background:var(--ds-ink)"></div><b>Текст</b><code>#3a2719</code><span>основной текст · 12,8:1</span></div><div class="sw"><div class="sw__c" style="background:var(--ds-ink-2)"></div><b>Текст вторичный</b><code>#5b4636</code><span>описания · 8:1</span></div><div class="sw"><div class="sw__c" style="background:var(--ds-sand-2)"></div><b>Границы</b><code>#ddd2c2</code><span>разделители, рамки</span></div></div></div></section>
+
+<section class="ds-section ds-section--alt" id="t"><div class="ds-container ds-stack"><h2 class="ds-h2">Типографика</h2>
+<h1 class="ds-h1">H1 · Домики в берёзовой роще</h1><h2 class="ds-h2">H2 · Отдых у воды</h2><h3 class="ds-h3">H3 · Баня с видом на реку</h3><h4 class="ds-h4">H4 · Что входит в стоимость</h4>
+<p class="ds-lead">Lead — вводный абзац, 18–22 px. Короткий и тёплый.</p>
+<p class="ds-text">Основной текст — 16–18 px, интерлиньяж 1,6, строка не длиннее 65 символов. Восемь уютных домиков в берёзовой роще, в пятидесяти шагах от реки Воронеж: тихо, тепло и по-домашнему. Этот абзац показывает, что строка не растягивается на весь экран.</p>
+<p class="ds-small">Вторичный текст — 14 px. Площадь, количество гостей, условия.</p><p class="ds-caption">Подпись — 13 px. Фото: территория комплекса.</p></div></section>
+
+<section class="ds-section"><div class="ds-container ds-stack"><h2 class="ds-h2">Отступы и контейнеры</h2><div><div class="sp"><code>--ds-space-1</code><i style="width:4px"></i>4px</div><div class="sp"><code>--ds-space-2</code><i style="width:8px"></i>8px</div><div class="sp"><code>--ds-space-3</code><i style="width:12px"></i>12px</div><div class="sp"><code>--ds-space-4</code><i style="width:16px"></i>16px</div><div class="sp"><code>--ds-space-5</code><i style="width:24px"></i>24px</div><div class="sp"><code>--ds-space-6</code><i style="width:32px"></i>32px</div><div class="sp"><code>--ds-space-7</code><i style="width:48px"></i>48px</div><div class="sp"><code>--ds-space-8</code><i style="width:64px"></i>64px</div><div class="sp"><code>--ds-space-9</code><i style="width:96px"></i>96px</div><div class="sp"><code>--ds-space-10</code><i style="width:128px"></i>128px</div></div>
+<p class="ds-text">Основной контейнер 1280 px, широкий 1440 px, текстовый 720 px. Боковые поля плавно растут от 16 до 48 px. Вертикальный отступ секции: 48 → 120 px.</p></div></section>
+
+<section class="ds-section ds-section--alt" id="c"><div class="ds-container ds-stack"><h2 class="ds-h2">Кнопки и поля</h2>
+<div class="row">
+<div class="state"><a class="ds-btn" href="#c">Primary</a><small>по умолчанию</small></div>
+<div class="state"><a class="ds-btn ds-btn--accent" href="#c">Забронировать</a><small>CTA-акцент</small></div>
+<div class="state"><a class="ds-btn ds-btn--secondary" href="#c">Secondary</a><small>вторичная</small></div>
+<div class="state"><a class="ds-btn ds-btn--outline" href="#c">Outline</a><small>контурная</small></div>
+<div class="state"><a class="ds-btn ds-btn--text" href="#c">Text-кнопка</a><small>текстовая</small></div>
+<div class="state"><button class="ds-btn" disabled>Disabled</button><small>недоступна</small></div>
+<div class="state"><button class="ds-btn" aria-busy="true">Отправляем…</button><small>загрузка</small></div></div>
+<p class="ds-small">Hover: темнее и лёгкий подъём. Active: ещё темнее. Focus: кольцо 3 px синего (нажмите Tab). Высота не меньше 44 px.</p>
+<div class="ds-on-dark" style="background:var(--ds-primary);border-radius:var(--ds-radius-lg);padding:var(--ds-space-5)"><div class="row"><a class="ds-btn" href="#c">На тёмном фоне</a><a class="ds-btn ds-btn--outline" href="#c">Outline на тёмном</a></div></div>
+<div class="ds-field" style="max-width:360px"><label class="ds-label" for="ph">Телефон</label><input class="ds-input" id="ph" aria-invalid="true" placeholder="+7 (000) 000-00-00"><span class="ds-error">Укажите номер полностью</span></div></div></section>
+
+<section class="ds-section"><div class="ds-container ds-stack"><h2 class="ds-h2">Карточки</h2>
+<div class="ds-grid" style="--ds-col:20rem">
+<a class="ds-card ds-card--cottage" href="#c"><div class="ds-card__media"><img src="../../frontend/public/assets/images/cottages/cottages-gallery-1-1.webp" alt="Домик «Счастье»" width="800" height="600"><span class="ds-card__badge">Домик №1</span></div><div class="ds-card__body"><h3 class="ds-card__title">Домик «Счастье»</h3><div class="ds-card__meta"><span>терраса</span><span>50 м до реки</span></div><div class="ds-card__footer"><span class="ds-card__price"><small>от</small> 10 000 ₽<small> /сутки</small></span><span class="ds-btn ds-btn--sm ds-btn--outline">Смотреть</span></div></div></a>
+<a class="ds-card ds-card--service" href="#c"><div class="ds-card__media"><img src="../../frontend/public/assets/images/pool/pool-hero-1.webp" alt="Бассейн" width="800" height="533"></div><div class="ds-card__body"><h3 class="ds-card__title">Открытый бассейн</h3><p class="ds-card__text">Подогреваемый бассейн 375 м² и песчаный пляж у реки.</p><div class="ds-card__footer"><span class="ds-small">Услуга</span><span class="ds-btn ds-btn--text ds-btn--sm">Подробнее</span></div></div></a>
+<a class="ds-card ds-card--offer" href="#c"><div class="ds-card__media"><img src="../../frontend/public/assets/images/cafe/cafe-gallery-1.webp" alt="Кафе" width="600" height="600"></div><div class="ds-card__body"><h3 class="ds-card__title">Вкусно как дома</h3><p class="ds-card__text">Семейное кафе на 502 км трассы М4, открыто круглосуточно.</p></div></a>
+<div class="ds-card ds-card--advantage"><span class="ds-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 15c3 0 3-2 6-2s3 2 6 2 3-2 6-2M3 19c3 0 3-2 6-2s3 2 6 2 3-2 6-2M12 3c3 4 5 6 5 9a5 5 0 0 1-10 0c0-3 2-5 5-9z"/></svg></span><h3 class="ds-card__title">50 метров до реки</h3><p class="ds-card__text">Выход к воде прямо с территории.</p></div></div>
+<h3 class="ds-h3" style="margin-top:var(--ds-space-6)">Галерея</h3>
+<div class="ds-grid" style="--ds-col:9rem"><div class="ds-card ds-card--gallery"><div class="ds-card__media"><img src="../../frontend/public/assets/images/bath/bath-hero-2.webp" alt="Баня" width="600" height="750"></div></div><div class="ds-card ds-card--gallery"><div class="ds-card__media"><img src="../../frontend/public/assets/images/cottages/cottages-gallery-3-1.webp" alt="Домик" width="600" height="750"></div></div><div class="ds-card ds-card--gallery"><div class="ds-card__media"><img src="../../frontend/public/assets/images/pool/pool-beach-1.webp" alt="Пляж" width="600" height="750"></div></div></div></div></section>
+</body></html>

@@ -1,0 +1,98 @@
+<tb-site-header />
+<main id="main">
+  <section class="hero" aria-labelledby="yacht-title">
+    <img class="hero__bg" [src]="img + 'yacht-club-features-2.webp'" alt="" width="1680" height="1120" fetchpriority="high" decoding="async" />
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="ds-container hero__inner">
+      <p class="ds-eyebrow hero__eyebrow">Яхт-клуб</p>
+      <h1 id="yacht-title" class="ds-h1 ds-upper hero__title">Sunny Side</h1>
+      <p class="hero__lead">Стоянка для катеров, гидроциклов и маломерных судов в надёжном и живописном месте Воронежа</p>
+      <div class="hero__actions">
+        <a class="ds-btn ds-btn--accent ds-btn--lg" [href]="y.phoneHref">Подобрать место для судна</a>
+        <a class="hero__phone" [href]="y.phoneHref">{{ y.phone }}</a>
+      </div>
+    </div>
+  </section>
+
+  <tb-page-subnav title="Sunny Side" [items]="subnav" />
+
+  <section id="about" class="about ds-section" aria-labelledby="about-title">
+    <div class="ds-container about__inner">
+      <div class="about__body">
+        <p class="ds-eyebrow">О клубе</p>
+        <h2 id="about-title" class="ds-h2 ds-upper">Всё необходимое для вашего судна</h2>
+        <p class="ds-lead">Sunny Side — это комфортная и безопасная стоянка для тех, кто ценит порядок, сервис и отдых на воде.</p>
+        <p>На территории клуба предусмотрены места для катеров, лодок и гидроциклов, а каждый причал оснащён необходимыми сервисными колонками.</p>
+      </div>
+      <img class="about__photo" [src]="img + 'yacht-club-pricing-1.webp'" alt="Пляж и причалы яхт-клуба" width="1680" height="2520" loading="lazy" decoding="async" />
+    </div>
+  </section>
+
+  <section id="benefits" class="ben ds-section ds-section--alt" aria-labelledby="ben-title">
+    <div class="ds-container">
+      <div class="ds-section-head ds-section-head--center"><h2 id="ben-title" class="ds-h2 ds-upper">Преимущества яхт-клуба</h2></div>
+      <ul class="ben__grid" role="list">
+        @for (b of benefits; track b.icon) {
+          <li class="ben__item">
+            <img [src]="'/assets/icons/yacht/' + b.icon + '.svg'" width="72" height="72" alt="" loading="lazy" decoding="async" />
+            <p>{{ b.title }}</p>
+          </li>
+        }
+      </ul>
+      <p class="ben__cta"><a class="ds-btn ds-btn--accent ds-btn--lg" [href]="y.phoneHref">Подобрать свободное место</a></p>
+    </div>
+  </section>
+
+  <section id="services" class="svc ds-section" aria-labelledby="svc-title">
+    <div class="ds-container svc__inner">
+      <img class="svc__photo" [src]="img + 'yacht-club-features-1.webp'" alt="Судно у причала яхт-клуба" width="1680" height="2520" loading="lazy" decoding="async" />
+      <div class="svc__body">
+        <h2 id="svc-title" class="ds-h2 ds-upper">Возможности клуба</h2>
+        <ul class="svc__list" role="list">
+          @for (s of services; track s.title) {
+            <li>
+              <h3 class="svc__title">{{ s.title }}</h3>
+              @if (s.items.length) { <ul class="svc__sub" role="list">@for (i of s.items; track i) { <li>{{ i }}</li> }</ul> }
+            </li>
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety" class="safe ds-section ds-section--alt" aria-labelledby="safe-title">
+    <div class="ds-container safe__inner">
+      <img class="safe__photo" [src]="img + 'yacht-club-security-1.webp'" alt="Причал и камеры видеонаблюдения на территории клуба" width="1408" height="1024" loading="lazy" decoding="async" />
+      <div class="safe__body">
+        <p class="ds-eyebrow">Безопасность</p>
+        <h2 id="safe-title" class="ds-h2 ds-upper">Ваше судно под надёжной защитой</h2>
+        <p>На территории яхт-клуба работают круглосуточная охрана и система видеонаблюдения. Доступ на территорию осуществляется по пропускам, а к судам имеют доступ только члены клуба и их гости.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="price" class="price ds-section ds-section--dark" aria-labelledby="price-title">
+    <div class="ds-container price__inner">
+      <h2 id="price-title" class="ds-h2 ds-upper">Выберите подходящий формат стоянки</h2>
+      <p class="price__text">Стоимость зависит от типа судна, продолжительности стоянки и выбранных услуг. Для членов яхт-клуба действуют специальные условия и дополнительные преимущества</p>
+      <a class="ds-btn ds-btn--accent ds-btn--lg" [href]="priceUrl" target="_blank" rel="noopener">Получить прайс</a>
+    </div>
+  </section>
+
+  <section id="contacts" class="cont" aria-labelledby="cont-title">
+    <div class="cont__info">
+      <h2 id="cont-title" class="ds-h2 ds-upper">Подберём место для вашего судна</h2>
+      <address class="cont__addr">
+        <p>Телефон: <a [href]="y.phoneHref">{{ y.phone }}</a></p>
+        <p>E-mail: <a [href]="'mailto:' + y.email">{{ y.email }}</a></p>
+        <p>Адрес: {{ y.address }}</p>
+      </address>
+      <p class="cont__actions">
+        <a class="ds-btn ds-btn--accent ds-btn--lg" [href]="y.phoneHref">Позвонить</a>
+        <a class="ds-btn ds-btn--outline ds-btn--lg" [href]="y.vk" target="_blank" rel="noopener nofollow">Мы во ВКонтакте</a>
+      </p>
+    </div>
+    <tb-yandex-map class="cont__map" [lat]="geo.latitude" [lng]="geo.longitude" title="Яхт-клуб Sunny Side на карте" />
+  </section>
+</main>
+<tb-site-footer />

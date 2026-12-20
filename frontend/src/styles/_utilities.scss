@@ -1,0 +1,5 @@
+// Вспомогательные классы.
+@use 'mixins';
+
+.visually-hidden { @include mixins.visually-hidden; }
+.ds-on-dark { color: var(--ds-text-on-dark); }

@@ -1,0 +1,31 @@
+<section class="cs" [attr.aria-label]="label()" aria-roledescription="карусель" (touchstart)="touchStart($event)" (touchend)="touchEnd($event)" (keydown.arrowLeft)="go(index() - 1)" (keydown.arrowRight)="go(index() + 1)">
+  <div class="cs__track" [style.transform]="'translateX(' + -index() * 100 + '%)'">
+    @for (s of slides(); track s.image.src; let i = $index) {
+      <div class="cs__slide" role="group" aria-roledescription="слайд" [attr.aria-label]="(i + 1) + ' из ' + slides().length" [attr.aria-hidden]="i !== index()" [attr.inert]="i !== index() ? '' : null">
+        <img class="cs__img" [src]="s.image.src" [alt]="s.image.alt" [width]="s.image.width" [height]="s.image.height" loading="lazy" decoding="async" />
+        <div class="cs__overlay" aria-hidden="true"></div>
+        <div class="cs__content">
+          <h2 class="cs__title">{{ s.title }}</h2>
+          <p class="cs__text">{{ s.text }}</p>
+          <a class="cs__btn" [href]="s.href" target="_blank" rel="noopener">
+            <span class="cs__btn-text">{{ s.button }}</span>
+            <span class="cs__btn-shine" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    }
+  </div>
+  @if (slides().length > 1) {
+    <button type="button" class="cs__arrow cs__arrow_prev" aria-label="Предыдущий слайд" (click)="go(index() - 1)">
+      <svg width="7" height="13" viewBox="0 0 7 13" aria-hidden="true"><path d="M6 1 1 6.5 6 12" fill="none" stroke="#000" stroke-width="1"/></svg>
+    </button>
+    <button type="button" class="cs__arrow cs__arrow_next" aria-label="Следующий слайд" (click)="go(index() + 1)">
+      <svg width="7" height="13" viewBox="0 0 7 13" aria-hidden="true"><path d="m1 1 5 5.5L1 12" fill="none" stroke="#000" stroke-width="1"/></svg>
+    </button>
+    <ul class="cs__dots" role="list">
+      @for (s of slides(); track s.image.src; let i = $index) {
+        <li><button type="button" class="cs__dot" [class.cs__dot_active]="i === index()" [attr.aria-label]="'Слайд ' + (i + 1)" [attr.aria-current]="i === index() ? 'true' : null" (click)="go(i)"></button></li>
+      }
+    </ul>
+  }
+</section>

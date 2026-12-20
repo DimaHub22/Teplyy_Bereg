@@ -1,0 +1,209 @@
+// Стили перенесены из блока «glx» оригинала.
+.glx,
+  .glx * { box-sizing: border-box; }
+  .glx input,
+  .glx textarea,
+  .glx select { font: inherit; }
+
+  .glx {
+    
+    --c-text: #0a0a0b;
+    --c-border: rgba(10,10,11,0.14);
+    --c-nav-hover: #0a0a0b;
+    --c-nav-hover-text: #ffffff;
+    --c-progress-track: rgba(10,10,11,0.1);
+    --c-progress-fill1: #555;
+    --c-progress-fill2: #0a0a0b;
+    --c-card-tint1: rgba(10,10,11,0.04);
+    --c-card-tint2: rgba(10,10,11,0.02);
+    --radius: 4px;
+    --transition: 0.55s cubic-bezier(0.23, 1, 0.32, 1);
+    font-family: var(--t-text-font, Georgia, serif);
+    background: var(--c-bg);
+    color: var(--c-text);
+    position: relative;
+    overflow: hidden;
+    padding: 60px 0;
+  }
+
+  /* === TRACK WRAPPER === */
+  .glx__track-wrap {
+    position: relative;
+    padding: 0 40px;
+    cursor: grab;
+    user-select: none;
+    z-index: 1;
+  }
+  .glx__track-wrap:active { cursor: grabbing; }
+
+  .glx__track-wrap::before,
+  .glx__track-wrap::after {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 80px;
+    z-index: 3;
+    pointer-events: none;
+  }
+  .glx__track-wrap::before {
+    left: 0;
+    background: linear-gradient(to right, var(--c-bg), transparent);
+  }
+  .glx__track-wrap::after {
+    right: 0;
+    background: linear-gradient(to left, var(--c-bg), transparent);
+  }
+
+  .glx__track { list-style: none; margin: 0;
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 16px 0 24px;
+    scroll-behavior: smooth;
+    align-items: center;
+  }
+  .glx__track::-webkit-scrollbar { display: none; }
+
+  /* === CARDS === */
+  .glx__card {
+    flex: 0 0 auto;
+    position: relative;
+    border-radius: var(--radius);
+    overflow: hidden;
+    cursor: default;
+    will-change: transform;
+    transform-style: preserve-3d;
+    /* normal state: full transition for smooth hover tilt */
+    transition: transform var(--transition), box-shadow var(--transition);
+  }
+
+  /* Physics mode: kill transform transition so RAF is instant */
+  .glx__card--physics {
+    transition: box-shadow var(--transition) !important;
+  }
+
+  .glx__card:nth-child(1) { width: clamp(200px, 28vw, 360px); height: clamp(240px, 36vw, 460px); }
+  .glx__card:nth-child(2) { width: clamp(140px, 17vw, 220px); height: clamp(180px, 26vw, 340px); align-self: flex-end; margin-bottom: 40px; }
+  .glx__card:nth-child(3) { width: clamp(200px, 26vw, 340px); height: clamp(220px, 34vw, 440px); }
+  .glx__card:nth-child(4) { width: clamp(130px, 15vw, 200px); height: clamp(160px, 22vw, 300px); align-self: flex-start; margin-top: 36px; }
+  .glx__card:nth-child(5) { width: clamp(210px, 29vw, 380px); height: clamp(260px, 38vw, 480px); }
+  .glx__card:nth-child(6) { width: clamp(150px, 18vw, 240px); height: clamp(190px, 28vw, 360px); align-self: flex-end; margin-bottom: 28px; }
+  .glx__card:nth-child(7) { width: clamp(200px, 25vw, 320px); height: clamp(230px, 34vw, 420px); }
+  .glx__card:nth-child(8) { width: clamp(150px, 19vw, 260px); height: clamp(200px, 30vw, 380px); align-self: flex-start; margin-top: 28px; }
+  .glx__card:nth-child(9) { width: clamp(220px, 30vw, 390px); height: clamp(250px, 37vw, 470px); }
+  .glx__card:nth-child(10) { width: clamp(140px, 16vw, 220px); height: clamp(180px, 25vw, 330px); align-self: flex-end; margin-bottom: 36px; }
+  .glx__card:nth-child(11) { width: clamp(190px, 27vw, 350px); height: clamp(220px, 33vw, 430px); }
+  .glx__card:nth-child(12) { width: clamp(145px, 17vw, 230px); height: clamp(190px, 27vw, 350px); align-self: flex-start; margin-top: 32px; }
+
+  .glx__card:hover {
+    box-shadow:
+      0 32px 80px rgba(0,0,0,0.18),
+      0 8px 24px rgba(0,0,0,0.10),
+      0 0 0 1px rgba(0,0,0,0.06);
+    z-index: 2;
+  }
+
+  /* === IMAGE === */
+  .glx__card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.9s cubic-bezier(0.23, 1, 0.32, 1), filter 0.6s ease;
+    will-change: transform, filter;
+    pointer-events: none;
+  }
+  .glx__card:hover .glx__card-img {
+    transform: scale(1.08);
+    filter: brightness(0.9) saturate(1.15);
+  }
+
+  .glx__card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--c-card-tint1), var(--c-card-tint2));
+    opacity: 0;
+    transition: opacity var(--transition);
+    pointer-events: none;
+  }
+  .glx__card:hover::after { opacity: 1; }
+
+  /* === NAV === */
+  .glx__nav {
+    max-width: 1200px;
+    margin: 28px auto 0;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .glx__nav-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1.5px solid var(--c-border);
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--c-text);
+    flex-shrink: 0;
+    transition: background 0.3s, border-color 0.3s, color 0.3s, transform 0.3s;
+  }
+  .glx__nav-btn:hover {
+    background: var(--c-nav-hover);
+    border-color: var(--c-nav-hover);
+    color: var(--c-nav-hover-text);
+    transform: scale(1.1);
+  }
+  .glx__nav-btn svg { pointer-events: none; }
+
+  .glx__progress {
+    flex: 1;
+    height: 1px;
+    background: var(--c-progress-track);
+    overflow: hidden;
+  }
+  .glx__progress-fill {
+    height: 100%;
+    background: linear-gradient(to right, var(--c-progress-fill1), var(--c-progress-fill2));
+    width: 0%;
+    transition: width 0.25s ease;
+  }
+
+  /* === RESPONSIVE === */
+  @media (max-width: 960px) {
+    .glx { padding: 40px 0; }
+    .glx__track-wrap { padding: 0 24px; }
+    .glx__nav { padding: 0 24px; margin-top: 20px; }
+  }
+  @media (max-width: 640px) {
+    .glx { padding: 28px 0; }
+    .glx__track-wrap { padding: 0 16px; }
+    .glx__nav { padding: 0 16px; margin-top: 16px; }
+    .glx__card:nth-child(n) {
+      width: clamp(160px, 60vw, 260px);
+      height: clamp(220px, 46vw, 340px);
+      align-self: auto !important;
+      margin: 0 !important;
+    }
+    .glx__nav-btn { width: 40px; height: 40px; }
+  }
+  @media (max-width: 480px) {
+    .glx__card:nth-child(n) {
+      width: clamp(145px, 68vw, 230px);
+      height: clamp(190px, 52vw, 300px);
+    }
+  }
+
+:host { display: block; --c-bg: #F5F0E7; }
+.glx__card-btn { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.glx__track-wrap::before { background: linear-gradient(to right, var(--c-bg), transparent); }
+.glx__track-wrap::after { background: linear-gradient(to left, var(--c-bg), transparent); }
