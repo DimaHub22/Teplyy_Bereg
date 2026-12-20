@@ -53,6 +53,8 @@
 @media (max-width: 480px) { .header__logo img { width: 200px; } }
 
 .mmenu { display: none; }
+/* Пока меню открыто, шапка закрашена: прокручиваемые пункты уходят под неё, а не поверх логотипа */
+.header_menu-open .header__bar { background: rgb(42, 26, 16); }
 @media (max-width: 1279px) {
   .mmenu {
     display: flex; flex-direction: column; justify-content: space-between; gap: clamp(12px, 2.5dvh, 32px);
