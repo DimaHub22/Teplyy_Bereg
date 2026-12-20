@@ -1,0 +1,78 @@
+// Стили блока rec5807141401 оригинала (перенесены без изменений, кроме путей к изображениям).
+.vb-ftr,
+.vb-ftr * { box-sizing: border-box; }
+.vb-ftr input,
+.vb-ftr textarea,
+.vb-ftr select { font: inherit; }
+
+.vb-ftr {
+  --ny-bg: #0b0706;
+  --ny-gold: #d8a85b;
+  --ny-gold-soft: #f0d7ab;
+  --ny-cream: #f7efe5;
+  --ny-muted: rgba(247, 239, 229, .62);
+  --ny-line: rgba(247, 239, 229, .12);
+  background: var(--ny-bg);
+  color: var(--ny-cream);
+  font-family: var(--t-text-font);
+  padding: clamp(34px, 4vw, 54px) clamp(20px, 5vw, 72px);
+}
+.vb-ftr__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 26px;
+}
+.vb-ftr__logo {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 5px;
+  text-decoration: none;
+  color: var(--ny-cream);
+  font-family: var(--t-headline-font);
+  font-size: 16px;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+.vb-ftr__logo span {
+  font-family: var(--t-text-font);
+  font-size: 10px;
+  letter-spacing: .2em;
+  color: var(--ny-gold);
+}
+.vb-ftr__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 30px;
+}
+.vb-ftr__nav a {
+  color: var(--ny-muted);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  transition: color .25s ease-out;
+}
+.vb-ftr__nav a:hover { color: var(--ny-gold); }
+.vb-ftr__copy {
+  margin: clamp(24px, 3vw, 38px) 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--ny-line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 24px;
+  font-size: 12px;
+  color: var(--ny-muted);
+}
+.vb-ftr__copy p { margin: 0; }
+
+@media (max-width: 640px) {
+  .vb-ftr__row { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vb-ftr__nav a { transition: none; }
+}

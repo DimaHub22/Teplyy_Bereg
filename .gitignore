@@ -7,6 +7,6 @@ tools/tilda-import/source/
 tools/visual-tests/shots/
 tools/visual-tests/report/
 .DS_Store
-blocks/
+tools/tilda-import/blocks/
 .idea/
 _backup-originals/

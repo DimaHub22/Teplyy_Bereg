@@ -1,0 +1,706 @@
+// Стили блока rec5807076601 оригинала (перенесены без изменений, кроме путей к изображениям).
+.vb-ny7,
+.vb-ny7 * { box-sizing: border-box; }
+.vb-ny7 input,
+.vb-ny7 textarea,
+.vb-ny7 select { font: inherit; }
+
+.vb-ny7 {
+  --ny-bg: #100a08;
+  --ny-panel: #1a100c;
+  --ny-red: #c8201a;
+  --ny-red-bright: #e0342b;
+  --ny-gold: #d8a85b;
+  --ny-gold-soft: #f0d7ab;
+  --ny-cream: #f7efe5;
+  --ny-muted: rgba(247, 239, 229, .68);
+  --ny-line: rgba(247, 239, 229, .14);
+  position: relative;
+  overflow: hidden;
+  background: var(--ny-bg);
+  background-image:
+    radial-gradient(70% 48% at 78% 2%, rgba(200, 32, 26, .20), transparent 70%),
+    radial-gradient(50% 40% at 10% 96%, rgba(216, 168, 91, .10), transparent 72%);
+  color: var(--ny-cream);
+  font-family: var(--t-text-font);
+}
+
+/* ---------- Заставка: Дед Мороз поднимается по лестнице ---------- */
+.vb-ny7__intro {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 62% at 50% 108%, rgba(140, 46, 22, .34), transparent 64%),
+    radial-gradient(90% 55% at 50% -6%, rgba(34, 54, 92, .5), transparent 72%),
+    linear-gradient(180deg, #06060a 0%, #0c0a12 54%, #180e0a 100%);
+  transition: opacity .7s ease-out, transform .9s ease-out;
+  animation: vb-ny7-intro-out .7s ease-out 4.2s forwards;
+}
+@keyframes vb-ny7-intro-out {
+  from { opacity: 1; visibility: visible; pointer-events: auto; }
+  to { opacity: 0; visibility: hidden; pointer-events: none; }
+}
+.vb-ny7__intro--out {
+  opacity: 0;
+  transform: scale(1.05);
+  pointer-events: none;
+}
+.vb-ny7__intro-sky {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(1.6px 1.6px at 9% 16%, rgba(255, 255, 255, .75), transparent 100%),
+    radial-gradient(1.4px 1.4px at 24% 7%, rgba(255, 255, 255, .6), transparent 100%),
+    radial-gradient(1.7px 1.7px at 41% 13%, rgba(255, 255, 255, .55), transparent 100%),
+    radial-gradient(1.4px 1.4px at 58% 5%, rgba(255, 255, 255, .65), transparent 100%),
+    radial-gradient(1.6px 1.6px at 73% 17%, rgba(255, 255, 255, .55), transparent 100%),
+    radial-gradient(1.4px 1.4px at 87% 9%, rgba(255, 255, 255, .7), transparent 100%),
+    radial-gradient(1.3px 1.3px at 33% 26%, rgba(255, 255, 255, .4), transparent 100%),
+    radial-gradient(1.3px 1.3px at 66% 28%, rgba(255, 255, 255, .4), transparent 100%);
+}
+.vb-ny7__intro-snow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.vb-ny7__intro-snow span {
+  position: absolute;
+  top: -8%;
+  width: var(--s, 3px);
+  height: var(--s, 3px);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .9);
+  box-shadow: 0 0 6px rgba(255, 255, 255, .55);
+  animation: vb-ny7-snowfall var(--d, 9s) linear infinite;
+  animation-delay: var(--del, 0s);
+}
+@keyframes vb-ny7-snowfall {
+  from { transform: translate3d(0, -10vh, 0); }
+  to { transform: translate3d(var(--dx, 40px), 112vh, 0); }
+}
+.vb-ny7__intro-forest {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 24vh;
+}
+.vb-ny7__intro-ladder {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  margin-left: -60px;
+  filter: drop-shadow(0 18px 26px rgba(0, 0, 0, .5));
+}
+.vb-ny7__intro-rail {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 12px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #452c15 0%, #8a6135 45%, #3a2411 100%);
+}
+.vb-ny7__intro-rail--left { left: 0; }
+.vb-ny7__intro-rail--right { right: 0; }
+.vb-ny7__intro-rungs {
+  position: absolute;
+  inset: 0 12px;
+  background: repeating-linear-gradient(to bottom, #7a5330 0 10px, rgba(0, 0, 0, 0) 10px 44px);
+  opacity: .95;
+}
+.vb-ny7__intro-climber {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 200px;
+  height: 333px;
+  margin-left: -100px;
+  animation: vb-ny7-climb 3s cubic-bezier(.42, .05, .58, .95) .35s both;
+}
+@keyframes vb-ny7-climb {
+  from { transform: translateY(62vh); }
+  to { transform: translateY(-94vh); }
+}
+.vb-ny7__intro-figure {
+  transform-origin: 50% 88%;
+  animation: vb-ny7-step .46s ease-in-out infinite alternate;
+}
+@keyframes vb-ny7-step {
+  from { transform: rotate(-2.2deg) translateY(0); }
+  to { transform: rotate(2.2deg) translateY(-6px); }
+}
+.vb-ny7__intro-santa {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 16px 22px rgba(0, 0, 0, .55));
+}
+.vb-ny7__intro-star {
+  position: absolute;
+  left: 50%;
+  top: 3.5%;
+  width: 52px;
+  height: 52px;
+  margin-left: -26px;
+  font-family: var(--t-headline-font);
+  font-size: 42px;
+  line-height: 52px;
+  text-align: center;
+  color: #ffd98a;
+  text-shadow: 0 0 22px rgba(255, 200, 120, .95);
+  opacity: 0;
+  animation: vb-ny7-star 1.5s ease-out 2.75s forwards;
+}
+@keyframes vb-ny7-star {
+  0% { opacity: 0; transform: scale(.3) rotate(-45deg); }
+  35% { opacity: 1; transform: scale(1.15) rotate(0); }
+  55% { opacity: .7; transform: scale(.95) rotate(0); }
+  78% { opacity: 1; transform: scale(1.08) rotate(0); }
+  100% { opacity: 1; transform: scale(1) rotate(0); }
+}
+.vb-ny7__intro-flash {
+  position: absolute;
+  left: 50%;
+  top: 6%;
+  width: 60px;
+  height: 60px;
+  margin: -30px 0 0 -30px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 234, 184, .95) 0%, rgba(255, 190, 110, .45) 42%, rgba(255, 170, 80, 0) 70%);
+  opacity: 0;
+  transform: scale(.3);
+  animation: vb-ny7-burst 1.15s ease-out 3.25s forwards;
+}
+@keyframes vb-ny7-burst {
+  0% { opacity: 0; transform: scale(.25); }
+  18% { opacity: 1; }
+  100% { opacity: 0; transform: scale(30); }
+}
+.vb-ny7__intro-caption {
+  position: absolute;
+  left: 50%;
+  bottom: 4%;
+  transform: translateX(-50%);
+  max-width: 86vw;
+  margin: 0;
+  padding: 11px 24px;
+  border: 1px solid rgba(216, 168, 91, .35);
+  border-radius: 999px;
+  background: rgba(8, 7, 10, .55);
+  color: var(--ny-gold-soft);
+  font-family: var(--t-headline-font);
+  font-size: 12px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  text-align: center;
+  animation: vb-ny7-caption 1.5s ease-in-out .25s infinite alternate;
+}
+@keyframes vb-ny7-caption {
+  from { opacity: .45; }
+  to { opacity: 1; }
+}
+.vb-ny7__intro-skip {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 3;
+  padding: 10px 18px;
+  border: 1px solid rgba(216, 168, 91, .4);
+  border-radius: 999px;
+  background: rgba(8, 7, 10, .45);
+  color: var(--ny-gold-soft);
+  font-family: var(--t-text-font);
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background .25s ease-out, color .25s ease-out;
+}
+.vb-ny7__intro-skip:hover { background: rgba(216, 168, 91, .16); color: #fff; }
+
+.vb-ny7__header {
+  position: absolute;
+  inset: 0 0 auto 0;
+  z-index: 30;
+}
+.vb-ny7__header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(16, 10, 8, .82) 0%, rgba(16, 10, 8, .35) 70%, rgba(16, 10, 8, 0) 100%);
+  pointer-events: none;
+}
+.vb-ny7__nav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px clamp(20px, 5vw, 72px);
+}
+.vb-ny7__logo {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  text-decoration: none;
+  color: var(--ny-cream);
+  font-family: var(--t-headline-font);
+  font-size: 17px;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+.vb-ny7__logo span {
+  font-family: var(--t-text-font);
+  font-size: 10px;
+  letter-spacing: .22em;
+  color: var(--ny-gold);
+}
+.vb-ny7__menu {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.4vw, 40px);
+}
+.vb-ny7__menu a {
+  color: var(--ny-cream);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  transition: color .25s ease-out;
+}
+.vb-ny7__menu a:hover { color: var(--ny-gold); }
+.vb-ny7__burger {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--ny-line);
+  border-radius: 3px;
+  background: rgba(16, 10, 8, .4);
+  color: var(--ny-cream);
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+.vb-ny7__burger span,
+.vb-ny7__burger span::before,
+.vb-ny7__burger span::after {
+  display: block;
+  width: 18px;
+  height: 1px;
+  background: currentColor;
+}
+.vb-ny7__burger span { position: relative; }
+.vb-ny7__burger span::before { content: ""; position: absolute; top: -6px; left: 0; }
+.vb-ny7__burger span::after { content: ""; position: absolute; top: 6px; left: 0; }
+
+.vb-ny7__hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.vb-ny7__media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+}
+.vb-ny7__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+  animation: vb-ny7-zoom 18s ease-out both;
+}
+@keyframes vb-ny7-zoom {
+  from { transform: scale(1.07); }
+  to { transform: scale(1); }
+}
+.vb-ny7__media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(16, 10, 8, .82) 0%, rgba(16, 10, 8, .32) 52%, rgba(16, 10, 8, .58) 100%);
+}
+.vb-ny7__media::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 55%;
+  background: linear-gradient(180deg, rgba(16, 10, 8, 0) 0%, rgba(16, 10, 8, .62) 50%, rgba(16, 10, 8, .94) 100%);
+}
+.vb-ny7__aside {
+  position: absolute;
+  right: clamp(20px, 5vw, 72px);
+  top: 46%;
+  z-index: 3;
+  margin: 0;
+  max-width: 15ch;
+  text-align: right;
+  font-family: var(--t-headline-font);
+  font-size: 12px;
+  line-height: 1.6;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--ny-gold-soft);
+}
+.vb-ny7__aside::before {
+  content: "";
+  display: block;
+  width: 46px;
+  height: 1px;
+  margin: 0 0 14px auto;
+  background: var(--ny-gold);
+}
+.vb-ny7__content {
+  position: relative;
+  z-index: 4;
+  padding: clamp(120px, 14vh, 180px) clamp(20px, 5vw, 72px) clamp(48px, 7vh, 88px);
+}
+.vb-ny7__date {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 20px;
+  font-family: var(--t-headline-font);
+  font-size: 13px;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: var(--ny-gold-soft);
+}
+.vb-ny7__date::before {
+  content: "";
+  width: 40px;
+  height: 1px;
+  background: var(--ny-gold);
+}
+.vb-ny7__title {
+  margin: 0;
+  max-width: 15ch;
+  font-family: var(--t-headline-font);
+  font-weight: 400;
+  font-size: clamp(2.3rem, 6.2vw, 5.5rem);
+  line-height: .98;
+  letter-spacing: -.02em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.vb-ny7__lead {
+  max-width: 54ch;
+  margin: 24px 0 0;
+  font-size: clamp(15px, 1.25vw, 18px);
+  line-height: 1.65;
+  color: var(--ny-muted);
+  text-wrap: pretty;
+}
+.vb-ny7__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 32px;
+}
+.vb-ny7__btn.flex-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 17px 30px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--ny-red);
+  color: #fff;
+  font-family: var(--t-text-font);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .25s ease-out, transform .25s ease-out;
+}
+.vb-ny7__btn.flex-button:hover { background: var(--ny-red-bright); transform: translateY(-2px); }
+.vb-ny7__btn .flex-button__label::after {
+  content: "\2192";
+  margin-left: 10px;
+  font-size: 14px;
+  line-height: 1;
+}
+.vb-ny7__btn.flex-button.vb-ny7__btn--ghost {
+  background: transparent;
+  border-color: rgba(216, 168, 91, .55);
+  color: var(--ny-gold-soft);
+}
+.vb-ny7__btn.flex-button.vb-ny7__btn--ghost:hover { background: rgba(216, 168, 91, .12); color: var(--ny-gold-soft); }
+
+.vb-ny7__perks {
+  list-style: none;
+  margin: 0;
+  padding: clamp(30px, 4vw, 58px) clamp(20px, 5vw, 72px);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(18px, 2.4vw, 38px);
+  border-top: 1px solid var(--ny-line);
+}
+.vb-ny7__perk {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.vb-ny7__perk img {
+  width: 30px;
+  height: 30px;
+  flex: none;
+  opacity: .95;
+  filter: brightness(0) saturate(100%) invert(76%) sepia(42%) saturate(700%) hue-rotate(348deg) brightness(94%) contrast(89%);
+}
+.vb-ny7__perk b {
+  display: block;
+  font-family: var(--t-headline-font);
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ny-cream);
+}
+.vb-ny7__perk span {
+  display: block;
+  margin-top: 5px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ny-muted);
+}
+
+/* ---------- Анимация появления ---------- */
+@keyframes vb-ny7-rise {
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes vb-ny7-fade-down {
+  from { opacity: 0; transform: translateY(-16px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes vb-ny7-rise-btn {
+  from { opacity: 0; translate: 0 26px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes vb-ny7-fade-down-btn {
+  from { opacity: 0; translate: 0 -16px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes vb-ny7-pulse {
+  0%, 100% {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .28), 0 0 0 0 rgba(224, 52, 43, .30);
+  }
+  50% {
+    box-shadow: 0 14px 38px rgba(0, 0, 0, .34), 0 0 0 12px rgba(224, 52, 43, 0);
+  }
+}
+
+.vb-ny7__logo { animation: vb-ny7-fade-down .8s ease-out .1s both; }
+.vb-ny7__burger { animation: vb-ny7-fade-down .8s ease-out .5s both; }
+.vb-ny7__menu a { animation: vb-ny7-fade-down .7s ease-out both; }
+.vb-ny7__menu a:nth-child(1) { animation-delay: .2s; }
+.vb-ny7__menu a:nth-child(2) { animation-delay: .3s; }
+.vb-ny7__menu a:nth-child(3) { animation-delay: .4s; }
+.vb-ny7__menu a:nth-child(4) { animation-delay: .5s; }
+.vb-ny7__date { animation: vb-ny7-rise .8s cubic-bezier(.22, .61, .36, 1) .18s both; }
+.vb-ny7__title {
+  animation: vb-ny7-rise .9s cubic-bezier(.22, .61, .36, 1) .3s both;
+  text-shadow: 0 0 46px rgba(255, 198, 132, .16);
+}
+.vb-ny7__lead { animation: vb-ny7-rise .8s cubic-bezier(.22, .61, .36, 1) .46s both; }
+.vb-ny7__aside { animation: vb-ny7-rise .8s cubic-bezier(.22, .61, .36, 1) .8s both; }
+.vb-ny7__perk { animation: vb-ny7-rise .8s cubic-bezier(.22, .61, .36, 1) both; }
+.vb-ny7__perk:nth-child(1) { animation-delay: .72s; }
+.vb-ny7__perk:nth-child(2) { animation-delay: .8s; }
+.vb-ny7__perk:nth-child(3) { animation-delay: .88s; }
+.vb-ny7__perk:nth-child(4) { animation-delay: .96s; }
+
+/* Мягкое мигание кнопок */
+.vb-ny7__btn.flex-button {
+  animation: vb-ny7-pulse 3.6s ease-in-out infinite;
+}
+.vb-ny7__nav .vb-ny7__btn.flex-button {
+  animation: vb-ny7-fade-down-btn .7s ease-out .58s both, vb-ny7-pulse 3.6s ease-in-out 1.3s infinite;
+}
+.vb-ny7__actions > .vb-ny7__btn.flex-button {
+  animation: vb-ny7-rise-btn .8s cubic-bezier(.22, .61, .36, 1) both, vb-ny7-pulse 3.6s ease-in-out .8s infinite;
+}
+.vb-ny7__actions > .vb-ny7__btn.flex-button:nth-child(1) { animation-delay: .58s, .8s; }
+.vb-ny7__actions > .vb-ny7__btn.flex-button:nth-child(2) { animation-delay: .7s, .92s; }
+
+/* Заставка: контент ждёт, пока Дед Мороз поднимется */
+.vb-ny7--intro-pending .vb-ny7__header *,
+.vb-ny7--intro-pending .vb-ny7__content *,
+.vb-ny7--intro-pending .vb-ny7__aside,
+.vb-ny7--intro-pending .vb-ny7__media img,
+.vb-ny7--intro-pending .vb-ny7__perks *,
+.vb-ny7--intro-pending .vb-ny7__sparkles * {
+  animation-play-state: paused;
+}
+.vb-ny7--intro-pending .vb-ny7__intro,
+.vb-ny7--intro-pending .vb-ny7__intro * {
+  animation-play-state: running !important;
+}
+
+/* ---------- Новогодняя гирлянда ---------- */
+.vb-ny7__lights {
+  position: absolute;
+  top: clamp(76px, 11vh, 122px);
+  left: 0;
+  right: 0;
+  height: 170px;
+  z-index: 2;
+  pointer-events: none;
+}
+.vb-ny7__wire-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.vb-ny7__wire {
+  fill: none;
+  stroke: rgba(216, 168, 91, .45);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+}
+.vb-ny7__bulb {
+  position: absolute;
+  width: 8px;
+  height: 11px;
+  margin-left: -4px;
+  border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%;
+  background: radial-gradient(circle at 50% 26%, #fff6de 0%, #f7c874 42%, #d8912c 100%);
+  box-shadow: 0 0 10px 2px rgba(247, 196, 106, .5);
+  animation: vb-ny7-bulb 3.6s ease-in-out infinite;
+  animation-delay: var(--d, 0s);
+}
+.vb-ny7__bulb::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -5px;
+  width: 4px;
+  height: 6px;
+  margin-left: -2px;
+  border-radius: 1px;
+  background: rgba(216, 168, 91, .8);
+}
+@keyframes vb-ny7-bulb {
+  0%, 100% { opacity: .5; box-shadow: 0 0 6px 1px rgba(247, 196, 106, .32); }
+  50% { opacity: 1; box-shadow: 0 0 16px 5px rgba(255, 214, 140, .72); }
+}
+
+/* ---------- Блестки и тёплые огни ---------- */
+.vb-ny7__sparkles {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+.vb-ny7__spark {
+  position: absolute;
+  width: var(--s, 3px);
+  height: var(--s, 3px);
+  border-radius: 50%;
+  background: rgba(255, 244, 214, .95);
+  box-shadow: 0 0 9px 2px rgba(255, 205, 140, .6);
+  opacity: 0;
+  animation: vb-ny7-twinkle var(--dur, 5s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+@keyframes vb-ny7-twinkle {
+  0%, 100% { opacity: 0; transform: scale(.35); }
+  38% { opacity: .95; transform: scale(1); }
+  62% { opacity: .2; transform: scale(.7); }
+}
+.vb-ny7__glow {
+  position: absolute;
+  width: var(--w, 220px);
+  height: var(--w, 220px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(228, 150, 58, .22), rgba(228, 150, 58, 0) 70%);
+  filter: blur(4px);
+  animation: vb-ny7-float var(--dur, 16s) ease-in-out infinite alternate;
+  animation-delay: var(--delay, 0s);
+}
+@keyframes vb-ny7-float {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(0, -28px, 0) scale(1.14); }
+}
+
+@media (max-width: 1200px) {
+  .vb-ny7__aside { display: none; }
+}
+@media (max-width: 960px) {
+  .vb-ny7__perks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .vb-ny7__burger { display: inline-flex; }
+  .vb-ny7__menu {
+    position: absolute;
+    inset: 0 0 auto 0;
+    top: 76px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 8px clamp(20px, 5vw, 72px) 22px;
+    background: rgba(16, 10, 8, .96);
+    border-bottom: 1px solid var(--ny-line);
+    display: none;
+  }
+  .vb-ny7--menu-open .vb-ny7__menu { display: flex; }
+  .vb-ny7__menu a {
+    width: 100%;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(247, 239, 229, .08);
+  }
+  .vb-ny7__nav .vb-ny7__btn { display: none; }
+  .vb-ny7__content { padding: clamp(96px, 12vh, 132px) clamp(20px, 5vw, 40px) clamp(36px, 5vh, 60px); }
+}
+@media (max-width: 640px) {
+  .vb-ny7__intro-ladder { width: 96px; margin-left: -48px; }
+  .vb-ny7__intro-climber { width: 150px; height: 250px; margin-left: -75px; }
+  .vb-ny7__intro-caption { font-size: 10px; letter-spacing: .16em; padding: 9px 16px; }
+}
+@media (max-width: 480px) {
+  .vb-ny7__perks { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .vb-ny7__title { font-size: clamp(2rem, 9vw, 2.7rem); }
+  .vb-ny7__lead { font-size: 14px; line-height: 1.55; }
+  .vb-ny7__actions { flex-direction: column; align-items: stretch; }
+  .vb-ny7__btn { width: 100%; }
+  .vb-ny7__content { padding-bottom: clamp(28px, 4vh, 44px); }
+  .vb-ny7__date { font-size: 11px; letter-spacing: .2em; margin-bottom: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vb-ny7__intro { display: none !important; }
+  .vb-ny7--intro-pending *,
+  .vb-ny7--intro-pending *::before,
+  .vb-ny7--intro-pending *::after { animation-play-state: running !important; }
+  .vb-ny7__btn { transition: none; }
+  .vb-ny7__btn:hover { transform: none; }
+  .vb-ny7 *,
+  .vb-ny7 *::before,
+  .vb-ny7 *::after {
+    animation-duration: .01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* Зона нажатия пунктов меню ≥ 44px (этап 6) */
+.vb-ny7__menu a, .vb-ny7__logo { display: inline-flex; align-items: center; min-height: 44px; }
